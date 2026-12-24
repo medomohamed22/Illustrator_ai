@@ -9,7 +9,7 @@ pub const GITHUB_URL: &str = "https://github.com/medomohamed22/Illustrator_ai";
 
 pub fn specs() -> Vec<CommandSpec> {
     vec![
-        cmd!(query "help.github", "Rasmly on GitHub", ["Help"], None, "{} → {url} source code, issues and releases", always, |_, _| url(GITHUB_URL)),
+        cmd!(query "help.github", "Rasmly on GitHub", ["Help"], None, "{} → {url} source code, issues and releases", always, |_, _| url(GITHUB_URL.into())),
         cmd!(query "help.links", "Links", [], None, "{} → {github}", always, |_, _| {
             Ok(json!({ "github": GITHUB_URL }))
         }),
