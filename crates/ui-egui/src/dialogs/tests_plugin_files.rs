@@ -155,7 +155,7 @@ fn a_canceled_or_refused_choice_keeps_the_files() {
     answered(&mut panel);
     assert_eq!(shown(&panel), json!(["art.json"]));
     for (paths, says) in [
-        (vec![more.as_str(), own.as_str()], "“own.json” can't be chosen: it is one of VectorCraft's own files, which plug-ins can't read"),
+        (vec![more.as_str(), own.as_str()], "“own.json” can't be chosen: it is one of Rasmly's own files, which plug-ins can't read"),
         (vec![art.as_str(), more.as_str(), art.as_str()], "Choose at most 2 files"),
         (vec![files.0.to_str().unwrap()], "only a plain file can be chosen, not a folder, a link or a device"),
     ] {

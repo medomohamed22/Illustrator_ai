@@ -1,17 +1,17 @@
 [Desktop Entry]
 Type=Application
-Name=VectorCraft
-Name[ru]=VectorCraft
+Name=Rasmly
+Name[ru]=Rasmly
 GenericName=Vector Graphics Editor
 GenericName[ru]=Редактор векторной графики
 Comment=Draw and edit vector illustrations, SVG and PDF
 Comment[ru]=Рисование и редактирование векторных иллюстраций, SVG и PDF
-Exec=vectorcraft %F
-TryExec=vectorcraft
-Icon=ai.storyteller.vectorcraft
+Exec=rasmly %F
+TryExec=rasmly
+Icon=io.github.medomohamed22.rasmly
 Terminal=false
 StartupNotify=true
-StartupWMClass=ai.storyteller.vectorcraft
+StartupWMClass=io.github.medomohamed22.rasmly
 Categories=Graphics;2DGraphics;VectorGraphics;
 Keywords=vector;illustration;svg;pdf;drawing;bezier;
 Keywords[ru]=вектор;векторная графика;иллюстрация;svg;pdf;рисование;безье;кривые;

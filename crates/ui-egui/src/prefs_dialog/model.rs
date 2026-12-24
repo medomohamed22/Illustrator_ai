@@ -150,7 +150,7 @@ fn agents_page(live: &mut Live<'_>, ui: &mut egui::Ui) -> bool {
     let mut changed = false;
     if !mcp_flag {
         Text::new(tl!(
-            "While Let AI agents use this window and Allow Agent Control are on, AI apps on this computer can use this window through vectorcraft-cli mcp. Agents open and save files only in their agent folders, by default Documents/ArtCraft/Agents/VectorCraft."
+            "While Let AI agents use this window and Allow Agent Control are on, AI apps on this computer can use this window through rasmly-cli mcp. Agents open and save files only in their agent folders, by default Documents/ArtCraft/Agents/Rasmly."
         ))
         .shade(Shade::Muted)
         .show(ui);
@@ -220,7 +220,7 @@ const UNREAD: [&str; 4] = ["scratchPrimary", "scratchSecondary", "copyAicb", "ai
 
 /// The note under a setting the desktop app reads once, when it starts.
 fn applies_at_start() -> String {
-    tl!("Applies the next time VectorCraft starts.").to_string()
+    tl!("Applies the next time Rasmly starts.").to_string()
 }
 
 /// The search text of the row `key` labeled `english`: the label, the key, its section's title in the interface's
@@ -384,10 +384,8 @@ impl Live<'_> {
                 // VectorCraft Title Bar on Every Desktop is turned on.
                 if APP_TITLE_BAR_SHOWN && self.app.desktop_keeps_frame && !from_env && !self.bool_of("appTitleBar") {
                     notes.push(
-                        tl!(
-                            "This desktop draws the window's title bar with this option on or off while VectorCraft Title Bar on Every Desktop is off."
-                        )
-                        .to_string(),
+                        tl!("This desktop draws the window's title bar with this option on or off while Rasmly Title Bar on Every Desktop is off.")
+                            .to_string(),
                     );
                 }
                 notes

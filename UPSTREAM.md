@@ -15,6 +15,17 @@ Changes made since:
 
 - Removed the ArtCraft logos (`docs/brand/`), the ArtCraft mark in the title bar, and the links to
   ArtCraft's website and Discord (Help menu, Home, About and the title bar).
+- Renamed the app to Rasmly: the name in the interface and its translations, the programs (`rasmly`,
+  `rasmly-cli`), the app id (`io.github.medomohamed22.rasmly`), the settings folder, the MCP server
+  and its `rasmly://` links, the packaging, and the repository the updater checks.
+
+Kept on purpose:
+
+- The `.vectorcraft` file format and the marks inside saved files (SVG, PDF, EPS, `.ai`, PNG, PSD),
+  so existing files still open and VectorCraft can open files saved here.
+- The names of the three built-in CMYK profiles, which saved documents refer to.
+- Crate names, `VECTORCRAFT_*` build and environment variables, the log file name and code comments,
+  which keeps merges from upstream small.
 
 The ArtCraft name and logos are trademarks and are not covered by the license. Do not bring them back
 when merging from upstream.

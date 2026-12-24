@@ -312,7 +312,7 @@ fn a_file_whose_layer_list_is_not_found_opens_with_a_warning() {
 
 #[test]
 fn old_freehand_versions_are_refused() {
-    let tail = "VectorCraft opens FreeHand 8 to MX (11); open it in a newer FreeHand and save, or export it as EPS, PDF or AI";
+    let tail = "Rasmly opens FreeHand 8 to MX (11); open it in a newer FreeHand and save, or export it as EPS, PDF or AI";
     for (magic, n) in
         [(&b"acf3"[..], "1"), (b"FHD2", "2"), (b"FH31", "3"), (b"AGD0", "5"), (b"AGD1", "4 or 5"), (b"AGD2", "7"), (b"ALDUS LZW compressed", "1")]
     {

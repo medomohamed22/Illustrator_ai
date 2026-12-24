@@ -4,19 +4,14 @@ use serde_json::{Value, json};
 
 use super::{CommandSpec, Result, always, cmd};
 
-/// The app's id on GitHub.
-pub const APP_ID: &str = "vectorcraft";
-
 /// This app's source repository.
-pub fn github_url() -> String {
-    format!("https://github.com/storytold/{APP_ID}")
-}
+pub const GITHUB_URL: &str = "https://github.com/medomohamed22/Illustrator_ai";
 
 pub fn specs() -> Vec<CommandSpec> {
     vec![
-        cmd!(query "help.github", "VectorCraft on GitHub", ["Help"], None, "{} → {url} source code, issues and releases", always, |_, _| url(github_url())),
+        cmd!(query "help.github", "Rasmly on GitHub", ["Help"], None, "{} → {url} source code, issues and releases", always, |_, _| url(GITHUB_URL)),
         cmd!(query "help.links", "Links", [], None, "{} → {github}", always, |_, _| {
-            Ok(json!({ "github": github_url() }))
+            Ok(json!({ "github": GITHUB_URL }))
         }),
     ]
 }
@@ -33,7 +28,7 @@ mod tests {
     #[test]
     fn links() {
         let mut s = Session::new();
-        assert_eq!(s.execute("help.github", &json!({})).unwrap()["url"], "https://github.com/storytold/vectorcraft");
-        assert_eq!(s.execute("help.links", &json!({})).unwrap()["github"], "https://github.com/storytold/vectorcraft");
+        assert_eq!(s.execute("help.github", &json!({})).unwrap()["url"], "https://github.com/medomohamed22/Illustrator_ai");
+        assert_eq!(s.execute("help.links", &json!({})).unwrap()["github"], "https://github.com/medomohamed22/Illustrator_ai");
     }
 }

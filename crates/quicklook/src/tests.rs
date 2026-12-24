@@ -192,7 +192,7 @@ fn thumbnails_scale_the_large_preview_down() {
         assert_eq!(t.rgba[..4], [200, 30, 60, 255]);
     }
     let whole = thumbnail(&bytes, f64::from(side), f64::from(side)).unwrap();
-    assert_eq!((whole.width, whole.height), (side, side / 2), "the largest preview VectorCraft saves decodes whole");
+    assert_eq!((whole.width, whole.height), (side, side / 2), "the largest preview Rasmly saves decodes whole");
 }
 
 #[test]

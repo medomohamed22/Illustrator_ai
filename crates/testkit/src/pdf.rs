@@ -65,7 +65,7 @@ pub fn made_up_cmyk_profile(label: &str) -> Vec<u8> {
     let mut icc = cms::icc_bytes(cms::FOGRA52_CMYK).expect("the built-in uncoated profile").to_vec();
     let label = format!("{label:<11.11}");
     let utf16 = |s: &str| s.encode_utf16().flat_map(u16::to_be_bytes).collect::<Vec<u8>>();
-    for (from, to) in [("VectorCraft".as_bytes().to_vec(), label.as_bytes().to_vec()), (utf16("VectorCraft"), utf16(&label))] {
+    for (from, to) in [("Rasmly".as_bytes().to_vec(), label.as_bytes().to_vec()), (utf16("Rasmly"), utf16(&label))] {
         while let Some(at) = icc.windows(from.len()).position(|w| w == from) {
             icc[at..at + from.len()].copy_from_slice(&to);
         }

@@ -1,4 +1,4 @@
-# Hosting VectorCraft's web build in a page
+# Hosting Rasmly's web build in a page
 
 ## Document fonts beside the web build
 
@@ -21,11 +21,11 @@ to 256 KiB and 256 distinct files, with a 64 MiB per-file limit and a 256 MiB to
 download budget per app session. A failed file is skipped. Automatic web fonts and manifest fonts
 have their own loading path, separate from the session upload budget for the file picker and page API.
 
-A page can run VectorCraft's web build and act as its file system: it opens files in the app, and
+A page can run Rasmly's web build and act as its file system: it opens files in the app, and
 it stores what the app saves and exports, which would otherwise be browser downloads. The
 messages are the contract every Craft app's web build speaks, from
 [`craft-web-host`](https://github.com/storytold/craft-libs/tree/main/crates/web-host)
-(storytold/craft-libs#358), with the `vectorcraft:` prefix. VectorCraft's side is
+(storytold/craft-libs#358), with the `vectorcraft:` prefix. Rasmly's side is
 `apps/vectorcraft-web/src/host.rs`.
 
 The page command API, `window.vectorcraft` (`apps/vectorcraft-web/src/api.rs`, from
@@ -60,7 +60,7 @@ Hosting is opt-in. Without either switch, nothing changes: saves and exports dow
 | `vectorcraft:dirty` | app → host | `dirty` | whether any open document has unsaved changes |
 | `vectorcraft:failed` | app → host | `error` | the app couldn't start or gave up on its graphics, or a message from the host was refused |
 
-- **Opening.** `bytes` is an `ArrayBuffer` or a `Uint8Array`. VectorCraft reads bytes, so `ready`
+- **Opening.** `bytes` is an `ArrayBuffer` or a `Uint8Array`. Rasmly reads bytes, so `ready`
   says `file: false`: a `vectorcraft:open` with `file` (a `File` or `Blob`), even beside `bytes`,
   is refused with `vectorcraft:failed`, and one with neither isn't heard. One over 512 MiB, by the
   data's own length, is refused the same way before it is copied into the app, and so is one the
@@ -80,7 +80,7 @@ Hosting is opt-in. Without either switch, nothing changes: saves and exports dow
   (`hostSaveInPlace`, off by default) on, the document keeps the file's name (without folders),
   and Save posts `vectorcraft:save` under that name in the file's format without asking, as Save
   does for a file opened from disk. A file in a format Save doesn't write (`.png`, `.dxf`, a
-  template), a PDF opened in part, or a `.ai` file without VectorCraft's document still asks for a
+  template), a PDF opened in part, or a `.ai` file without Rasmly's document still asks for a
   name and a format, and one that opened with something left out asks before it is replaced. A
   file whose name another open document already saves under opens untitled. Save of a document
   whose name another open document also saves under asks, suggesting a numbered name
@@ -94,7 +94,7 @@ Hosting is opt-in. Without either switch, nothing changes: saves and exports dow
 - **Saving.** Every file the app would otherwise download comes as `vectorcraft:save`: Save,
   Save As, Save a Copy and exports alike, each under its own name (`logo.vectorcraft`,
   `logo.png`), with `saveAs: false`; the host tells them apart by name. A save is done once it is
-  posted: VectorCraft sends no `id` and waits for no `saved`, so the document counts as saved
+  posted: Rasmly sends no `id` and waits for no `saved`, so the document counts as saved
   even if the host later fails to store it. With `?host=parent` the bytes come as a transferred
   `ArrayBuffer`. A page script that turns on `window.vectorcraft.captureDownloads(true)` takes
   the files first; those aren't posted.

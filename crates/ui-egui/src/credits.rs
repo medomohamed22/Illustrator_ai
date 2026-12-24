@@ -63,7 +63,7 @@ pub fn credits() -> Credits {
 pub fn about_info(app: &mut VectorcraftApp) -> AboutInfo {
     let links = crate::community::link_urls(app).map(|(label, url)| AboutLink::new(tl!(label), url));
     let mut built_with =
-        tl!("Based on VectorCraft by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC) + VectorCraft.").to_string();
+        tl!("Based on VectorCraft by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC) + Rasmly.").to_string();
     // The GPU the window renders with, for bug reports (Preferences › Performance picks it).
     if let Some(adapter) = &app.graphics_adapter {
         built_with.push('\n');

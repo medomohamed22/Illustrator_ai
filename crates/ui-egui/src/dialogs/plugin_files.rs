@@ -282,7 +282,7 @@ fn open_all(app: &VectorcraftApp, max: usize, paths: &[PathBuf]) -> Result<Vec<A
 fn why(e: &PickError) -> String {
     match e {
         PickError::NotPlain => tl!("only a plain file can be chosen, not a folder, a link or a device").into(),
-        PickError::OwnData => tl!("it is one of VectorCraft's own files, which plug-ins can't read").into(),
+        PickError::OwnData => tl!("it is one of Rasmly's own files, which plug-ins can't read").into(),
         PickError::Unsupported => unsupported().into(),
         PickError::Unverified(why) => fmt(tl!("it can't be checked: {why}"), &[("why", why)]),
         PickError::Access(why) | PickError::Io(why) => why.clone(),

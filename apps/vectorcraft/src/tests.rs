@@ -1018,7 +1018,7 @@ fn help_links_open_through_the_main_windows_link_opener() {
 
     app.open_link("help.github");
     frames.idle(2, |ui| app.tick(ui.ctx()));
-    assert_eq!(*opened.lock().unwrap(), ["https://github.com/storytold/vectorcraft"], "the opener gets the link once");
+    assert_eq!(*opened.lock().unwrap(), ["https://github.com/medomohamed22/Illustrator_ai"], "the opener gets the link once");
     assert!(frames.opened().is_empty(), "the integration is not asked to open it too");
 }
 
@@ -1230,11 +1230,11 @@ fn the_macos_bundle_opens_every_readable_format() {
     assert!(!plist.contains("<key>NSDocumentClass</key>"), "not an NSDocument app: AppKit would refuse the files");
     let types = plist.matches("<key>CFBundleTypeName</key>").count();
     assert!(types > 1 && plist.matches("<key>LSHandlerRank</key>").count() == types, "every document type has a rank");
-    assert_eq!(plist.matches("<string>Owner</string>").count(), 2, "only VectorCraft documents and templates are owned");
+    assert_eq!(plist.matches("<string>Owner</string>").count(), 2, "only Rasmly documents and templates are owned");
 }
 
 /// The MIME types a Linux desktop gives each extension in `OPEN_EXTS` but `UNASSOCIATED_EXTS`
-/// (one row per type): shared-mime-info's, or one that `ai.storyteller.vectorcraft.mime.xml`
+/// (one row per type): shared-mime-info's, or one that `io.github.medomohamed22.rasmly.mime.xml`
 /// declares.
 const LINUX_TYPES: &[(&str, &str)] = &[
     ("vectorcraft", "application/x-vectorcraft"),
@@ -1332,7 +1332,7 @@ fn the_freebsd_aarch64_desktop_entry_does_not_list_dwg_types() {
     assert!(command.contains(" \"$LINUX/$APP_ID.desktop\" "), "the aarch64 branch doesn't read the Linux desktop entry: {command}");
     assert!(command.contains(">\"$STAGE/share/applications/$APP_ID.desktop\""), "the aarch64 branch doesn't write the staged desktop entry");
     // Applies each `-e 's#<type>;##'` expression to the desktop entry, as sed does.
-    let desktop = include_str!("../../../packaging/linux/ai.storyteller.vectorcraft.desktop");
+    let desktop = include_str!("../../../packaging/linux/io.github.medomohamed22.rasmly.desktop");
     let staged =
         command.split("-e 's#").skip(1).filter_map(|e| e.split_once("##'")).fold(desktop.to_owned(), |text, (from, _)| text.replace(from, ""));
     let types = |text: &str| -> Vec<String> {
@@ -1353,8 +1353,8 @@ fn the_freebsd_aarch64_desktop_entry_does_not_list_dwg_types() {
 /// have.
 #[test]
 fn the_linux_desktop_entry_opens_every_readable_format() {
-    let desktop = include_str!("../../../packaging/linux/ai.storyteller.vectorcraft.desktop");
-    let mime = include_str!("../../../packaging/linux/ai.storyteller.vectorcraft.mime.xml");
+    let desktop = include_str!("../../../packaging/linux/io.github.medomohamed22.rasmly.desktop");
+    let mime = include_str!("../../../packaging/linux/io.github.medomohamed22.rasmly.mime.xml");
     let listed: Vec<&str> =
         desktop.lines().find_map(|l| l.strip_prefix("MimeType=")).unwrap_or_default().split(';').filter(|t| !t.is_empty()).collect();
     // Each type the MIME package declares, with the extensions of its globs and its `<magic>`

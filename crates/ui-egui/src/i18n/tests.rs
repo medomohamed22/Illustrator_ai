@@ -78,8 +78,8 @@ fn counted_import_warnings_translate_the_forms_the_importers_report() {
         assert!(shown.starts_with(french_count) && shown.ends_with(french_verb), "{shown}");
     }
     for (warning, expected) in [
-        ("1 record of kinds VectorCraft doesn't read was skipped", "se omitió 1 registro"),
-        ("2 records of kinds VectorCraft doesn't read were skipped", "se omitieron 2 registros"),
+        ("1 record of kinds Rasmly doesn't read was skipped", "se omitió 1 registro"),
+        ("2 records of kinds Rasmly doesn't read were skipped", "se omitieron 2 registros"),
     ] {
         let shown = message(lang("es"), warning);
         assert!(shown.starts_with(expected), "{shown}");
@@ -696,7 +696,7 @@ fn language_command_sets_the_preference() {
     // bar has no Language menu).
     crate::menus::model::refresh(&mut app, &crate::testing::ui_context());
     let layout = craft::menu::mac_layout(&app.menus.bar, &crate::menus::native::options());
-    let app_menu = layout.bar.menus.into_iter().find(|m| m.title == "VectorCraft").expect("App menu");
+    let app_menu = layout.bar.menus.into_iter().find(|m| m.title == "Rasmly").expect("App menu");
     fn items(nodes: &[crate::menus::Node], out: &mut Vec<String>) {
         for n in nodes {
             match n {
@@ -1245,7 +1245,7 @@ const KEEPS_MENU_NAMES: [&str; 20] =
 /// names and the perspective grid presets (names, shown untranslated wherever else they appear).
 /// Each language's own name in the Language menu is left alone too.
 const MENU_KEEP_AS_IS: &[&str] = &[
-    "VectorCraft",
+    "Rasmly",
     "OpenType",
     "Essentials",
     "Essentials Classic",
@@ -3221,7 +3221,7 @@ const RENDER_SITE_ROWS: &[(&str, &str)] = &[
     ("file-filter", "Export presets"),
     ("file-filter", "SVG Compressed"),
     ("file-filter", "PDF-compatible .ai"),
-    ("file-filter", "VectorCraft Template"),
+    ("file-filter", "Rasmly Template"),
     ("file-filter", "Templates"),
     ("anchor", "Points:"),
     ("diagnostics", "render"),

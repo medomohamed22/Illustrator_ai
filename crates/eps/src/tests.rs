@@ -116,7 +116,7 @@ fn editable_eps_matches_visible_or_print_only_pages_by_their_writer() {
     let options = opts(&doc);
     let (editing, _) = eps_editing_data(&doc, &AiEditingOptions::default(), options.region).unwrap();
     let printed = export(&printed, &EpsOptions { editing: Some(editing), ..options }, None, None).unwrap();
-    let third_party = text(&printed).replacen(concat!("%%Creator: VectorCraft ", env!("CARGO_PKG_VERSION")), "%%Creator: Print-to-file fixture", 1);
+    let third_party = text(&printed).replacen(concat!("%%Creator: Rasmly ", env!("CARGO_PKG_VERSION")), "%%Creator: Print-to-file fixture", 1);
     let read = import_with(third_party.as_bytes(), true).unwrap();
     for name in ["Nonprinting layer", "Nonprinting sublayer"] {
         let (id, shown, children) = layer(&read.document, name);
@@ -371,7 +371,7 @@ fn the_header_follows_dsc_and_the_file_ends_with_eof() {
     let out = export(&d, &EpsOptions { title: "Poster (draft)".into(), created: Some(0), ..opts(&d) }, None, None).unwrap();
     let ps = text(&out);
     assert!(ps.starts_with("%!PS-Adobe-3.0 EPSF-3.0\n"), "{ps}");
-    assert!(dsc(&ps, "Creator").unwrap().starts_with("VectorCraft"));
+    assert!(dsc(&ps, "Creator").unwrap().starts_with("Rasmly"));
     assert_eq!(dsc(&ps, "Title").as_deref(), Some("(Poster \\(draft\\))"));
     assert_eq!(dsc(&ps, "CreationDate").as_deref(), Some("(1970-01-01 00:00:00 UTC)"));
     assert_eq!(dsc(&ps, "LanguageLevel").as_deref(), Some("3"));

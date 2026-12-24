@@ -2023,7 +2023,7 @@ fn targets(s: &mut Session, store: &dyn RecoveryStore, cmd: &str, p: &Value, dis
                 }
             }
             (Owner::Mine, Some(f)) => return Err(bad(cmd, format!("`{f}` is the copy of a document open now"))),
-            (Owner::Running, Some(f)) => return Err(bad(cmd, format!("`{f}` belongs to a VectorCraft that is running"))),
+            (Owner::Running, Some(f)) => return Err(bad(cmd, format!("`{f}` belongs to a Rasmly that is running"))),
             _ => {}
         }
     }
@@ -2236,7 +2236,7 @@ pub fn specs() -> Vec<CommandSpec> {
             "Recovery Data",
             [],
             None,
-            "{} the recovery copies in the store → {copies: [{file (\"<area>/<name>\"), title, path (the document's file, if it had one), format, saved (Unix seconds or null), open (the copy of a document open here), running (kept by another VectorCraft that is running), copyOnly (the source lacks app ownership; Restore copies it and Discard leaves it)}], location, warnings}; copies neither open nor running were left behind by a crash; under automation read roots, path is null when the document's file is outside them, and location when the recovery folder is",
+            "{} the recovery copies in the store → {copies: [{file (\"<area>/<name>\"), title, path (the document's file, if it had one), format, saved (Unix seconds or null), open (the copy of a document open here), running (kept by another Rasmly that is running), copyOnly (the source lacks app ownership; Restore copies it and Discard leaves it)}], location, warnings}; copies neither open nor running were left behind by a crash; under automation read roots, path is null when the document's file is outside them, and location when the recovery folder is",
             has_store,
             list
         ),
@@ -2245,7 +2245,7 @@ pub fn specs() -> Vec<CommandSpec> {
             "Restore Recovered Documents",
             [],
             None,
-            "{file?} open a copy left behind by a crash (default: every one; a running VectorCraft's copies are never taken) as a new document titled \"<name> [Recovered]\": modified, and Save asks where to save it (suggesting its original file) → {restored: [{index, title, file, path, warnings, missingLinks, modifiedLinks, updatedLinks}], failed: [{file, error}] (damaged copies, when restoring every one; a named one fails the command), warnings}; under automation read roots, path is null when the original file is outside them. When cancellation stops a batch after at least one copy opens, the engine result includes those copies and cancelled: true. An MCP request canceled by the client receives no reply. A copy stays in this app's area until saved or closed. A copyOnly source is never moved or deleted",
+            "{file?} open a copy left behind by a crash (default: every one; a running Rasmly's copies are never taken) as a new document titled \"<name> [Recovered]\": modified, and Save asks where to save it (suggesting its original file) → {restored: [{index, title, file, path, warnings, missingLinks, modifiedLinks, updatedLinks}], failed: [{file, error}] (damaged copies, when restoring every one; a named one fails the command), warnings}; under automation read roots, path is null when the original file is outside them. When cancellation stops a batch after at least one copy opens, the engine result includes those copies and cancelled: true. An MCP request canceled by the client receives no reply. A copy stays in this app's area until saved or closed. A copyOnly source is never moved or deleted",
             has_store,
             restore
         ),
@@ -2254,7 +2254,7 @@ pub fn specs() -> Vec<CommandSpec> {
             "Discard Recovered Documents",
             [],
             None,
-            "{file?} delete a copy left behind by a crash (default: every one; copies marked copyOnly and those of open documents and running VectorCraft apps stay) → {discarded: [file…], warnings}",
+            "{file?} delete a copy left behind by a crash (default: every one; copies marked copyOnly and those of open documents and running Rasmly apps stay) → {discarded: [file…], warnings}",
             has_store,
             discard
         ),

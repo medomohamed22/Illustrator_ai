@@ -109,7 +109,7 @@ fn start_at(path: &Path, timeouts: Timeouts, new_instance: bool, safe_mode: bool
         Ok(includes_rejections) if files.is_empty() && (rejected_names.is_empty() || !includes_rejections) => Start::Running(None),
         Ok(_) => Start::Forwarded,
         Err(e) => {
-            log::debug!("no running VectorCraft to hand files to ({e})");
+            log::debug!("no running Rasmly to hand files to ({e})");
             Start::Running(listen(path, timeouts, queue))
         }
     }
@@ -151,7 +151,7 @@ pub fn take_for_frame(safe_mode: bool, launch: impl FnOnce(&[String]) -> io::Res
         if !request.files.is_empty() {
             match launch(&request.files) {
                 Ok(()) => request.files.clear(),
-                Err(e) => log::warn!("couldn't start VectorCraft with plug-ins for the files another launch opened: {e}"),
+                Err(e) => log::warn!("couldn't start Rasmly with plug-ins for the files another launch opened: {e}"),
             }
         }
     }
@@ -230,7 +230,7 @@ fn forward(path: &Path, timeouts: Timeouts, files: &[String], rejected_names: &[
     stream.set_write_timeout(Some(timeouts.client))?;
     // The token and the paths go only to a listener that knows the greeting.
     if !same(read_message(&stream)?.get("hello"), &endpoint.hello) {
-        return Err(invalid("the listener isn't VectorCraft"));
+        return Err(invalid("the listener isn't Rasmly"));
     }
     write_message(&stream, &json!({ "token": endpoint.token, "files": files, "rejected_names": rejected_names }))?;
     let reply = read_message(&stream)?;
@@ -243,7 +243,7 @@ fn forward(path: &Path, timeouts: Timeouts, files: &[String], rejected_names: &[
 /// Listen for later launches and record this app at `path`; each launch's files go to `deliver`.
 /// `None` when that fails (logged): the app then runs on its own, as before.
 fn listen(path: &Path, timeouts: Timeouts, deliver: impl Fn(OpenRequest) + Send + 'static) -> Option<Primary> {
-    try_listen(path, timeouts, deliver).inspect_err(|e| log::warn!("files opened while VectorCraft runs will open in another window: {e}")).ok()
+    try_listen(path, timeouts, deliver).inspect_err(|e| log::warn!("files opened while Rasmly runs will open in another window: {e}")).ok()
 }
 
 fn try_listen(path: &Path, timeouts: Timeouts, deliver: impl Fn(OpenRequest) + Send + 'static) -> io::Result<Primary> {

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Stage the VectorCraft Nightly-only handoff for the Arch packager.
+# Stage the Rasmly Nightly-only handoff for the Arch packager.
 set -euo pipefail
 
 here="$(cd "$(dirname "$0")" && pwd)"
@@ -11,10 +11,10 @@ stage="$work/$basename"
 
 mkdir -p "$work"
 cp -R "$source_tree" "$stage"
-mkdir "$stage/bin/.vectorcraft-nightly"
-# The GUI goes into the hidden folder; `bin/vectorcraft` below is the launcher that starts it.
-mv "$stage/bin/vectorcraft-bin" "$stage/bin/.vectorcraft-nightly/vectorcraft-bin"
-cp "$here/nightly-launch.sh" "$stage/bin/vectorcraft"
-chmod 755 "$stage/bin/vectorcraft"
+mkdir "$stage/bin/.rasmly-nightly"
+# The GUI goes into the hidden folder; `bin/rasmly` below is the launcher that starts it.
+mv "$stage/bin/rasmly-bin" "$stage/bin/.rasmly-nightly/rasmly-bin"
+cp "$here/nightly-launch.sh" "$stage/bin/rasmly"
+chmod 755 "$stage/bin/rasmly"
 tar -C "$work" -czf "$destination/$basename.tar.gz" "$basename"
 echo "wrote $destination/$basename.tar.gz"

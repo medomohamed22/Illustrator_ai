@@ -27,7 +27,7 @@ pub const OPTIONS: &[FormatOption] = &[
         name: "version",
         ty: "integer",
         default: "5",
-        description: "the format version to write: 6 (the newest, which only a document with an infinite canvas needs), or 5, 4, 3, 2 or 1 for older VectorCraft versions (1 and 2 are never compressed; newer features they don't know are lost there; a document with an infinite canvas can't be written below 6). Default: 6 for a document with an infinite canvas, else 5",
+        description: "the format version to write: 6 (the newest, which only a document with an infinite canvas needs), or 5, 4, 3, 2 or 1 for older Rasmly versions (1 and 2 are never compressed; newer features they don't know are lost there; a document with an infinite canvas can't be written below 6). Default: 6 for a document with an infinite canvas, else 5",
     },
     FormatOption {
         name: "preview",
@@ -115,7 +115,7 @@ pub const AI_OPTIONS: &[FormatOption] = &[
         name: "aiVersion",
         ty: "string",
         default: "\"pdf\"",
-        description: "pdf (a PDF-compatible .ai carrying the VectorCraft document), 14 (the same file with its editing copy in the older form of version 14, for apps that don't read the newer one: artboard names are left out, linked images are embedded, strokes with a gradient or a width profile are written as filled outlines, strokes with an Art brush as the brush's art and gradient meshes with see-through points as their drawn look; it needs editingData and every artboard, at most 100 and together within 16,381 pt by 16,381 pt: an export refuses a choice that leaves some out, and a save writes them all; an error for a .ait template) or 7 (the legacy, PostScript-form .ai of version 7, which keeps layers, groups, compound paths and clipping groups in apps that read it; one file per artboard, transparent objects opaque; the other .ai options don't apply; an error for a .ait template)",
+        description: "pdf (a PDF-compatible .ai carrying the Rasmly document), 14 (the same file with its editing copy in the older form of version 14, for apps that don't read the newer one: artboard names are left out, linked images are embedded, strokes with a gradient or a width profile are written as filled outlines, strokes with an Art brush as the brush's art and gradient meshes with see-through points as their drawn look; it needs editingData and every artboard, at most 100 and together within 16,381 pt by 16,381 pt: an export refuses a choice that leaves some out, and a save writes them all; an error for a .ait template) or 7 (the legacy, PostScript-form .ai of version 7, which keeps layers, groups, compound paths and clipping groups in apps that read it; one file per artboard, transparent objects opaque; the other .ai options don't apply; an error for a .ait template)",
     },
     FormatOption {
         name: "transparentImages",

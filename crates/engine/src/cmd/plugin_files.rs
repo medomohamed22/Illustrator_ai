@@ -23,7 +23,7 @@ use crate::Session;
 pub enum PickError {
     #[error("only a plain file can be chosen, not a folder, a link or a device")]
     NotPlain,
-    #[error("it is one of VectorCraft's own files, which plug-ins can't read")]
+    #[error("it is one of Rasmly's own files, which plug-ins can't read")]
     OwnData,
     /// The host can't tell which file it opened, or what is in its own folders.
     #[error("it can't be checked: {0}")]
@@ -182,7 +182,7 @@ mod own {
         let mut folders: Vec<PathBuf> = folders.into_iter().map(|(dir, _)| dir.clone()).collect();
         while let Some(dir) = folders.pop() {
             for entry in std::fs::read_dir(&dir).map_err(unverified)? {
-                left = left.checked_sub(1).ok_or_else(|| unverified("it has other names, and VectorCraft's folders hold too much to search"))?;
+                left = left.checked_sub(1).ok_or_else(|| unverified("it has other names, and Rasmly's folders hold too much to search"))?;
                 let entry = entry.map_err(unverified)?;
                 let kind = entry.file_type().map_err(unverified)?;
                 if kind.is_dir() {

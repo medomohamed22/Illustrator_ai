@@ -3,8 +3,8 @@
 use std::path::{Path, PathBuf};
 use std::process::{Command, Output};
 
-const THUMBNAILER: &str = include_str!("../../../../packaging/linux/ai.storyteller.vectorcraft.thumbnailer");
-const MIME: &str = include_str!("../../../../packaging/linux/ai.storyteller.vectorcraft.mime.xml");
+const THUMBNAILER: &str = include_str!("../../../../packaging/linux/io.github.medomohamed22.rasmly.thumbnailer");
+const MIME: &str = include_str!("../../../../packaging/linux/io.github.medomohamed22.rasmly.mime.xml");
 const PACKAGE: &str = include_str!("../../../../packaging/linux/package.sh");
 
 /// Returns a new empty folder in the temp folder, removed with everything in it when the guard drops.
@@ -76,7 +76,7 @@ fn the_thumbnailer_entry_writes_the_first_artboard() {
     let out = dir.path().join("wide.png");
     let command = exec(128, &doc, &out);
     assert_eq!(command[0], entry("TryExec"));
-    assert_eq!(command[0], "vectorcraft-cli");
+    assert_eq!(command[0], "rasmly-cli");
     let run = Command::new(crate::bin()).args(&command[1..]).env_clear().output().unwrap();
     assert!(run.status.success(), "{}", String::from_utf8_lossy(&run.stderr));
     let png = std::fs::read(&out).unwrap();

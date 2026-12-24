@@ -1,6 +1,6 @@
 # Windows installation policy checks
 
-New installations default to the current account under `Programs\ArtCraft\<App>`.
+New installations default to the current account under `Programs\Rasmly\<App>`.
 The first setup page offers installation for everyone. Scope is selected before duplicate
 checks and directory costing. An update uses the existing context's remembered exact folder;
 `INSTALLFOLDER` supplied explicitly is never replaced. It is a secure MSI property so the
@@ -12,19 +12,19 @@ choices stay app-owned. No new cleanup operation or model/settings migration is 
 Packaged resources remain package-owned; separately downloaded shared models are not caches
 and are outside this installer's ownership.
 
-The Start menu and desktop shortcuts are plain links to `vectorcraft.exe` and show the icon
+The Start menu and desktop shortcuts are plain links to `rasmly.exe` and show the icon
 embedded in it, so a taskbar pin made from one does not depend on the MSI's ProductCode, which
 every update changes.
 Windows takes a pin off the taskbar when the shortcut that it was made from is deleted. An update
 leaves the old version's shortcuts and replaces them, so the pin stays. An uninstall deletes them.
-VectorCraft has to be pinned again in two cases:
+Rasmly has to be pinned again in two cases:
 
 - After the first update from 0.27.0 or older. Those releases delete their shortcuts during an update.
 - After the app's own updater moves a per-user copy to an install for everyone. The move uninstalls
   the per-user copy first.
 
-Windows Installer names an all-users shortcut `vectorcraft` when it replaces one, so after such an
-update the shortcut can read `vectorcraft` in lowercase.
+Windows Installer names an all-users shortcut `rasmly` when it replaces one, so after such an
+update the shortcut can read `rasmly` in lowercase.
 
 An update with the desktop shortcut box cleared deletes the desktop shortcut that the old version
 installed. A version that stops installing a shortcut has to delete it in the same way.

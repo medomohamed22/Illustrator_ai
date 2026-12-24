@@ -29,10 +29,10 @@ use crate::shortcut_sheet::PageSize;
 use crate::type_editing::TypeEditorCommand;
 use crate::{VectorcraftApp, menus};
 
-pub const PRESETS: &[&str] = &["VectorCraft Defaults", "Classic Defaults"];
+pub const PRESETS: &[&str] = &["Rasmly Defaults", "Classic Defaults"];
 pub const CUSTOM: &str = "Custom";
 /// Set names earlier versions saved: (old name, current name).
-pub const LEGACY_PRESETS: &[(&str, &str)] = &[("Illustrator Defaults", "Classic Defaults")]; // brand-ok: legacy preference value
+pub const LEGACY_PRESETS: &[(&str, &str)] = &[("Illustrator Defaults", "Classic Defaults"), ("VectorCraft Defaults", "Rasmly Defaults")]; // brand-ok: legacy preference value
 
 /// The built-in sets, [`PRESETS`] by name. Both are the registry defaults.
 pub static BUILTINS: [(&str, Overrides); 2] = [(PRESETS[0], Overrides::new()), (PRESETS[1], Overrides::new())];
@@ -1146,7 +1146,7 @@ pub(crate) fn own_plugin_text_of(key: &str) -> Option<(String, String)> {
 /// Reads a set in the `vectorcraft-shortcuts` form earlier versions wrote: its name (an earlier
 /// name maps to today's; none is [`CUSTOM`]) and its overrides, with its hold shortcuts.
 pub fn import_json(v: &Value) -> Result<(String, Overrides), String> {
-    let o = v.get("overrides").and_then(Value::as_object).ok_or("not a VectorCraft shortcut set (missing `overrides`)")?;
+    let o = v.get("overrides").and_then(Value::as_object).ok_or("not a Rasmly shortcut set (missing `overrides`)")?;
     for (k, v) in o {
         let s = v.as_str().ok_or_else(|| format!("shortcut for `{k}` must be a string"))?;
         if !s.is_empty() && stored::parse_vc(s).is_none() {
@@ -1211,7 +1211,7 @@ impl TextFormat {
     }
 
     fn file_name(self) -> String {
-        format!("VectorCraft Shortcuts.{}", self.extension())
+        format!("Rasmly Shortcuts.{}", self.extension())
     }
 
     /// `path` with `format`'s extension: kept when it has it in any letter case, the extension of
@@ -1399,7 +1399,7 @@ fn options() -> Options {
         o.summary = false;
         o.builtin_set_labels = PRESETS.iter().map(|name| ((*name).to_owned(), crate::i18n::t(name).to_owned())).collect();
         o.accept = Some(Box::new(accept));
-        o.import_formats = vec![Format::new("kys", "Shortcut set", &["kys"]), Format::new("json", "VectorCraft shortcut set", &["json"])];
+        o.import_formats = vec![Format::new("kys", "Shortcut set", &["kys"]), Format::new("json", "Rasmly shortcut set", &["json"])];
         o.export_formats = TextFormat::ALL.map(TextFormat::format).to_vec();
     })
 }
@@ -1987,7 +1987,7 @@ fn export(app: &mut VectorcraftApp, p: &Value) -> Result<Value, String> {
     let sets = &app.ui.shortcut_sets;
     let json = sets.export(sets.active_name(&BUILTINS), &BUILTINS).map_err(|e| e.to_string())?;
     let filters = file_asks::filters(&[("Shortcut sets", &["json"])]);
-    let filename = crate::io::dated_settings_filename("VectorCraft Shortcuts", "json");
+    let filename = crate::io::dated_settings_filename("Rasmly Shortcuts", "json");
     crate::io::save::write_named_as(app, path, &filename, filters, json.into_bytes(), |_, path| Ok(json!({ "path": path })))
 }
 
@@ -3740,10 +3740,10 @@ mod tests {
         let built_in = text(PRESETS[0]);
         let custom = text("Studio Set");
         crate::i18n::set_current(previous);
-        assert_eq!(labels.get(PRESETS[0]).map(String::as_str), Some("VectorCraft の初期設定"));
+        assert_eq!(labels.get(PRESETS[0]).map(String::as_str), Some("Rasmly の初期設定"));
         assert_eq!(labels.get(PRESETS[1]).map(String::as_str), Some("クラシックの初期設定"));
         assert_eq!(labels.len(), PRESETS.len(), "only built-in names are translated");
-        assert!(built_in.lines().next().is_some_and(|title| title.contains("VectorCraft の初期設定")));
+        assert!(built_in.lines().next().is_some_and(|title| title.contains("Rasmly の初期設定")));
         assert!(custom.lines().next().is_some_and(|title| title.contains("Studio Set")));
     }
 }

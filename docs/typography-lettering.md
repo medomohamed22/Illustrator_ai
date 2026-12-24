@@ -1,4 +1,4 @@
-# Typography and Custom Lettering in VectorCraft
+# Typography and Custom Lettering in Rasmly
 
 ## What you can do
 
@@ -6,7 +6,7 @@
 - **Custom lettering:** convert text to vector outlines and reshape the letters for a title or logo.
 - **Reusable font files:** Create Font turns character artboards into TTF, OTF and other font formats.
 
-The lettering steps apply to editable type and outlined artwork. Current VectorCraft also supports the Create Font workflow below. Desktop builds use installed system fonts and bundled fonts. For your own font files, use the `Fonts` folder inside the VectorCraft settings folder (for example, `~/.config/vectorcraft/Fonts` on Linux). In portable mode this is `VectorCraftData/Fonts` beside the application when there is no non-empty `VECTORCRAFT_CONFIG_DIR` override and `VECTORCRAFT_NO_PREFS` is unset. A non-empty configuration-directory override uses its `Fonts` subfolder. With `VECTORCRAFT_NO_PREFS` set and no override, the platform settings folder’s `Fonts` subfolder is used. The web app uses deployment fonts and supports adding font files until the page reloads. Add them again after a reload to keep text using those fonts.
+The lettering steps apply to editable type and outlined artwork. Current Rasmly also supports the Create Font workflow below. Desktop builds use installed system fonts and bundled fonts. For your own font files, use the `Fonts` folder inside the Rasmly settings folder (for example, `~/.config/vectorcraft/Fonts` on Linux). In portable mode this is `RasmlyData/Fonts` beside the application when there is no non-empty `VECTORCRAFT_CONFIG_DIR` override and `VECTORCRAFT_NO_PREFS` is unset. A non-empty configuration-directory override uses its `Fonts` subfolder. With `VECTORCRAFT_NO_PREFS` set and no override, the platform settings folder’s `Fonts` subfolder is used. The web app uses deployment fonts and supports adding font files until the page reloads. Add them again after a reload to keep text using those fonts.
 
 ## Getting started with the Type Tool
 
@@ -27,7 +27,7 @@ The lettering steps apply to editable type and outlined artwork. Current VectorC
 7. To change only part of the text, select **Type Tool**, click into the text and drag across the
    characters before using the Character panel. Press **Escape** when finished. Keep the text
    editable until its wording, font and spacing are settled.
-8. Choose **File → Save As…**, select the **VectorCraft** format, and save the document as
+8. Choose **File → Save As…**, select the **Rasmly** format, and save the document as
    `lettering-editable.vectorcraft`.
 
 The desktop app scans system fonts and loads faces as needed. If you install a font while it is
@@ -38,7 +38,7 @@ open, use **Refresh Font List** in the Character panel's menu if needed. On the 
 Create Outlines replaces text with vector paths. You can reshape those paths, but you can no longer
 edit the words or choose a different font for them with the Type Tool.
 
-1. Keep the editable file saved above. Choose **File → Save As…** again, select **VectorCraft**,
+1. Keep the editable file saved above. Choose **File → Save As…** again, select **Rasmly**,
    and save as `lettering-outlines.vectorcraft`. Continue in this second file so later saves do not
    overwrite your editable original.
 2. With **Selection Tool** (**V**), select the text object you want to convert.
@@ -83,7 +83,7 @@ a ligature, which becomes a single glyph outline.
 - **Create an installable font:** SVG and PDF exports are artwork, not TTF/OTF files. Renaming their
   extension does not turn them into fonts.
 
-## Can VectorCraft create a font file?
+## Can Rasmly create a font file?
 
 Yes. Choose **Type → Create Font…** to author and export a font from character artboards, or to import existing TTF, OTF, WOFF or WOFF2 outlines into an editable drawing.
 
@@ -92,7 +92,7 @@ Yes. Choose **Type → Create Font…** to author and export a font from charact
 3. Preview sample text. Check the glyph outlines and coverage for the character sets you want to support.
 4. Export the font as TTF, OTF, WOFF or WOFF2. The dialog also supports SVG fonts, UFOZ archives, family collections, web font packages and printable PDF specimens. For TTC and OTC family collections, keep the two to four drawings you intend to include open and click **Save Settings** in each. Each needs a distinct family style. The editor includes all open drawings with the active drawing’s saved family name. Close unwanted drawings of that family before exporting. An unsaved family-name change can leave a drawing out.
 
-Click **Save Settings**, then save the VectorCraft document to keep the font family, metrics and other choices. Exporting uses the current settings without saving them in the document. Create Font also supports color glyph layers and palettes, variable axes, OpenType features and metadata. Export a variable OpenType font as OTF to keep its cubic CFF2 outlines and authored variation axes. See [Type parity](type-parity.md) for the current feature scope.
+Click **Save Settings**, then save the Rasmly document to keep the font family, metrics and other choices. Exporting uses the current settings without saving them in the document. Create Font also supports color glyph layers and palettes, variable axes, OpenType features and metadata. Export a variable OpenType font as OTF to keep its cubic CFF2 outlines and authored variation axes. See [Type parity](type-parity.md) for the current feature scope.
 
 Character panel spacing formats the selected text in your drawing. Set font-wide glyph metrics and kerning in Create Font.
 

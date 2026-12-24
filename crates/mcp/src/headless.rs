@@ -172,7 +172,7 @@ impl Headless {
             }
             None if crate::ui_catalog::UI_COMMANDS.iter().any(|(cid, ..)| *cid == id) => {
                 if id == "type.addSessionFonts" {
-                    return Err("`type.addSessionFonts` is available only in the VectorCraft web app".into());
+                    return Err("`type.addSessionFonts` is available only in the Rasmly web app".into());
                 }
                 return Err(format!("`{id}` is a desktop UI command (`ui: true`): it {}", crate::agents::NEEDS_WINDOW));
             }

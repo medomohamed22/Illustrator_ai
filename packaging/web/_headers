@@ -11,7 +11,7 @@
 /index.html
   Cache-Control: no-cache
 
-/vectorcraft-plugin-worker*
+/rasmly-plugin-worker*
   Cache-Control: no-cache
 
 /fonts/*

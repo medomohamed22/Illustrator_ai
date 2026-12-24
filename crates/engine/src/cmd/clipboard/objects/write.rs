@@ -107,7 +107,7 @@ pub(super) struct Writer<'a> {
 
 impl<'a> Writer<'a> {
     pub(super) fn new(clip: &'a Clipboard, offer_limit: usize) -> Self {
-        let generator = Generator { app: "VectorCraft".into(), version: env!("CARGO_PKG_VERSION").into() };
+        let generator = Generator { app: "Rasmly".into(), version: env!("CARGO_PKG_VERSION").into() };
         let mut w = Self {
             clip,
             doc: clip.to_document(),

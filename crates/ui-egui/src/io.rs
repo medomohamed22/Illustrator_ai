@@ -90,9 +90,9 @@ mod tests {
     #[cfg(not(target_arch = "wasm32"))]
     fn settings_export_names_include_the_current_date() {
         let before = chrono::Local::now().format("%Y-%m-%d").to_string();
-        let name = dated_settings_filename("VectorCraft Preferences", "json");
+        let name = dated_settings_filename("Rasmly Preferences", "json");
         let after = chrono::Local::now().format("%Y-%m-%d").to_string();
-        assert!(name == format!("VectorCraft Preferences {before}.json") || name == format!("VectorCraft Preferences {after}.json"));
+        assert!(name == format!("Rasmly Preferences {before}.json") || name == format!("Rasmly Preferences {after}.json"));
     }
 
     /// An app whose writer records what it is given.

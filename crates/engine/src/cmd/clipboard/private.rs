@@ -24,7 +24,7 @@ use super::{OBJECTS, objects};
 use crate::cmd::{Result, bad};
 
 /// The private flavour's MIME type.
-pub const PRIVATE: &str = "application/x-vectorcraft-clip-v1";
+pub const PRIVATE: &str = "application/x-rasmly-clip-v1";
 
 const MAGIC: &[u8; 8] = b"VCCLIP\r\n";
 /// The version this build writes and the newest it reads.
@@ -145,11 +145,11 @@ impl Clipboard {
     /// a newer version, or unpack to more than the clipboard carries. A copy from another process
     /// has no source document here.
     pub fn from_private(bytes: &[u8]) -> Result<Self> {
-        let rest = bytes.strip_prefix(MAGIC).ok_or_else(|| bad(CMD, "not a VectorCraft copy"))?;
+        let rest = bytes.strip_prefix(MAGIC).ok_or_else(|| bad(CMD, "not a Rasmly copy"))?;
         let (version, rest) = rest.split_first_chunk::<4>().ok_or_else(|| bad(CMD, "the copy is cut short"))?;
         let version = u32::from_le_bytes(*version);
         if version > VERSION {
-            return Err(bad(CMD, format!("the copy comes from a newer VectorCraft (version {version})")));
+            return Err(bad(CMD, format!("the copy comes from a newer Rasmly (version {version})")));
         }
         let (side_len, rest) = rest.split_first_chunk::<8>().ok_or_else(|| bad(CMD, "the copy is cut short"))?;
         let (doc_len, rest) = rest.split_first_chunk::<8>().ok_or_else(|| bad(CMD, "the copy is cut short"))?;

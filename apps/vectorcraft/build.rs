@@ -52,12 +52,12 @@ fn main() -> Result<(), String> {
     println!("cargo:rerun-if-env-changed=VECTORCRAFT_REQUIRE_WINRES");
     let mut res = winresource::WindowsResource::new();
     res.set_icon(build_channel::windows_icon_path(nightly))
-        .set("ProductName", if nightly { "VectorCraft Nightly" } else { "VectorCraft" })
-        .set("FileDescription", if nightly { "VectorCraft Nightly vector illustration editor" } else { "VectorCraft vector illustration editor" })
-        .set("CompanyName", "Learning Machines LLC")
+        .set("ProductName", if nightly { "Rasmly Nightly" } else { "Rasmly" })
+        .set("FileDescription", if nightly { "Rasmly Nightly vector illustration editor" } else { "Rasmly vector illustration editor" })
+        .set("CompanyName", "Rasmly contributors")
         .set("LegalCopyright", "Copyright (c) the VectorCraft authors. MIT OR Apache-2.0.")
-        .set("OriginalFilename", "vectorcraft.exe")
-        .set("InternalName", "vectorcraft");
+        .set("OriginalFilename", "rasmly.exe")
+        .set("InternalName", "rasmly");
     if nightly {
         // The Launcher verifies the PE ProductVersion against the exact feed identity, not FileVersion.
         res.set("ProductVersion", &built_version);

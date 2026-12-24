@@ -110,14 +110,13 @@ fn stopped_prompt(fields: &Value) -> StandardPrompt {
     let items = stopped_items(fields);
     let (text, proceed) = if let [item] = items.as_slice() {
         let text = crate::i18n::fmt(
-            tl!("The last launch of VectorCraft stopped while the plug-in {name} was loading. It may not be what stopped it."),
+            tl!("The last launch of Rasmly stopped while the plug-in {name} was loading. It may not be what stopped it."),
             &[("name", &item.label())],
         );
         (text, tl!("Disable and Continue").to_string())
     } else {
         let mut text =
-            tl!("The last launch of VectorCraft stopped while these plug-ins were loading. Any one of them, or none, may be what stopped it.")
-                .to_string();
+            tl!("The last launch of Rasmly stopped while these plug-ins were loading. Any one of them, or none, may be what stopped it.").to_string();
         text.push('\n');
         for item in &items {
             // A name made safe to show: control and reordering characters removed, bounded.
@@ -170,7 +169,7 @@ pub fn open(app: &mut VectorcraftApp) -> Result<Value, String> {
     let mut params = Vec::new();
     if safe_mode::active() {
         params.push(
-            Param::read_only_text("note", "", tl!("VectorCraft is in Safe Mode: no plug-ins load or run until it starts normally.").to_string())
+            Param::read_only_text("note", "", tl!("Rasmly is in Safe Mode: no plug-ins load or run until it starts normally.").to_string())
                 .full_width(),
         );
     }

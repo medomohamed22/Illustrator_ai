@@ -113,7 +113,7 @@ pub use tags::check_tagged;
 use vectorcraft_doc::Document;
 
 /// The application's name, which the built-in presets and their descriptions carry.
-pub const APP: &str = "VectorCraft";
+pub const APP: &str = "Rasmly";
 
 /// Export options: the Save PDF settings plus what one export run decides (pages, title, date).
 #[derive(Clone, Debug, Default)]

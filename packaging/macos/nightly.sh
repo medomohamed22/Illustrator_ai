@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # App-owned GUI-only Nightly for macOS, compile step only (no signing material):
 #
-#   $DIST/vectorcraft-<version>-macos-$ARCH-nightly.zip   VectorCraft Nightly.app, unsigned
+#   $DIST/rasmly-<version>-macos-$ARCH-nightly.zip   Rasmly Nightly.app, unsigned
 #
 # Usage: packaging/macos/nightly.sh --arch aarch64|x86_64
 #
@@ -33,14 +33,14 @@ nightly_refuse_signing_env
 nightly_init macos "$ARCH" "$ARCH-apple-darwin"
 # Keep in sync with LSMinimumSystemVersion in Info.plist.in (as package.sh).
 export MACOSX_DEPLOYMENT_TARGET=11.0
-OUTPUT="$DIST/vectorcraft-$VERSION-macos-$ARCH-nightly.zip"
+OUTPUT="$DIST/rasmly-$VERSION-macos-$ARCH-nightly.zip"
 [[ ! -e "$OUTPUT" && ! -L "$OUTPUT" ]] || nightly_die 'refusing to replace an existing nightly archive'
 nightly_compile_gui
 
 APP="$NIGHTLY_WORK/stage/$MAC_NIGHTLY_APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources/docs"
-cp "$NIGHTLY_GUI" "$APP/Contents/MacOS/VectorCraft"
-chmod 755 "$APP/Contents/MacOS/VectorCraft"
+cp "$NIGHTLY_GUI" "$APP/Contents/MacOS/Rasmly"
+chmod 755 "$APP/Contents/MacOS/Rasmly"
 cp "$ROOT/assets/app-icon/vectorcraft-nightly.icns" "$APP/Contents/Resources/vectorcraft-nightly.icns"
 # Launcher admits notices under Resources/docs, not beside the icon.
 nightly_copy_notices "$APP/Contents/Resources/docs"

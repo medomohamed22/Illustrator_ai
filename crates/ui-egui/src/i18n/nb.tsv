@@ -14,7 +14,7 @@
 # Clean-room: every entry is written from the plain meaning of the English label using ordinary
 # Norwegian Bokmal vector-drawing vocabulary (ankerpunkt, bane, strek, fyll, monteringsflate,
 # banefinner ...). No proprietary localisation resource, string table or product UI was
-# consulted or copied; add entries the same way. Product and technology names (VectorCraft,
+# consulted or copied; add entries the same way. Product and technology names (Rasmly,
 # ArtCraft, SVG, OpenType, CMYK, Lab ...) stay in Latin letters; the trailing "..." of dialog
 # commands is kept. Terms shared with PhotoCraft use the same words as its nb catalog
 # (lag, utvalg, innstillinger, blandingsmodus ...), so the two apps read alike.
@@ -101,7 +101,7 @@
 	A new preset starting from the selected one	Et nytt forhåndsvalg som starter fra det valgte
 	A saved copy of the selected preset	En lagret kopi av det valgte forhåndsvalget
 	About	Om
-	About VectorCraft	Om VectorCraft
+	About Rasmly	Om Rasmly
 	Above Text	Over tekst
 	Absolute	Absolutt
 	Absolute Colorimetric	Absolutt kolorimetrisk
@@ -266,7 +266,7 @@
 	Appearance of Black	Utseende for svart
 	Appearance panel	Utseendepanel
 	Applied Filters	Brukte filtre
-	Applies the next time VectorCraft starts.	Brukes neste gang VectorCraft starter.
+	Applies the next time Rasmly starts.	Brukes neste gang Rasmly starter.
 	Applies when the linked file is relinked or updated.	Brukes når den koblede filen kobles til på nytt eller oppdateres.
 	Apply	Bruk
 	Apply Brush	Bruk pensel
@@ -1132,7 +1132,7 @@
 	Diamond	Diamant
 	Diamond (open)	Diamant (åpen)
 	Difference	Differanse
-	Differences from VectorCraft Default:	Forskjeller fra VectorCraft-standard:
+	Differences from Rasmly Default:	Forskjeller fra Rasmly-standard:
 	Differences from [Default]:	Forskjeller fra [standard]:
 	Differences from {preset}:	Forskjeller fra {preset}:
 	Diffuse	Spre
@@ -1313,7 +1313,7 @@
 	EPS Options	EPS-valg
 	EPS Options Dialog	Dialog for EPS-valg
 	Each Design Represents:	Hvert design representerer:
-	Each entry of the file is matched to a VectorCraft tool, command or panel. Check the matches and answer what is left.	Hver oppføring i filen kobles til et VectorCraft-verktøy, en kommando eller et panel. Kontroller koblingene og svar på det som gjenstår.
+	Each entry of the file is matched to a Rasmly tool, command or panel. Check the matches and answer what is left.	Hver oppføring i filen kobles til et Rasmly-verktøy, en kommando eller et panel. Kontroller koblingene og svar på det som gjenstår.
 	Each page prints as one image, at the document's raster effects resolution.	Hver side skrives ut som ett bilde, med dokumentets oppløsning for rastereffekter.
 	Each run may take up to {minutes} minutes and do {times} times the work other plug-ins may. It runs in the background, and you can cancel it.	Hver kjøring kan ta opptil {minutes} minutter og gjøre {times} ganger så mye arbeid som andre programtillegg kan. Den kjører i bakgrunnen, og du kan avbryte den.
 	Earth Tones	Jordtoner
@@ -1930,7 +1930,7 @@
 	Hide Thumbnails	Skjul miniatyrer
 	Hide Transparency Grid	Skjul gjennomsiktighetsrutenett
 	Hide Units	Skjul enheter
-	Hide VectorCraft	Skjul VectorCraft
+	Hide Rasmly	Skjul Rasmly
 	Hide Video Rulers	Skjul videolinjaler
 	High	Høy
 	High (300 ppi)	Høy (300 ppi)
@@ -2034,7 +2034,7 @@
 	Import…	Importer…
 	In Merge Mode, Clicking Stroke Splits the Path	I sammenslåingsmodus deler et klikk på streken banen
 	In Tangent Handles	Innkommende tangenthåndtak
-	In VectorCraft	I VectorCraft
+	In Rasmly	I Rasmly
 	In the File	I filen
 	In the selected objects	I de valgte objektene
 	In:	Inn:
@@ -2159,7 +2159,7 @@
 	Keep this row's colors (exclude)	Behold denne radens farger (utelat)
 	Keep visible surfaces only when expanding	Behold bare synlige flater ved utvidelse
 	Keep:	Behold:
-	Keeps the document editable: VectorCraft reopens the PDF with nothing lost. For files you'll edit again.	Holder dokumentet redigerbart: VectorCraft åpner PDF-en igjen uten at noe går tapt. For filer du skal redigere på nytt.
+	Keeps the document editable: Rasmly reopens the PDF with nothing lost. For files you'll edit again.	Holder dokumentet redigerbart: Rasmly åpner PDF-en igjen uten at noe går tapt. For filer du skal redigere på nytt.
 	Kerning	Kniping
 	Key Color:	Nøkkelfarge:
 	Keyboard Increment	Tastaturtrinn
@@ -2870,7 +2870,7 @@
 	Open this dialog with these settings next time	Åpne denne dialogen med disse innstillingene neste gang
 	Open this setting's help page	Åpne hjelpesiden for denne innstillingen
 	OpenType Features	OpenType-funksjoner
-	Opening it left out what VectorCraft can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	Da filen ble åpnet, ble innhold som VectorCraft ennå ikke kan lese ({what}), utelatt. Hvis du overskriver filen, går dette innholdet tapt for godt. Lagre under et annet navn for å beholde det.
+	Opening it left out what Rasmly can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	Da filen ble åpnet, ble innhold som Rasmly ennå ikke kan lese ({what}), utelatt. Hvis du overskriver filen, går dette innholdet tapt for godt. Lagre under et annet navn for å beholde det.
 	Opens files in other apps	Åpner filer i andre programmer
 	Opens network connections	Åpner nettverksforbindelser
 	Open…	Åpne…
@@ -3244,7 +3244,7 @@
 	Quarter Space	Kvartmellomrom
 	Quick Actions	Hurtighandlinger
 	Quickly start a new file	Start en ny fil raskt
-	Quit VectorCraft	Avslutt VectorCraft
+	Quit Rasmly	Avslutt Rasmly
 	RECENT	NYLIG
 	RECENT (1)	NYLIG (1)
 	RGB Color	RGB-farge
@@ -4697,9 +4697,9 @@ theme	Appearance	Utseende
 	User Symbol Library 9	Brukerbibliotek for symboler 9
 	Vector Effects	Vektoreffekter
 	Vector Halftone…	Vektorhalvtoning…
-	VectorCraft Help…	Hjelp for VectorCraft…
-	VectorCraft Title Bar on Every Desktop	VectorCrafts tittellinje på hvert skrivebord
-	VectorCraft on GitHub	VectorCraft på GitHub
+	Rasmly Help…	Hjelp for Rasmly…
+	Rasmly Title Bar on Every Desktop	Rasmlys tittellinje på hvert skrivebord
+	Rasmly on GitHub	Rasmly på GitHub
 	Vertical Align Bottom	Juster vertikalt etter underkant
 	Vertical Align Center	Juster vertikalt etter midten
 	Vertical Align Top	Juster vertikalt etter overkant
@@ -4760,7 +4760,7 @@ theme	Appearance	Utseende
 	Standard Vertical Roman Alignment	Standardjustering for vertikal latinsk tekst
 	Start Tile	Startflis
 	Start arrowhead	Start-pilspiss
-	Start from VectorCraft Defaults	Start fra VectorCraft-standardene
+	Start from Rasmly Defaults	Start fra Rasmly-standardene
 	Static Symbol	Statisk symbol
 	Step	Trinn
 	Step by Step	Steg for steg
@@ -4819,8 +4819,8 @@ theme	Appearance	Utseende
 	The edge of the paper the printer can't reach: the art goes inside it, and the preview shows it dashed.	Kanten av arket som skriveren ikke når: grafikken legges innenfor den, og forhåndsvisningen viser den stiplet.
 	The file is too large to read in full, so only its first part is listed.	Filen er for stor til å leses i sin helhet, så bare første del er listet opp.
 	The key color becomes the stroke color. The other colors shift their hue by the same amount and keep their saturation and brightness.	Nøkkelfargen blir strekfargen. De andre fargene får fargetonen forskjøvet like mye og beholder metningen og lysstyrken.
-	The last launch of VectorCraft stopped while the plug-in {name} was loading. It may not be what stopped it.	Forrige oppstart av VectorCraft stoppet mens programtillegget {name} ble lastet inn. Det var kanskje ikke det som stoppet den.
-	The name in the save panel was “{typed}”; VectorCraft added the file type's extension. Replacing the file overwrites its contents.	Navnet i lagre-panelet var «{typed}»; VectorCraft la til filtypens filendelse. Erstattes filen, overskrives innholdet.
+	The last launch of Rasmly stopped while the plug-in {name} was loading. It may not be what stopped it.	Forrige oppstart av Rasmly stoppet mens programtillegget {name} ble lastet inn. Det var kanskje ikke det som stoppet den.
+	The name in the save panel was “{typed}”; Rasmly added the file type's extension. Replacing the file overwrites its contents.	Navnet i lagre-panelet var «{typed}»; Rasmly la til filtypens filendelse. Erstattes filen, overskrives innholdet.
 	The page as it prints	Siden slik den skrives ut
 	The plug-in is computing…	Programtillegget regner…
 	The plug-in writes the whole document.	Programtillegget skriver hele dokumentet.
@@ -4913,13 +4913,13 @@ theme	Appearance	Utseende
 	Variable Width Profile	Profil for variabel bredde
 	Vector Halftone	Vektorhalvtoning
 	Vector illustration — fast, open, scriptable.	Vektorillustrasjon – rask, åpen, skriptbar.
-	VectorCraft Updates	Oppdateringer for VectorCraft
-	VectorCraft copies the fonts to {folder}.	VectorCraft kopierer skrifttypene til {folder}.
-	VectorCraft didn't quit normally last time. These documents had unsaved changes:	VectorCraft ble ikke avsluttet normalt forrige gang. Disse dokumentene hadde ulagrede endringer:
-	VectorCraft documents: one locked object, updated when the file changes.	VectorCraft-dokumenter: ett låst objekt, som oppdateres når filen endres.
-	VectorCraft is in Safe Mode: no plug-ins load or run until it starts normally.	VectorCraft er i sikkermodus: ingen programtillegg lastes eller kjører før normal oppstart.
-	VectorCraft read this script without running it.	VectorCraft leste dette skriptet uten å kjøre det.
-	VectorCraft {release} and later (version {n})	VectorCraft {release} og senere (versjon {n})
+	Rasmly Updates	Oppdateringer for Rasmly
+	Rasmly copies the fonts to {folder}.	Rasmly kopierer skrifttypene til {folder}.
+	Rasmly didn't quit normally last time. These documents had unsaved changes:	Rasmly ble ikke avsluttet normalt forrige gang. Disse dokumentene hadde ulagrede endringer:
+	Rasmly documents: one locked object, updated when the file changes.	Rasmly-dokumenter: ett låst objekt, som oppdateres når filen endres.
+	Rasmly is in Safe Mode: no plug-ins load or run until it starts normally.	Rasmly er i sikkermodus: ingen programtillegg lastes eller kjører før normal oppstart.
+	Rasmly read this script without running it.	Rasmly leste dette skriptet uten å kjøre det.
+	Rasmly {release} and later (version {n})	Rasmly {release} og senere (versjon {n})
 	Vectors	Vektorer
 	Version {version} — open-source vector illustration in pure Rust.	Versjon {version} — vektorillustrasjon med åpen kildekode i ren Rust.
 	Vertical Dividers:	Vertikale skillelinjer:
@@ -4938,7 +4938,7 @@ theme	Appearance	Utseende
 	Warp Options	Forvrengningsalternativer
 	Web Shift	Web-justering
 	Web Snap:	Fest til webfarger:
-	Welcome to VectorCraft	Velkommen til VectorCraft
+	Welcome to Rasmly	Velkommen til Rasmly
 	Widget Position:	Kontrollens plassering:
 	Width Point Edit	Rediger breddepunkt
 	Word Spacing:	Ordmellomrom:
@@ -5062,7 +5062,7 @@ swatch	[Registration]	[Passmerke]
 @msg	Invalid dimension offset	Ugyldig forskyvning av målet
 @msg	Invalid point	Ugyldig punkt
 @msg	Join: a subpath went missing	Føy sammen: en delbane forsvant
-@msg	Lock Workspace is not available in VectorCraft	Lås arbeidsområde er ikke tilgjengelig i VectorCraft
+@msg	Lock Workspace is not available in Rasmly	Lås arbeidsområde er ikke tilgjengelig i Rasmly
 @msg	Move Panel to New Window is not available: floating panels stay in the main window	Flytt panel til nytt vindu er ikke tilgjengelig: flytende paneler blir værende i hovedvinduet
 @msg	Offset Path: the path is too complex to offset	Forskyv bane: banen er for kompleks til å forskyves
 @msg	Offset Path: {e}	Forskyv bane: {e}
@@ -5241,7 +5241,7 @@ swatch	[Registration]	[Passmerke]
 @msg	`{_1}` would be overwritten by the package: choose a different folder or name	`{_1}` ville blitt overskrevet av pakken: velg en annen mappe eller et annet navn
 @msg	`{file}` has no art to place	`{file}` har ingen grafikk å plassere
 @msg	`{file}` is over {_1} MB	`{file}` er over {_1} MB
-@msg	`{f}` belongs to a VectorCraft that is running	`{f}` tilhører en forekomst av VectorCraft som kjører
+@msg	`{f}` belongs to a Rasmly that is running	`{f}` tilhører en forekomst av Rasmly som kjører
 @msg	`{f}` is the copy of a document open now	`{f}` er kopien av et dokument som er åpent nå
 @msg	`{id}` is no writable format (see document.formats)	`{id}` er ikke et skrivbart format (se document.formats)
 @msg	`{id}` isn't a loaded library	`{id}` er ikke et innlastet bibliotek
@@ -5440,8 +5440,8 @@ swatch	[Registration]	[Passmerke]
 @msg	can't linearise the PDF: {why}	kan ikke linearisere PDF-en: {why}
 @msg	can't open `{_1}`: {_2}	kan ikke åpne `{_1}`: {_2}
 @msg	can't open `{_1}`: {e}	kan ikke åpne `{_1}`: {e}
-@msg	can't open `{name}`: not a format VectorCraft reads (see document.formats)	kan ikke åpne `{name}`: ikke et format VectorCraft leser (se document.formats)
-@msg	can't place `{name}`: not a format VectorCraft reads (see document.formats)	kan ikke plassere `{name}`: ikke et format VectorCraft leser (se document.formats)
+@msg	can't open `{name}`: not a format Rasmly reads (see document.formats)	kan ikke åpne `{name}`: ikke et format Rasmly leser (se document.formats)
+@msg	can't place `{name}`: not a format Rasmly reads (see document.formats)	kan ikke plassere `{name}`: ikke et format Rasmly leser (se document.formats)
 @msg	can't read back the written PDF: {e}	kan ikke lese tilbake PDF-en som ble skrevet: {e}
 @msg	can't read this Word document: {why}	kan ikke lese dette Word-dokumentet: {why}
 @msg	can't write .{e} images: use .png, .jpg, .gif, .webp, .tif or .bmp	kan ikke skrive .{e}-bilder: bruk .png, .jpg, .gif, .webp, .tif eller .bmp
@@ -5880,7 +5880,7 @@ swatch	[Registration]	[Passmerke]
 @msg	not a stored or deflated central record	ikke en ukomprimert eller DEFLATE-komprimert oppføring i sentralkatalogen
 @msg	not a valid SVGZ file: {e}	ikke en gyldig SVGZ-fil: {e}
 @msg	not an RTF file: it doesn't start with {{\\rtf	ikke en RTF-fil: den begynner ikke med {{\\rtf
-@msg	not an image VectorCraft reads (see document.formats)	ikke et bilde VectorCraft kan lese (se document.formats)
+@msg	not an image Rasmly reads (see document.formats)	ikke et bilde Rasmly kan lese (se document.formats)
 @msg	not area type (text in a frame) outside perspective	ikke områdetekst (tekst i en ramme) utenfor perspektivet
 @msg	not editing an opacity mask	redigerer ikke en dekkevnemaske
 @msg	not type on a path outside perspective	ikke tekst på bane utenfor perspektivet
@@ -6113,8 +6113,8 @@ swatch	[Registration]	[Passmerke]
 @msg	the Word document has too much text to place as type (at most {_1} MB)	Word-dokumentet har for mye tekst til å plasseres som tekst (høyst {_1} MB)
 @msg	the Word document is encrypted or protected with a password; save it without one to place it	Word-dokumentet er kryptert eller passordbeskyttet. Lagre det uten passord for å plassere det.
 @msg	the Word document is too large to place (its {name} stream holds more than {_1} MB)	Word-dokumentet er for stort til å plasseres ({name}-strømmen har mer enn {_1} MB)
-@msg	the Word document was last saved with fast save, which VectorCraft doesn't read; save it again with fast save turned off	Word-dokumentet ble sist lagret med hurtiglagring, som VectorCraft ikke leser; lagre det på nytt med hurtiglagring slått av
-@msg	the Word document was saved by Word 6.0 or Word 95, which VectorCraft doesn't read; save it as a Word 97-2003 document	Word-dokumentet ble lagret med Word 6.0 eller Word 95, som VectorCraft ikke leser; lagre det som et Word 97-2003-dokument
+@msg	the Word document was last saved with fast save, which Rasmly doesn't read; save it again with fast save turned off	Word-dokumentet ble sist lagret med hurtiglagring, som Rasmly ikke leser; lagre det på nytt med hurtiglagring slått av
+@msg	the Word document was saved by Word 6.0 or Word 95, which Rasmly doesn't read; save it as a Word 97-2003 document	Word-dokumentet ble lagret med Word 6.0 eller Word 95, som Rasmly ikke leser; lagre det som et Word 97-2003-dokument
 @msg	the Word document's text is made of more than {MAX_PIECES} pieces, too many to place	teksten i Word-dokumentet består av flere enn {MAX_PIECES} biter, for mange å plassere
 @msg	the action set ids are not a list	id-ene til handlingssettene er ikke en liste
 @msg	the active paint is not a gradient	den aktive fargen er ikke en gradient
@@ -6557,7 +6557,7 @@ swatch	[Registration]	[Passmerke]
 	Turn On Font and Language Pack Downloads	Slå på nedlasting av skrifter og språkpakker
 	Updating the centerline preview…	Oppdaterer forhåndsvisningen av midtlinjen…
 	Use Print Artboard Settings	Bruk utskriftens innstillinger for monteringsflater
-	VectorCraft Defaults	Standardinnstillinger for VectorCraft
+	Rasmly Defaults	Standardinnstillinger for Rasmly
 	• A filter or command can read eligible artwork on the active layer.	• Et filter eller en kommando kan lese grafikk som oppfyller vilkårene, på det aktive laget.
 	• A filter or command can read eligible artwork throughout the active document.	• Et filter eller en kommando kan lese grafikk som oppfyller vilkårene, i hele det aktive dokumentet.
 	Type	Tekst

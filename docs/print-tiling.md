@@ -3,14 +3,14 @@
 ## Overview
 
 Use tiled printing to spread a large poster, sign or sewing pattern across several sheets of A4,
-Letter or other paper. VectorCraft divides the drawing into numbered tiles at the scale you choose.
+Letter or other paper. Rasmly divides the drawing into numbered tiles at the scale you choose.
 Overlap repeats part of the drawing on adjacent sheets to help you align them after printing.
 
 ## Print a poster on multiple sheets
 
-1. Open your drawing in VectorCraft. For a full-size pattern, check that the drawing has the intended
+1. Open your drawing in Rasmly. For a full-size pattern, check that the drawing has the intended
    dimensions before printing.
-2. Choose **File → Print…** to open VectorCraft's **Print** dialog. In **Printer**, select your printer
+2. Choose **File → Print…** to open Rasmly's **Print** dialog. In **Printer**, select your printer
    or **PDF File** to save the tiled job as a PDF.
 3. In **General**, under **Artboards**, choose **All** or **Range:** to select the artboards to print.
    For example, use **Range:** `1` for the first artboard. Choose **Ignore Artboards (all the art as
@@ -19,8 +19,8 @@ Overlap repeats part of the drawing on adjacent sheets to help you align them af
    Choose **Custom** to enter **Width** and **Height**. Custom paper dimensions can be as small as 3 pt (#11996), subject to the printer’s supported page sizes. **Auto-Rotate (turn the paper to each artboard)**
    is on by default. Turn it off to choose a fixed **Orientation**, such as **Portrait** or **Landscape**.
 5. In **Advanced**, set **Unprintable margin** to allow for the edges your printer cannot print.
-   VectorCraft uses one value for all four edges; use a value that covers the printer's largest
-   required margin. The default is zero, and VectorCraft does not read this value from the printer.
+   Rasmly uses one value for all four edges; use a value that covers the printer's largest
+   required margin. The default is zero, and Rasmly does not read this value from the printer.
 6. Return to **General**. Under **Options**, set **Scaling** to **Tile Imageable Areas** or
    **Tile Full Pages** (see [Choose a tiling mode](#choose-a-tiling-mode)). Set **Scale**, both **W**
    and **H**, to `100%` to keep the drawing's size. Use the same percentage in both fields to keep
@@ -35,20 +35,20 @@ Overlap repeats part of the drawing on adjacent sheets to help you align them af
    shows the paper size and scale. Check **Summary** for warnings or invalid settings.
 9. Keep **Tile Range** empty to print every tile, or enter a range such as `1-3, 5` to print a subset.
    Check the preview again after changing the range.
-10. Click **Print**. With a printer selected, VectorCraft sends the laid-out job to the system's print
+10. Click **Print**. With a printer selected, Rasmly sends the laid-out job to the system's print
     service. With **PDF File** selected, it asks where to save the PDF, with one page per printed
     tile for each copy in composite output. **Done** keeps the print settings with the document
     without printing; save the document to retain them for next time.
 
 Gutter is unavailable while tiling (#11668). The print preview honors Reverse Order and includes printable artboard backgrounds (#12138, #12355).
 
-The tiling controls belong to VectorCraft's **Print** dialog on Windows, macOS and Linux.
+The tiling controls belong to Rasmly's **Print** dialog on Windows, macOS and Linux.
 **Setup…**, beside **Printer**, opens the system's printer settings, whose interface varies by
 platform. On Windows it shows the printer driver's own dialog, and the jobs you print through the driver
 on that printer for the rest of the session use the print quality, media type and other options
 chosen there. The copies, collation, paper size, orientation and scaling still come from
-VectorCraft's **Print** dialog. Turn off the driver's pages per sheet, binding and poster options:
-VectorCraft leaves out their standard settings, but some drivers can still apply them. A job sent with **Send PDF directly (bypass driver)** does not use them. Set tiling in VectorCraft's **Scaling** list. Keep the printer's paper settings consistent
+Rasmly's **Print** dialog. Turn off the driver's pages per sheet, binding and poster options:
+Rasmly leaves out their standard settings, but some drivers can still apply them. A job sent with **Send PDF directly (bypass driver)** does not use them. Set tiling in Rasmly's **Scaling** list. Keep the printer's paper settings consistent
 with **Media**. In the web app, printing goes through the browser's print dialog; **PDF File**
 downloads the PDF.
 
@@ -61,7 +61,7 @@ printed sheet before printing the full job.
 
 Some Windows PCL drivers rewrite a custom page to a different physical size; the HP DesignJet
 Z5200ps V4, for example, turns a 1067 x 480 mm page into a square PCL page. In **Print**, under
-**Printer**, turn on **Send PDF directly (bypass driver)**. VectorCraft then writes the print-ready
+**Printer**, turn on **Send PDF directly (bypass driver)**. Rasmly then writes the print-ready
 PDF to the selected printer's Standard TCP/IP RAW port, so the printer's own PDF interpreter prints
 the PDF's page size. It needs a printer with PDF support and a RAW TCP/IP port; it bypasses the
 Windows driver's paper, colour and finishing settings. Leave it off for ordinary driver printing.

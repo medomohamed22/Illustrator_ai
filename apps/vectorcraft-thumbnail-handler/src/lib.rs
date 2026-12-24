@@ -39,17 +39,17 @@ pub mod setting;
 mod tests;
 
 /// The handler's class id: the key under `CLSID`, and the value of each extension's `ShellEx` key.
-pub const CLSID: &str = "{1971F5DA-D761-4655-AB25-6B3825BD1748}";
+pub const CLSID: &str = "{CE78069A-7D95-48C4-9970-C2D65FAE02CC}";
 /// [`CLSID`] as a number, the form COM compares.
-pub const CLSID_VALUE: u128 = 0x1971_f5da_d761_4655_ab25_6b38_25bd_1748;
+pub const CLSID_VALUE: u128 = 0xce78_069a_7d95_48c4_9970_c2d6_5fae_02cc;
 /// The `ShellEx` subkey that names an extension's thumbnail handler, the interface id of
 /// `IThumbnailProvider` (<https://learn.microsoft.com/windows/win32/shell/thumbnail-providers>).
 pub const THUMBNAIL_SHELL_EX: &str = "{e357fccd-a995-4576-b01f-234630154e96}";
 /// The extensions the handler is registered for: documents, documents under their former
-/// extension, and templates (the globs of `packaging/linux/ai.storyteller.vectorcraft.mime.xml`).
+/// extension, and templates (the globs of `packaging/linux/io.github.medomohamed22.rasmly.mime.xml`).
 pub const EXTENSIONS: &[&str] = &[".vectorcraft", ".drawcraft", ".vctemplate"];
 /// The description in the class key.
-pub const DESCRIPTION: &str = "VectorCraft document thumbnail handler";
+pub const DESCRIPTION: &str = "Rasmly document thumbnail handler";
 /// The largest file the handler reads, in bytes, the limit `vectorcraft-cli thumbnail` applies.
 pub const MAX_FILE: u64 = 256 << 20;
 /// The largest `--size` `vectorcraft-cli thumbnail` takes. Explorer asks for sizes up to 1024.
@@ -63,7 +63,7 @@ pub const DEADLINE: Duration = Duration::from_secs(25);
 /// How often the handler checks whether `vectorcraft-cli` has exited.
 const POLL: Duration = Duration::from_millis(10);
 /// The program the handler runs, in the DLL's folder.
-pub const CLI: &str = "vectorcraft-cli.exe";
+pub const CLI: &str = "rasmly-cli.exe";
 
 /// A picture in the layout Explorer takes: rows from top to bottom, 4 bytes per pixel in blue,
 /// green, red and alpha order, with the colors premultiplied by alpha.

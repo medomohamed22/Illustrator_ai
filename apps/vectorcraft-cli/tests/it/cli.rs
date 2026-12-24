@@ -176,11 +176,11 @@ fn a_missing_font_folder_is_reported() {
     let result = &lines.last().unwrap()["result"];
     if option_env!("VECTORCRAFT_EMBED_FONTS") == Some("1") {
         assert_eq!(result.get("warnings"), None, "{result}");
-        assert!(!stderr.contains("vectorcraft-cli: warning:"), "{stderr}");
+        assert!(!stderr.contains("rasmly-cli: warning:"), "{stderr}");
     } else {
         let warning = format!("font folder not found (looked in {}); text uses the other fonts", empty.display());
         assert_eq!(result["warnings"], json!([warning]), "{result}");
-        assert!(stderr.contains(&format!("vectorcraft-cli: warning: {warning}")), "{stderr}");
+        assert!(stderr.contains(&format!("rasmly-cli: warning: {warning}")), "{stderr}");
     }
 }
 
@@ -349,7 +349,7 @@ fn help_later_in_the_line_prints_the_usage() {
 fn help_as_an_option_value_goes_to_the_option() {
     let out = Command::new(crate::bin()).args(["run", "--cmd", "-h"]).output().unwrap();
     let err = String::from_utf8_lossy(&out.stderr);
-    assert!(!out.status.success() && err.contains("vectorcraft-cli: step 0 (-h):") && out.stdout.is_empty(), "{err}");
+    assert!(!out.status.success() && err.contains("rasmly-cli: step 0 (-h):") && out.stdout.is_empty(), "{err}");
     let out = Command::new(crate::bin()).args(["convert", "in.svg", "--range", "-h"]).output().unwrap();
     let err = String::from_utf8_lossy(&out.stderr);
     assert!(!out.status.success() && err.contains("convert needs IN and OUT") && out.stdout.is_empty(), "{err}");
@@ -635,7 +635,7 @@ fn exercise_mcp_core(
     assert_eq!(r["result"]["isError"], false, "{r}");
     let id: i64 = serde_json::from_str::<Value>(r["result"]["content"][0]["text"].as_str().unwrap()).unwrap()["id"].as_i64().unwrap();
 
-    mcp_send(stdin, json!({"jsonrpc":"2.0","id":8,"method":"resources/read","params":{"uri": format!("vectorcraft://object/{id}")}}));
+    mcp_send(stdin, json!({"jsonrpc":"2.0","id":8,"method":"resources/read","params":{"uri": format!("rasmly://object/{id}")}}));
     let r = mcp_recv(lines, notes, 8);
     let body: Value = serde_json::from_str(r["result"]["contents"][0]["text"].as_str().unwrap()).unwrap();
     assert_eq!(body["id"].as_i64(), Some(id), "{body}");
@@ -647,9 +647,9 @@ fn exercise_mcp_resource_errors(
     notes: &mut Vec<Value>,
 ) {
     // Unknown resources (-32002) and bad template values (-32602) stay apart.
-    mcp_send(stdin, json!({"jsonrpc":"2.0","id":9,"method":"resources/read","params":{"uri":"vectorcraft://nope" }}));
+    mcp_send(stdin, json!({"jsonrpc":"2.0","id":9,"method":"resources/read","params":{"uri":"rasmly://nope" }}));
     assert_eq!(mcp_recv(lines, notes, 9)["error"]["code"], -32002);
-    mcp_send(stdin, json!({"jsonrpc":"2.0","id":10,"method":"resources/read","params":{"uri":"vectorcraft://object/"}}));
+    mcp_send(stdin, json!({"jsonrpc":"2.0","id":10,"method":"resources/read","params":{"uri":"rasmly://object/"}}));
     assert_eq!(mcp_recv(lines, notes, 10)["error"]["code"], -32602);
 }
 

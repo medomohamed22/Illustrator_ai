@@ -17,7 +17,7 @@ pub struct AppSettings {
 
 impl Settings for AppSettings {
     const APP_ID: &'static str = "vectorcraft";
-    const FOLDER_NAME: &'static str = "VectorCraft";
+    const FOLDER_NAME: &'static str = "Rasmly";
     const SCHEMA_VERSION: u32 = 1;
 
     /// The last Export As is one choice: two windows' exports never save the format of one with the artboards of the other.

@@ -68,7 +68,7 @@ fn convert_compresses_native_files_on_request() {
     let pdf = tmp("compress-invalid.pdf");
     let rejected = Command::new(crate::bin()).args(["convert", &svg, &pdf, "--compress"]).output().unwrap();
     assert!(!rejected.status.success());
-    assert!(String::from_utf8_lossy(&rejected.stderr).contains("--compress requires native VectorCraft output"));
+    assert!(String::from_utf8_lossy(&rejected.stderr).contains("--compress requires native Rasmly output"));
     assert!(!std::path::Path::new(&pdf).exists());
 }
 
@@ -275,7 +275,7 @@ fn help_lists_readable_formats() {
 fn help_lists_perf_deep() {
     let out = ok(&["--help"]);
     assert!(
-        out.contains("vectorcraft-cli perf [--paths N] [--deep]") && out.contains("--deep also times") && out.contains("with the peak so far on"),
+        out.contains("rasmly-cli perf [--paths N] [--deep]") && out.contains("--deep also times") && out.contains("with the peak so far on"),
         "{out}"
     );
 }

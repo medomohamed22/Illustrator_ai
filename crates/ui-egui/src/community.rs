@@ -31,10 +31,10 @@ mod tests {
         let mut app = VectorcraftApp::new(vectorcraft_engine::Session::new(), Default::default());
         let ctx = crate::testing::ui_context();
         crate::menus::invoke(&mut app, "help.github", serde_json::json!({}));
-        assert_eq!(opened_in_frame(&mut app, &ctx), ["https://github.com/storytold/vectorcraft"]);
+        assert_eq!(opened_in_frame(&mut app, &ctx), ["https://github.com/medomohamed22/Illustrator_ai"]);
         // The control channel / MCP path returns the URL without opening a browser.
         let v = app.run("help.github", serde_json::json!({})).unwrap();
-        assert_eq!(v["url"], "https://github.com/storytold/vectorcraft");
+        assert_eq!(v["url"], "https://github.com/medomohamed22/Illustrator_ai");
         assert!(opened_in_frame(&mut app, &ctx).is_empty(), "nothing more is opened");
     }
 

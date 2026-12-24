@@ -83,7 +83,7 @@ const fn command(text: &'static str, id: &'static str) -> Step {
 pub const SKILLS: &[Skill] = &[
     Skill {
         id: "essentials",
-        title: tl_later!("Best of VectorCraft"),
+        title: tl_later!("Best of Rasmly"),
         tutorials: &[
             Tutorial {
                 id: "draw-and-color",

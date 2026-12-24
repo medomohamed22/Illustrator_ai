@@ -73,7 +73,7 @@ commands:
                   show where test corpora live; --download fetches PngSuite into corpus/pngsuite,
                   --affinity the pinned public Affinity documents into corpus/affinity, --scripts
                   the pinned public scripts of xtask/script-corpus.txt into corpus/scripts
-  bundle          build dist/VectorCraft.app (macOS) with assets/app-icon/vectorcraft.icns
+  bundle          build dist/Rasmly.app (macOS) with assets/app-icon/vectorcraft.icns
   font-folder [--packaged] <dest> [<program>...]
                   write the font folder desktop packages install beside the program into <dest>:
                   the assets/fonts faces other than Source Sans 3 Regular, and the faces of the

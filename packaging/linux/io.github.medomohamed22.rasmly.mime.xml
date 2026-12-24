@@ -4,15 +4,15 @@
      apps/vectorcraft/src/main.rs checks both files. -->
 <mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
   <mime-type type="application/x-vectorcraft">
-    <comment>VectorCraft document</comment>
-    <comment xml:lang="ru">Документ VectorCraft</comment>
-    <icon name="ai.storyteller.vectorcraft"/>
+    <comment>Rasmly document</comment>
+    <comment xml:lang="ru">Документ Rasmly</comment>
+    <icon name="io.github.medomohamed22.rasmly"/>
     <glob pattern="*.vectorcraft"/>
     <glob pattern="*.drawcraft"/>
   </mime-type>
   <mime-type type="application/x-vectorcraft-template">
-    <comment>VectorCraft template</comment>
-    <comment xml:lang="ru">Шаблон VectorCraft</comment>
+    <comment>Rasmly template</comment>
+    <comment xml:lang="ru">Шаблон Rasmly</comment>
     <sub-class-of type="application/x-vectorcraft"/>
     <glob pattern="*.vctemplate"/>
   </mime-type>

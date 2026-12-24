@@ -219,7 +219,7 @@ impl Fib {
         if field(2)? < 0x00C1 {
             return Err(bad(
                 cmd,
-                "the Word document was saved by Word 6.0 or Word 95, which VectorCraft doesn't read; save it as a Word 97-2003 document",
+                "the Word document was saved by Word 6.0 or Word 95, which Rasmly doesn't read; save it as a Word 97-2003 document",
             ));
         }
         let flags = field(10)?;

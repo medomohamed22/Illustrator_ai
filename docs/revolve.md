@@ -1,10 +1,10 @@
 # Revolve
 
-This initial implementation follows the scope agreed in [issue #605](https://github.com/storytold/vectorcraft/issues/605#issuecomment-6070543567).
+This initial implementation follows the scope agreed in [issue #605](https://github.com/medomohamed22/Illustrator_ai/issues/605#issuecomment-6070543567).
 
 Select a path, compound path, type, clipping group, blend, symbol instance, or a group or layer of them, then choose **Effect > 3D and Materials > Revolve**.
 On a group or layer, every visible member sweeps about one axis, as [the help page](https://helpx.adobe.com/illustrator/desktop/special-effects-styles/create-3d-graphics/create-3d-objects.html)
-describes for a group. The following rules are VectorCraft's own: type stays editable and sweeps as its glyph outlines,
+describes for a group. The following rules are Rasmly's own: type stays editable and sweeps as its glyph outlines,
 the shared axis lies on the chosen edge of the members' bounds together, and each member keeps its own paint.
 The faces of all members draw in one back-to-front order. The opacity, blending mode and opacity mask of a member,
 or of a group inside the group, apply once to all its faces. Where a face of another member lies between its faces
@@ -88,7 +88,7 @@ region between each open subpath and the axis, and the area the closed subpaths 
 fill rule, with one face for each region. A closed subpath that walls a hole leaves that hole open in the face of
 the region around it, and where closed subpaths overlap, the overlap is filled or left open as the fill rule fills
 it. A self-intersecting open subpath, or a self-intersecting closed subpath that is the only closed one, fills what
-the nonzero rule fills, with one face for each loop it encloses; this is VectorCraft's own rule. A cut side seen edge
+the nonzero rule fills, with one face for each loop it encloses; this is Rasmly's own rule. A cut side seen edge
 on is not drawn.
 The cut sides appear in preview, SVG/PDF export, Expand Appearance, Expand as Wireframes, Revolve (Classic) and
 exported 3D meshes. Cap does not make intersecting profiles into a watertight solid.
@@ -115,7 +115,7 @@ with the standard command.
 - One Revolve per source object. Edit its options rather than applying another.
 - Object-level Revolve uses the top visible fill, falling back to a stroke. Per-item Revolve uses that item's paint.
 - Shaded vector surfaces interpolate light across projected triangles with one to ten directional lights. Rendered mode supports shadows from each active light and samples PBR material textures. Graphics can wrap around the Revolve side. See [Shadows](three-d.md#shadows), [Material library](three-d.md#material-library) and [Graphics](three-d.md#graphics). Smoothing does not change the silhouette.
-- Faces are drawn back to front by the depths of their centers. When that order draws the nearer of two overlapping faces of a surface first, every pair of overlapping faces goes in the order of their depths at the middle of where they overlap; faces that lie in front of one another in a ring, so that no order draws them all correctly, give up the ring's own face that comes first by depth, as [Extrude & Bevel's do](three-d.md). The sort compares pairs and looks for rings within 4,000,000 steps in all (VectorCraft's own limit); the pairs past that keep the depths of their centers, and a ring past it is broken at the first face left by depth. When no face can go next, the sort creates ring-search lists only if the remaining steps cover a quarter of all recorded ordering pairs, including those involving drawn faces, and reuses existing lists while steps remain; without the lists, the first face left by depth goes next, even when it is outside the ring. Caps facing the camera cover their rim seams; a cap facing away is drawn behind the body except where it is nearer than a body face it overlaps. Intersecting profiles can have incorrect visibility.
+- Faces are drawn back to front by the depths of their centers. When that order draws the nearer of two overlapping faces of a surface first, every pair of overlapping faces goes in the order of their depths at the middle of where they overlap; faces that lie in front of one another in a ring, so that no order draws them all correctly, give up the ring's own face that comes first by depth, as [Extrude & Bevel's do](three-d.md). The sort compares pairs and looks for rings within 4,000,000 steps in all (Rasmly's own limit); the pairs past that keep the depths of their centers, and a ring past it is broken at the first face left by depth. When no face can go next, the sort creates ring-search lists only if the remaining steps cover a quarter of all recorded ordering pairs, including those involving drawn faces, and reuses existing lists while steps remain; without the lists, the first face left by depth goes next, even when it is outside the ring. Caps facing the camera cover their rim seams; a cap facing away is drawn behind the body except where it is nearer than a body face it overlaps. Intersecting profiles can have incorrect visibility.
 - Curves use sixteen samples per segment, and as few as four when a surface would otherwise pass its limits. Surfaces are limited to 16,384 profile points and 163,840 faces, the members of a group together. A straight segment takes one point, a curve takes at least four, and each contour takes one. Smooth shaded side quads become two triangles and share the face limit. A continuous cap retains its original radial mesh cost within this limit, and each region of a cut side counts as one face. Projected ring curves have a 0.001-point fitting tolerance and a shared 32,768-curve limit.
 - Axis, bounds and ordinary selection handles continue to refer to the editable 2D source profile.
 - Extrude & Bevel, Inflate and Rotate are described in [three-d.md](three-d.md). Ray-traced rendering remains outstanding. The open #13072 material catalogue PR adds optional AmbientCG materials to the existing document and local libraries.

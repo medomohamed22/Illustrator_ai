@@ -1,63 +1,63 @@
 {
-  "id": "vectorcraft",
-  "name": "VectorCraft",
-  "upgradeCode": "601C6437-08AE-4645-ADCC-27F036C2EA2F",
+  "id": "rasmly",
+  "name": "Rasmly",
+  "upgradeCode": "4E30BA05-4382-440B-BB29-124233C78671",
   "sources": [
-    "vectorcraft.wxs"
+    "rasmly.wxs"
   ],
   "icon": "assets/app-icon/vectorcraft.ico",
   "localization": [
-    "vectorcraft.en-us.wxl"
+    "rasmly.en-us.wxl"
   ],
   "extensions": [
     "UI",
     "Util"
   ],
   "payloads": [
-    "vectorcraft-cli.exe",
-    "vectorcraft.exe",
+    "rasmly-cli.exe",
+    "rasmly.exe",
     "vectorcraft_thumbnail_handler.dll"
   ],
   "registry": [
     [
       "-1",
-      "Software\\Microsoft\\Windows\\CurrentVersion\\App Paths\\vectorcraft.exe",
+      "Software\\Microsoft\\Windows\\CurrentVersion\\App Paths\\rasmly.exe",
       "",
       "[#VectorcraftExe]"
     ],
     [
       "-1",
-      "Software\\VectorCraft",
+      "Software\\Rasmly",
       "InstallDir",
       "[INSTALLFOLDER]"
     ],
     [
       "-1",
-      "Software\\VectorCraft",
+      "Software\\Rasmly",
       "DesktopShortcut",
       "#1"
     ],
     [
       "-1",
-      "Software\\VectorCraft",
+      "Software\\Rasmly",
       "StartMenuShortcut",
       "#1"
     ],
     [
       "-1",
-      "Software\\Classes\\CLSID\\{1971F5DA-D761-4655-AB25-6B3825BD1748}",
+      "Software\\Classes\\CLSID\\{CE78069A-7D95-48C4-9970-C2D65FAE02CC}",
       "",
-      "VectorCraft document thumbnail handler"
+      "Rasmly document thumbnail handler"
     ],
     [
       "-1",
-      "Software\\Classes\\CLSID\\{1971F5DA-D761-4655-AB25-6B3825BD1748}\\InprocServer32",
+      "Software\\Classes\\CLSID\\{CE78069A-7D95-48C4-9970-C2D65FAE02CC}\\InprocServer32",
       "",
       "[#ThumbnailHandlerDll]"
     ],
     [
       "-1",
-      "Software\\Classes\\CLSID\\{1971F5DA-D761-4655-AB25-6B3825BD1748}\\InprocServer32",
+      "Software\\Classes\\CLSID\\{CE78069A-7D95-48C4-9970-C2D65FAE02CC}\\InprocServer32",
       "ThreadingModel",
       "Apartment"
     ],
@@ -65,19 +65,19 @@
       "-1",
       "Software\\Classes\\.vectorcraft\\ShellEx\\{e357fccd-a995-4576-b01f-234630154e96}",
       "",
-      "{1971F5DA-D761-4655-AB25-6B3825BD1748}"
+      "{CE78069A-7D95-48C4-9970-C2D65FAE02CC}"
     ],
     [
       "-1",
       "Software\\Classes\\.drawcraft\\ShellEx\\{e357fccd-a995-4576-b01f-234630154e96}",
       "",
-      "{1971F5DA-D761-4655-AB25-6B3825BD1748}"
+      "{CE78069A-7D95-48C4-9970-C2D65FAE02CC}"
     ],
     [
       "-1",
       "Software\\Classes\\.vctemplate\\ShellEx\\{e357fccd-a995-4576-b01f-234630154e96}",
       "",
-      "{1971F5DA-D761-4655-AB25-6B3825BD1748}"
+      "{CE78069A-7D95-48C4-9970-C2D65FAE02CC}"
     ]
   ],
   "shortcuts": [

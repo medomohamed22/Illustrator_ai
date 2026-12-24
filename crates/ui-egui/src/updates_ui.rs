@@ -123,8 +123,8 @@ pub(crate) fn check(app: &mut VectorcraftApp) -> Result<Value, String> {
                 // One notice is enough: a second Check while it is open shows nothing new.
                 if !h.is_open::<HostedAlert>() {
                     h.open(HostedAlert::new(Alert::new(
-                        tl!("VectorCraft Updates").to_string(),
-                        tl!("VectorCraft Nightly's updates come from ArtCraft Launcher.").to_string(),
+                        tl!("Rasmly Updates").to_string(),
+                        tl!("Rasmly Nightly's updates come from ArtCraft Launcher.").to_string(),
                     )));
                 }
             });
@@ -144,10 +144,7 @@ pub(crate) fn check(app: &mut VectorcraftApp) -> Result<Value, String> {
     }
     #[cfg(target_arch = "wasm32")]
     dialogs.with(|h| {
-        h.open(HostedAlert::new(Alert::new(
-            tl!("VectorCraft Updates").to_string(),
-            tl!("Update check is not supported in the web browser.").to_string(),
-        )));
+        h.open(HostedAlert::new(Alert::new(tl!("Rasmly Updates").to_string(), tl!("Update check is not supported in the web browser.").to_string())));
     });
     Ok(Value::Null)
 }
@@ -332,8 +329,8 @@ mod tests {
         craft::update::Release {
             tag: "v99.0.0".into(),
             version: craft::update::parse_version("99.0.0"),
-            name: "VectorCraft 99.0.0".into(),
-            html_url: "https://github.com/storytold/vectorcraft/releases/tag/v99.0.0".into(),
+            name: "Rasmly 99.0.0".into(),
+            html_url: "https://github.com/medomohamed22/Illustrator_ai/releases/tag/v99.0.0".into(),
             ..Default::default()
         }
     }

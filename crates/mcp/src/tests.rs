@@ -231,7 +231,7 @@ fn serve_loop_writes_one_line_per_request() {
     let lines: Vec<Value> = String::from_utf8(out).unwrap().lines().map(|l| serde_json::from_str(l).unwrap()).collect();
     assert_eq!(lines.len(), 2);
     assert_eq!(lines[0]["result"]["protocolVersion"], PROTOCOL_VERSION);
-    assert_eq!(lines[0]["result"]["serverInfo"]["name"], "vectorcraft");
+    assert_eq!(lines[0]["result"]["serverInfo"]["name"], "rasmly");
     assert!(lines[0]["result"]["capabilities"]["tools"].is_object());
     assert!(lines[0]["result"]["capabilities"]["resources"].is_object());
     assert!(lines[1]["result"]["tools"].as_array().unwrap().len() >= 19);
@@ -361,10 +361,10 @@ fn headless_command_list_includes_ui_commands() {
     }
     let r = call(&mut s, 40, "command_run", json!({"id": "view.fitArtboard", "params": {}}));
     assert_eq!(r["isError"], true, "{r}");
-    assert!(text_of(&r).contains("needs the open VectorCraft window"), "{r}");
+    assert!(text_of(&r).contains("needs the open Rasmly window"), "{r}");
     let r = call(&mut s, 41, "command_run", json!({"id": "type.addSessionFonts", "params": {}}));
     assert_eq!(r["isError"], true, "{r}");
-    assert!(text_of(&r).contains("available only in the VectorCraft web app"), "{r}");
+    assert!(text_of(&r).contains("available only in the Rasmly web app"), "{r}");
 }
 
 /// Desktop commands that the app refuses for every automated request are not offered through
@@ -476,12 +476,12 @@ fn headless_end_to_end() {
     // Resources.
     let v = rpc(&mut s, 10, "resources/list", json!({}));
     assert_eq!(v["result"]["resources"].as_array().unwrap().len(), 4);
-    let v = rpc(&mut s, 11, "resources/read", json!({"uri": "vectorcraft://document"}));
+    let v = rpc(&mut s, 11, "resources/read", json!({"uri": "rasmly://document"}));
     let text = v["result"]["contents"][0]["text"].as_str().unwrap();
     assert!(serde_json::from_str::<Value>(text).unwrap()["layers"].is_array());
-    let v = rpc(&mut s, 12, "resources/read", json!({"uri": "vectorcraft://document/json"}));
+    let v = rpc(&mut s, 12, "resources/read", json!({"uri": "rasmly://document/json"}));
     assert!(v["result"]["contents"][0]["text"].as_str().unwrap().len() > 10);
-    let v = rpc(&mut s, 13, "resources/read", json!({"uri": "vectorcraft://nope"}));
+    let v = rpc(&mut s, 13, "resources/read", json!({"uri": "rasmly://nope"}));
     assert_eq!(v["error"]["code"], -32002);
 }
 
@@ -1131,7 +1131,7 @@ fn answer_dialog_needs_the_desktop_app() {
     let mut s = server();
     let r = call(&mut s, 1, "answer_dialog", json!({"action": "confirm"}));
     assert_eq!(r["isError"], true, "{r}");
-    assert!(text_of(&r).contains("needs the open VectorCraft window"), "{r}");
+    assert!(text_of(&r).contains("needs the open Rasmly window"), "{r}");
 }
 
 /// How long a fake app waits for [`Remote`] to connect or to send, and how long a test waits for

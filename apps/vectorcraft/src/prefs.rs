@@ -53,7 +53,7 @@ pub(crate) fn placement_store() -> Store {
 /// it, so `None` for any other folder (portable, `VECTORCRAFT_CONFIG_DIR`, even one naming the same
 /// path), whose placement was already kept in it, and when the two names are one folder (Linux).
 fn old_placement_file(dir: &Path, platform: Option<&Path>) -> Option<PathBuf> {
-    let old = dir.with_file_name("vectorcraft");
+    let old = dir.with_file_name("rasmly");
     (platform == Some(dir) && old != dir).then(|| old.join(PLACEMENT_FILE))
 }
 
@@ -123,9 +123,7 @@ impl Unsaved {
     /// For the store that opened with `report`.
     pub(crate) fn new(report: &LoadReport) -> Self {
         let message = report.read_only.as_ref().map(|why| match why {
-            ReadOnlyReason::NewerSchema { .. } => {
-                "A newer version of VectorCraft saved these preferences, so changes to them are not saved".to_string()
-            }
+            ReadOnlyReason::NewerSchema { .. } => "A newer version of Rasmly saved these preferences, so changes to them are not saved".to_string(),
             why => Self::because(&why.to_string()),
         });
         Self { message, ..Self::default() }
@@ -1229,11 +1227,11 @@ mod tests {
     /// `vectorcraft`; a portable or `VECTORCRAFT_CONFIG_DIR` folder does not, even one named `VectorCraft`.
     #[test]
     fn only_the_platform_folder_looks_for_the_old_placement() {
-        let platform = Path::new("/home/Application Support/VectorCraft");
-        assert_eq!(old_placement_file(platform, Some(platform)), Some(PathBuf::from("/home/Application Support/vectorcraft").join(PLACEMENT_FILE)));
-        let chosen = Path::new("/elsewhere/VectorCraft");
+        let platform = Path::new("/home/Application Support/Rasmly");
+        assert_eq!(old_placement_file(platform, Some(platform)), Some(PathBuf::from("/home/Application Support/rasmly").join(PLACEMENT_FILE)));
+        let chosen = Path::new("/elsewhere/Rasmly");
         assert_eq!(old_placement_file(chosen, Some(platform)), None);
-        let linux = Path::new("/home/.config/vectorcraft");
+        let linux = Path::new("/home/.config/rasmly");
         assert_eq!(old_placement_file(linux, Some(linux)), None, "one folder");
     }
 
@@ -1246,7 +1244,7 @@ mod tests {
         let mut earlier = Store::at(&old);
         earlier.set(craft::window::restore::MAIN, &placed());
         earlier.save().unwrap();
-        let prefs = dir.path().join("VectorCraft");
+        let prefs = dir.path().join("Rasmly");
         let mut store = placement_store_in(Some(prefs.clone()), Some(old));
         assert_eq!(store.get(craft::window::restore::MAIN), Some(placed()));
         assert!(store.save().unwrap(), "the taken placement is written to the preferences folder");
@@ -1261,7 +1259,7 @@ mod tests {
         let mut earlier = Store::at(&old);
         earlier.set(craft::window::restore::MAIN, &placed());
         earlier.save().unwrap();
-        let prefs = dir.path().join("VectorCraft");
+        let prefs = dir.path().join("Rasmly");
         let mut saved = placement_store_in(Some(prefs.clone()), None);
         let mine = craft::behavior::placement::Placement::new([800.0, 600.0], 2.0);
         saved.set(craft::window::restore::MAIN, &mine);

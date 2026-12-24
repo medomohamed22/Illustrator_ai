@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Local regression checks for VectorCraft nightly workflow and signing-policy contracts."""
+"""Local regression checks for Rasmly nightly workflow and signing-policy contracts."""
 import copy
 from decimal import Decimal
 import io
@@ -29,11 +29,11 @@ def security_bound_problem(maximum):
         return "the security bound stays A..E"
     return None
 
-APP_NAME = "vectorcraft"
-PRODUCER_WORKFLOW_NAME = "VectorCraft unsigned nightly"
+APP_NAME = "rasmly"
+PRODUCER_WORKFLOW_NAME = "Rasmly unsigned nightly"
 
 NIGHTLY_PLATFORMS = ("windows-x86_64", "linux-x86_64", "macos-aarch64", "macos-x86_64")
-# The pinned shared registry enables Windows, Linux and macOS for VectorCraft.
+# The pinned shared registry enables Windows, Linux and macOS for Rasmly.
 SIGNER_SECRETS = {
     "AZURE_CERT_PROFILE", "AZURE_CLIENT_ID", "AZURE_CLIENT_SECRET", "AZURE_SIGNING_ACCOUNT",
     "AZURE_SIGNING_ENDPOINT", "AZURE_TENANT_ID", "LINUX_SIGNING_KEY", "APPLE_CERTIFICATE",
@@ -73,7 +73,7 @@ def assert_nightly_serialization(source):
         if "#" in value:
             raise ValueError("malformed nightly concurrency entry")
         values[row[1]] = value.rstrip()
-    if values != {"group": "vectorcraft-nightly-release", "cancel-in-progress": "false"}:
+    if values != {"group": "rasmly-nightly-release", "cancel-in-progress": "false"}:
         raise ValueError("nightly serialization must use its stable group and no cancellation")
 
 
@@ -278,8 +278,8 @@ class TrustedSourcePreparation(unittest.TestCase):
             ("cancel-in-progress: false", "cancel-in-progress: true"),
             ("cancel-in-progress: false", "cancel-in-progress: ${{ github.event_name == 'push' }}"),
             ("cancel-in-progress: false\n", ""),
-            ("group: vectorcraft-nightly-release", "group: ${{ github.run_id }}"),
-            ("group: vectorcraft-nightly-release", "group: release-${{ github.ref }}"),
+            ("group: rasmly-nightly-release", "group: ${{ github.run_id }}"),
+            ("group: rasmly-nightly-release", "group: release-${{ github.ref }}"),
             ("concurrency:\n", "concurrency: ${{ github.run_id }}\n"),
             ("concurrency:\n", "  concurrency:\n"),
         ):

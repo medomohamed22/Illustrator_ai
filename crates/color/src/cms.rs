@@ -724,7 +724,7 @@ fn builtin_icc_bytes(name: &str) -> Result<Arc<[u8]>, CmsError> {
             CmykSpace::Device | CmykSpace::Icc(_) => lab::D50,
         };
         let copyright = match measured::condition(name) {
-            Some(c) => format!("Computed by VectorCraft from the {} characterization data. Data source: Fogra, www.fogra.org", c.reference),
+            Some(c) => format!("Computed by Rasmly from the {} characterization data. Data source: Fogra, www.fogra.org", c.reference),
             None => icc::NO_COPYRIGHT.to_string(),
         };
         let to_lab = |c| cms.cmyk_to_lab(c);

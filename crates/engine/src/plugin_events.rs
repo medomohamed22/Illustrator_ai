@@ -195,9 +195,9 @@ impl Failure {
     /// the count.
     pub const HANDLER: &'static str = "its {event} handler failed: {error}";
     pub const EVENTS_OFF_ONE: &'static str =
-        "its events are off until it is installed again or VectorCraft starts again, after {n} failed handler in a row";
+        "its events are off until it is installed again or Rasmly starts again, after {n} failed handler in a row";
     pub const EVENTS_OFF_OTHER: &'static str =
-        "its events are off until it is installed again or VectorCraft starts again, after {n} failed handlers in a row";
+        "its events are off until it is installed again or Rasmly starts again, after {n} failed handlers in a row";
 }
 
 /// The last settled document identities and the lifecycle observers present then.

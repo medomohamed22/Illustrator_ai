@@ -2,7 +2,7 @@
 //! ([`crate::CRAFT_FONTS`]) and the `assets/fonts` faces other than Source Sans 3 Regular, which
 //! desktop builds do not compile in. `build.rs` assembles it in `OUT_DIR/font-folder` and writes
 //! its tables; the packages install it as `fonts` beside the executable (Windows, the macOS CLI
-//! zip), as `Contents/Resources/fonts` (macOS app bundle), or as `share/vectorcraft/fonts` beside
+//! zip), as `Contents/Resources/fonts` (macOS app bundle), or as `share/rasmly/fonts` beside
 //! `bin` (Linux and FreeBSD).
 //!
 //! The folder is found once, the first time a face is wanted: `VECTORCRAFT_FONTS_DIR` when it is
@@ -265,7 +265,7 @@ fn read_at_most(input: impl std::io::Read, size: u64) -> Option<Vec<u8>> {
 }
 
 /// Where the folder may be, in order: `VECTORCRAFT_FONTS_DIR` alone when it is set; else beside the
-/// executable, in the macOS bundle's `Resources`, under `share/vectorcraft` beside `bin`, and the
+/// executable, in the macOS bundle's `Resources`, under `share/rasmly` beside `bin`, and the
 /// relocated test build folder and the original build folder when supplied.
 fn candidates(override_dir: Option<PathBuf>, build_folder: Option<&Path>) -> Vec<PathBuf> {
     if let Some(dir) = override_dir {
@@ -315,7 +315,7 @@ fn relocated_build_folder(exe: &Path, build_folder: &Path) -> Option<PathBuf> {
 
 /// The places beside an executable in `dir` that the packages install the folder to.
 fn beside(dir: &Path) -> [PathBuf; 3] {
-    [dir.join(list::NAME), dir.join("../Resources").join(list::NAME), dir.join("../share/vectorcraft").join(list::NAME)]
+    [dir.join(list::NAME), dir.join("../Resources").join(list::NAME), dir.join("../share/rasmly").join(list::NAME)]
 }
 
 /// The first of `candidates` that holds any of `files`.
@@ -558,7 +558,7 @@ mod tests {
         let build_folder = PathBuf::from(list::BUILD_DIR);
         let exe = std::env::current_exe().unwrap();
         let dir = exe.parent().unwrap();
-        let installed = [dir.join(list::NAME), dir.join("../Resources").join(list::NAME), dir.join("../share/vectorcraft").join(list::NAME)];
+        let installed = [dir.join(list::NAME), dir.join("../Resources").join(list::NAME), dir.join("../share/rasmly").join(list::NAME)];
         let without_build_folder = candidates(None, None);
         assert!(without_build_folder.starts_with(&installed));
         assert!(!without_build_folder.contains(&build_folder));
@@ -570,13 +570,12 @@ mod tests {
 
     #[test]
     fn the_folder_is_found_where_the_packages_put_it() {
-        let root =
-            temp_folder("find", &[("app/bin/vectorcraft", b"x"), ("app/share/vectorcraft/fonts/b/B.ttf", b"x"), ("other/fonts/readme.txt", b"x")]);
+        let root = temp_folder("find", &[("app/bin/vectorcraft", b"x"), ("app/share/rasmly/fonts/b/B.ttf", b"x"), ("other/fonts/readme.txt", b"x")]);
         // The first listed file is missing; the folder is still found by the second.
         let files = [("a/A.ttf", 1), ("b/B.ttf", 1)];
         // A `fonts` folder without the listed files is passed over.
         let candidates: Vec<PathBuf> = beside(&root.join("other")).into_iter().chain(beside(&root.join("app/bin"))).collect();
-        assert_eq!(find(&candidates, &files), Some(root.join("app/bin/../share/vectorcraft/fonts")));
+        assert_eq!(find(&candidates, &files), Some(root.join("app/bin/../share/rasmly/fonts")));
         let _ = std::fs::remove_dir_all(root);
     }
 

@@ -82,7 +82,7 @@ struct WindowsClipboardFocus;
 #[cfg(any(windows, test))]
 impl egui::plugin::Plugin for WindowsClipboardFocus {
     fn debug_name(&self) -> &'static str {
-        "VectorCraft clipboard focus"
+        "Rasmly clipboard focus"
     }
 
     fn on_end_pass(&mut self, ui: &mut egui::Ui) {
@@ -1311,7 +1311,7 @@ mod open_with_tests {
     #[cfg(windows)]
     #[test]
     fn a_registered_path_outside_ascii_is_read_as_stored() {
-        let key = format!(r"Software\VectorCraftTest-app-paths-{}", std::process::id());
+        let key = format!(r"Software\RasmlyTest-app-paths-{}", std::process::id());
         let path = r"C:\Prögram Fïles\Тест\写真\photocraft.exe";
         let reg = std::env::var_os("SystemRoot").map(std::path::PathBuf::from).unwrap_or_else(|| r"C:\Windows".into()).join(r"System32\reg.exe");
         let full = format!(r"HKCU\{key}");

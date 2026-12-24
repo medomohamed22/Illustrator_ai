@@ -96,9 +96,9 @@ impl Trailing {
 fn leading(ui: &mut Ui, app: &mut VectorcraftApp) {
     if !matches!(WindowHost::of(ui.ctx()).frame(), Frame::Native) {
         let image = || (*brand::image()).clone();
-        Picture::new(tl!("VectorCraft"), brand::BRAND_KEY, image).show(ui);
+        Picture::new(tl!("Rasmly"), brand::BRAND_KEY, image).show(ui);
     }
-    let about = tl!("About VectorCraft");
+    let about = tl!("About Rasmly");
     let button = IconButton::new(IconSpec::svg(IconId::new("info"))).label(about).tooltip(about).show(ui);
     if button.clicks > 0 {
         app.run("help.about", json!({})).ok();
@@ -141,7 +141,7 @@ fn trailing(ui: &mut Ui, app: &mut VectorcraftApp) {
 }
 
 fn caption_title() -> &'static str {
-    if crate::os_window::stable_services_allowed() { tl!("VectorCraft") } else { crate::os_window::name() }
+    if crate::os_window::stable_services_allowed() { tl!("Rasmly") } else { crate::os_window::name() }
 }
 
 /// The raw title-bar values beyond the shell's layout and routed command state.

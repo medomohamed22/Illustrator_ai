@@ -10,9 +10,11 @@
 /// prompt shows both, and an AppImage's menu entry gets the icon.
 #[cfg(not(target_arch = "wasm32"))]
 pub const UPDATE_APP: craft::update::app::App = craft::update::app::App {
-    icon_png: Some(include_bytes!("../../../assets/app-icon/hicolor/128x128/apps/ai.storyteller.vectorcraft.png")),
+    icon_png: Some(include_bytes!("../../../assets/app-icon/hicolor/128x128/apps/io.github.medomohamed22.rasmly.png")),
     accent: Some([0xe8, 0x57, 0x3f]),
-    ..craft::update::suite::VECTORCRAFT
+    developer: "Rasmly",
+    bundle_id_override: Some(os_window::APP_ID),
+    ..craft::update::app::App::new("rasmly", "Rasmly", "Vector illustration", "medomohamed22/Illustrator_ai")
 };
 
 /// Translate a UI string literal into the language the UI is drawn in (see [`i18n`]).

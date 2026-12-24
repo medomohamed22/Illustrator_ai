@@ -1,5 +1,5 @@
 # Tamil (ta). context <TAB> English source <TAB> Tamil translation.
-# Rows VectorCraft shares with the Tamil catalogs in craft-i18n reuse them (locales/ta/vectorcraft.tsv and
+# Rows Rasmly shares with the Tamil catalogs in craft-i18n reuse them (locales/ta/vectorcraft.tsv and
 # common.tsv by @newsbaba24x7, partly reviewed by a native speaker).
 # The remaining rows are AI-assisted translations from the plain meaning of the English.
 # No other product's localisation or string table was consulted. Native speakers reviewed the catalog in the
@@ -97,7 +97,7 @@
 	[Press Quality]	[அச்சகத் தரம்]
 	[Smallest File Size]	[மிகச்சிறிய கோப்பு அளவு]
 	[Unnamed]	[பெயரிடப்படாதது]
-	[VectorCraft Default]	[VectorCraft இயல்புநிலை]
+	[Rasmly Default]	[Rasmly இயல்புநிலை]
 	{count} of {total} artboards	{total} இல் {count} கலைப்பலகைகள்
 	{effect} is already applied	{effect} ஏற்கனவே பயன்படுத்தப்பட்டுள்ளது
 	{file}, line {line}	{file}, வரி {line}
@@ -208,7 +208,7 @@
 	A5	A5
 	A6	A6
 	About	பற்றி
-	About VectorCraft	VectorCraft பற்றி
+	About Rasmly	Rasmly பற்றி
 	above	மேலே
 	Above Text	உரைக்கு மேலே
 	Absolute	தனிநிலை
@@ -396,7 +396,7 @@ antiAlias	Sharp	கூர்மையான
 	Appearance panel	தோற்றப் பலகம்
 	Appearance Panel	தோற்றப் பலகம்
 	Applied Filters	பயன்படுத்திய வடிகட்டிகள்
-	Applies the next time VectorCraft starts.	VectorCraft அடுத்த முறை தொடங்கும்போது பொருந்தும்.
+	Applies the next time Rasmly starts.	Rasmly அடுத்த முறை தொடங்கும்போது பொருந்தும்.
 	Applies when the linked file is relinked or updated.	இணைக்கப்பட்ட கோப்பு மீண்டும் இணைக்கப்படும்போது அல்லது புதுப்பிக்கப்படும்போது பொருந்தும்.
 	Apply	பயன்படுத்து
 	Apply {name}	“{name}” பாணியைப் பயன்படுத்து
@@ -1477,7 +1477,7 @@ arrowhead	Feather	இறகு
 	Difference	வேறுபாடு
 	Differences from [Default]:	[இயல்புநிலை] இலிருந்து வேறுபாடுகள்:
 	Differences from {preset}:	{preset} இலிருந்து வேறுபாடுகள்:
-	Differences from VectorCraft Default:	VectorCraft இயல்புநிலையிலிருந்து வேறுபாடுகள்:
+	Differences from Rasmly Default:	Rasmly இயல்புநிலையிலிருந்து வேறுபாடுகள்:
 	Diffuse	பரப்பு
 	Diffuse Glow	பரவிய ஒளிர்வு
 	Diffuse Glow…	பரவல் ஒளிர்வு…
@@ -1703,7 +1703,7 @@ arrowhead	Feather	இறகு
 	Dynamic Symbol	இயங்குநிலைச் சின்னம்
 	e.g. 1-3, 5	எ.கா. 1-3, 5
 	Each Design Represents:	ஒவ்வொரு வடிவமைப்பும் குறிப்பது:
-	Each entry of the file is matched to a VectorCraft tool, command or panel. Check the matches and answer what is left.	கோப்பின் ஒவ்வொரு உள்ளீடும் ஒரு VectorCraft கருவி, கட்டளை அல்லது பலகத்துடன் பொருத்தப்படுகிறது. பொருத்தங்களைச் சரிபார்த்து மீதமுள்ளவற்றுக்குப் பதிலளிக்கவும்.
+	Each entry of the file is matched to a Rasmly tool, command or panel. Check the matches and answer what is left.	கோப்பின் ஒவ்வொரு உள்ளீடும் ஒரு Rasmly கருவி, கட்டளை அல்லது பலகத்துடன் பொருத்தப்படுகிறது. பொருத்தங்களைச் சரிபார்த்து மீதமுள்ளவற்றுக்குப் பதிலளிக்கவும்.
 	Each page prints as one image, at the document's raster effects resolution.	ஒவ்வொரு பக்கமும் ஆவணத்தின் ராஸ்டர் விளைவு தெளிவுத்திறனில் ஒரு படமாக அச்சிடப்படும்.
 	Each run may take up to {minutes} minutes and do {times} times the work other plug-ins may. It runs in the background, and you can cancel it.	ஒவ்வொரு இயக்கமும் {minutes} நிமிடங்கள் வரை ஆகலாம், மற்ற செருகுநிரல்கள் செய்யக்கூடியதை விட {times} மடங்கு வேலையைச் செய்யலாம். இது பின்னணியில் இயங்கும், நீங்கள் அதை ரத்துசெய்யலாம்.
 	Earth Tones	மண் நிறங்கள்
@@ -2482,7 +2482,7 @@ arrowhead	Feather	இறகு
 	Hide Thumbnails	சிறுபடங்களை மறை
 	Hide Transparency Grid	வெளிப்படைத்தன்மைக் கட்டத்தை மறை
 	Hide Units	அலகுகளை மறை
-	Hide VectorCraft	VectorCraft ஐ மறை
+	Hide Rasmly	Rasmly ஐ மறை
 	Hide Video Rulers	வீடியோ அளவுகோல்களை மறை
 	High	உயர்
 	High (300 ppi)	உயர் (300 ppi)
@@ -2596,7 +2596,7 @@ arrowhead	Feather	இறகு
 	In Tangent Handles	உள் தொடுகோடு கைப்பிடிகள்
 	In the File	கோப்பில்
 	In the selected objects	தேர்ந்த பொருட்களில்
-	In VectorCraft	VectorCraft இல்
+	In Rasmly	Rasmly இல்
 	In:	உள்:
 	Inches	அங்குலம்
 	Include Action Steps	செயல் படிகளைச் சேர்
@@ -2726,7 +2726,7 @@ arrowhead	Feather	இறகு
 	Keep this row's colors (exclude)	இந்த வரிசையின் நிறங்களை வைத்திரு (விலக்கு)
 	Keep visible surfaces only when expanding	விரிவாக்கும்போது தெரியும் மேற்பரப்புகளை மட்டும் வைத்திரு
 	Keep:	வைத்திரு:
-	Keeps the document editable: VectorCraft reopens the PDF with nothing lost. For files you'll edit again.	ஆவணத்தைத் திருத்தக்கூடியதாக வைத்திருக்கிறது: VectorCraft PDF ஐ எதையும் இழக்காமல் மீண்டும் திறக்கும். மீண்டும் திருத்தப் போகும் கோப்புகளுக்கு.
+	Keeps the document editable: Rasmly reopens the PDF with nothing lost. For files you'll edit again.	ஆவணத்தைத் திருத்தக்கூடியதாக வைத்திருக்கிறது: Rasmly PDF ஐ எதையும் இழக்காமல் மீண்டும் திறக்கும். மீண்டும் திருத்தப் போகும் கோப்புகளுக்கு.
 	Kerning	எழுத்திடைவெளி
 	Key Color:	முக்கிய நிறம்:
 	Keyboard Increment	விசைப்பலகை அதிகரிப்பு
@@ -3531,7 +3531,7 @@ arrowhead	Feather	இறகு
 	Open this dialog with these settings next time	அடுத்த முறை இந்த அமைப்புகளுடன் இந்த உரையாடல் பெட்டியைத் திற
 	Open this setting's help page	இந்த அமைப்பின் உதவிப் பக்கத்தைத் திற
 	Open…	திற…
-	Opening it left out what VectorCraft can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	திறக்கும்போது VectorCraft இன்னும் படிக்க முடியாதவை ({what}) விடப்பட்டன, எனவே அதை மாற்றினால் அவை என்றென்றும் இழக்கப்படும். வைத்திருக்க வேறு பெயரில் சேமிக்கவும்.
+	Opening it left out what Rasmly can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	திறக்கும்போது Rasmly இன்னும் படிக்க முடியாதவை ({what}) விடப்பட்டன, எனவே அதை மாற்றினால் அவை என்றென்றும் இழக்கப்படும். வைத்திருக்க வேறு பெயரில் சேமிக்கவும்.
 	Opens files in other apps	பிற செயலிகளில் கோப்புகளைத் திறக்கும்
 	Opens network connections	பிணைய இணைப்புகளைத் திறக்கும்
 	OpenType Features	OpenType அம்சங்கள்
@@ -4053,7 +4053,7 @@ arrowhead	Feather	இறகு
 	Quarter Space	கால் இடைவெளி
 	Quick Actions	விரைவுச் செயல்கள்
 	Quickly start a new file	புதிய கோப்பை விரைவாகத் தொடங்கு
-	Quit VectorCraft	VectorCraft இலிருந்து வெளியேறு
+	Quit Rasmly	Rasmly இலிருந்து வெளியேறு
 	Radar Graph Tool	ரேடார் வரைபடக் கருவி
 	Radial	ஆரவடிவம்
 	Radial Blur	ஆர மங்கல்
@@ -4499,11 +4499,11 @@ arrowhead	Feather	இறகு
 	Snaps drawing, moving and scaling to the grid's subdivisions, even while the grid is hidden; while it is on, Snap to Pixel does not apply.	கட்டம் மறைக்கப்பட்டிருந்தாலும், வரைதல், நகர்த்துதல், அளவாக்குதல் ஆகியவற்றைக் கட்டத்தின் உட்பிரிவுகளுடன் பொருத்தும்; இது இயக்கத்தில் இருக்கும்போது பிக்சலுடன் பொருத்து செயல்படாது.
 	The color of guides that are not selected; an artboard with a Guide Label draws its own guides in the label's color instead.	தேர்ந்தெடுக்கப்படாத வழிகாட்டிகளின் நிறம்; வழிகாட்டி லேபிள் உள்ள கலைப்பலகை தன் சொந்த வழிகாட்டிகளை அதற்குப் பதிலாக லேபிளின் நிறத்தில் வரையும்.
 	Draws guides as solid lines or as dots, including the guides already in the document.	ஆவணத்தில் ஏற்கெனவே உள்ள வழிகாட்டிகள் உட்பட, வழிகாட்டிகளைத் திடக் கோடுகளாகவோ புள்ளிகளாகவோ வரையும்.
-	With this on, guides are locked when VectorCraft starts; changing this option locks or unlocks them at once, and View › Guides › Lock Guides still changes the lock.	இதை இயக்கினால், VectorCraft தொடங்கும்போது வழிகாட்டிகள் பூட்டப்பட்டிருக்கும்; இந்த விருப்பத்தை மாற்றினால் அவை உடனே பூட்டப்படும் அல்லது திறக்கப்படும், பார்வை › வழிகாட்டி கோடுகள் › வழிகாட்டி கோடுகளை நிலைநிறுத்து அப்போதும் பூட்டை மாற்றும்.
+	With this on, guides are locked when Rasmly starts; changing this option locks or unlocks them at once, and View › Guides › Lock Guides still changes the lock.	இதை இயக்கினால், Rasmly தொடங்கும்போது வழிகாட்டிகள் பூட்டப்பட்டிருக்கும்; இந்த விருப்பத்தை மாற்றினால் அவை உடனே பூட்டப்படும் அல்லது திறக்கப்படும், பார்வை › வழிகாட்டி கோடுகள் › வழிகாட்டி கோடுகளை நிலைநிறுத்து அப்போதும் பூட்டை மாற்றும்.
 	With this on, holding Cmd/Ctrl as you start dragging from a ruler makes a guide on the active artboard only, or a canvas guide with the Artboard tool.	இதை இயக்கினால், அளவுகோலிலிருந்து இழுக்கத் தொடங்கும்போது Cmd/Ctrl ஐப் பிடித்திருந்தால், செயலில் உள்ள கலைப்பலகையில் மட்டும் ஒரு வழிகாட்டி உருவாகும்; கலைப்பலகைக் கருவியுடன் வரைபரப்பு வழிகாட்டி உருவாகும்.
 	The color of the grid; the lines between major gridlines are drawn in a fainter shade of it.	கட்டத்தின் நிறம்; முதன்மைக் கட்டக்கோடுகளுக்கு இடையிலான கோடுகள் அதன் மங்கலான நிழலில் வரையப்படும்.
 	Draws the grid as lines, or as dots along the major gridlines at each subdivision.	கட்டத்தைக் கோடுகளாக வரையும், அல்லது முதன்மைக் கட்டக்கோடுகளின் வழியே ஒவ்வொரு உட்பிரிவிலும் புள்ளிகளாக வரையும்.
-	The distance between major gridlines, in every open document and in new ones; a VectorCraft document opens with the grid it was saved with.	திறந்துள்ள ஒவ்வொரு ஆவணத்திலும் புதியவற்றிலும் முதன்மைக் கட்டக்கோடுகளுக்கு இடையிலான தூரம்; ஒரு VectorCraft ஆவணம், அது சேமிக்கப்பட்டபோது இருந்த கட்டத்துடன் திறக்கும்.
+	The distance between major gridlines, in every open document and in new ones; a Rasmly document opens with the grid it was saved with.	திறந்துள்ள ஒவ்வொரு ஆவணத்திலும் புதியவற்றிலும் முதன்மைக் கட்டக்கோடுகளுக்கு இடையிலான தூரம்; ஒரு Rasmly ஆவணம், அது சேமிக்கப்பட்டபோது இருந்த கட்டத்துடன் திறக்கும்.
 	How many parts each major grid square is divided into; Snap to Grid snaps to these parts, even when the zoom hides their lines.	ஒவ்வொரு முதன்மைக் கட்டச் சதுரமும் எத்தனை பகுதிகளாகப் பிரிக்கப்படுகிறது; பெரிதாக்க நிலை அவற்றின் கோடுகளை மறைத்தாலும், கட்டத்துடன் பொருத்து இந்தப் பகுதிகளுடன் பொருத்தும்.
 	Draws the grid behind the artwork; off, the grid is drawn over it.	கட்டத்தை ஓவியத்துக்குப் பின்னால் வரையும்; முடக்கினால், கட்டம் அதன் மேல் வரையப்படும்.
 	In Pixel Preview at 600% zoom or more, the active view shows a line at the edge of every document pixel over the artwork.	600% அல்லது அதற்கு மேல் பெரிதாக்கிய பிக்சல் முன்காட்சியில், செயலில் உள்ள பார்வை ஓவியத்தின் மேல் ஒவ்வொரு ஆவணப் பிக்சலின் விளிம்பிலும் ஒரு கோட்டைக் காட்டும்.
@@ -4535,8 +4535,8 @@ arrowhead	Feather	இறகு
 	On the desktop, the .wasm plug-ins in this folder load at startup and when you click OK with a new folder here, except in Safe Mode; the web version does not load them.	கணினிப் பதிப்பில், பாதுகாப்புப் பயன்முறையைத் தவிர, இந்தக் கோப்புறையில் உள்ள .wasm செருகுநிரல்கள் தொடக்கத்திலும், இங்கே புதிய கோப்புறையுடன் சரி என்பதைச் சொடுக்கும்போதும் ஏற்றப்படும்; இணையப் பதிப்பு அவற்றை ஏற்றாது.
 	Normal keeps each plug-in's own limits; with Large, a plug-in filter or command may run at least 250 million instructions besides those for its input. The time limit stays the same.	இயல்பான என்பது ஒவ்வொரு செருகுநிரலின் சொந்த வரம்புகளையும் வைத்திருக்கும்; பெரிய என்பதில், செருகுநிரல் வடிகட்டி அல்லது கட்டளை அதன் உள்ளீட்டுக்கானவை தவிர குறைந்தது 250 மில்லியன் அறிவுறுத்தல்களை இயக்கலாம். நேர வரம்பு மாறாது.
 	How many instructions each run of a plug-in object filter may use; Large allows more than Normal with the same 60-second limit. Heavy filters keep their own budget.	செருகுநிரல் பொருள் வடிகட்டியின் ஒவ்வொரு இயக்கமும் எத்தனை அறிவுறுத்தல்களைப் பயன்படுத்தலாம்; அதே 60-வினாடி வரம்புடன் பெரிய என்பது இயல்பானதை விட அதிகம் அனுமதிக்கும். அதிக ஒதுக்கீடு கொண்ட வடிகட்டிகள் தங்கள் சொந்த ஒதுக்கீட்டை வைத்திருக்கும்.
-	The first scratch disk choice: Startup, None or a folder path; VectorCraft stores it but does not use scratch disks yet.	முதல் தற்காலிக வட்டுத் தேர்வு: Startup, None அல்லது ஒரு கோப்புறைப் பாதை; VectorCraft இதைச் சேமித்து வைக்கும், ஆனால் இன்னும் தற்காலிக வட்டுகளைப் பயன்படுத்துவதில்லை.
-	The second scratch disk choice: Startup, None or a folder path; VectorCraft stores it but does not use scratch disks yet.	இரண்டாம் தற்காலிக வட்டுத் தேர்வு: Startup, None அல்லது ஒரு கோப்புறைப் பாதை; VectorCraft இதைச் சேமித்து வைக்கும், ஆனால் இன்னும் தற்காலிக வட்டுகளைப் பயன்படுத்துவதில்லை.
+	The first scratch disk choice: Startup, None or a folder path; Rasmly stores it but does not use scratch disks yet.	முதல் தற்காலிக வட்டுத் தேர்வு: Startup, None அல்லது ஒரு கோப்புறைப் பாதை; Rasmly இதைச் சேமித்து வைக்கும், ஆனால் இன்னும் தற்காலிக வட்டுகளைப் பயன்படுத்துவதில்லை.
+	The second scratch disk choice: Startup, None or a folder path; Rasmly stores it but does not use scratch disks yet.	இரண்டாம் தற்காலிக வட்டுத் தேர்வு: Startup, None அல்லது ஒரு கோப்புறைப் பாதை; Rasmly இதைச் சேமித்து வைக்கும், ஆனால் இன்னும் தற்காலிக வட்டுகளைப் பயன்படுத்துவதில்லை.
 	How light or dark the interface is.	இடைமுகம் எவ்வளவு வெளிச்சமாக அல்லது இருட்டாக இருக்கும்.
 	The set of colors the interface is drawn in.	இடைமுகம் வரையப்படும் நிறங்களின் தொகுப்பு.
 	The color of controls that are on, chosen or focused; the menu is dimmed while the Color Scheme has an accent of its own.	இயக்கத்தில் உள்ள, தேர்ந்தெடுக்கப்பட்ட அல்லது குவியத்திலுள்ள கட்டுப்பாடுகளின் நிறம்; நிறத் திட்டத்துக்குச் சொந்த உச்சரிப்பு நிறம் இருக்கும்போது இந்த மெனு மங்கலாக்கப்படும்.
@@ -4545,10 +4545,10 @@ arrowhead	Feather	இறகு
 	Shows each tool group's name above its tools in the toolbar; off, the groups follow one another with nothing between them.	கருவிப்பட்டியில் ஒவ்வொரு கருவிக் குழுவின் பெயரையும் அதன் கருவிகளுக்கு மேலே காட்டும்; முடக்கினால், குழுக்கள் இடையில் எதுவும் இல்லாமல் ஒன்றன்பின் ஒன்றாக வரும்.
 	From now on, documents you open or create open as tabs; off, each opens in a floating window. Documents already open stay where they are.	இனிமேல், நீங்கள் திறக்கும் அல்லது உருவாக்கும் ஆவணங்கள் தாவல்களாகத் திறக்கும்; முடக்கினால், ஒவ்வொன்றும் மிதக்கும் சாளரத்தில் திறக்கும். ஏற்கெனவே திறந்துள்ள ஆவணங்கள் இருக்கும் இடத்திலேயே இருக்கும்.
 	Makes the document tabs taller and their names larger.	ஆவணத் தாவல்களை உயரமாக்கி, அவற்றின் பெயர்களைப் பெரிதாக்கும்.
-	From the next start, the system draws the window's title bar where VectorCraft would otherwise draw its own; on Linux and the BSDs, the VECTORCRAFT_TITLEBAR variable takes precedence.	அடுத்த தொடக்கத்திலிருந்து, VectorCraft இல்லையெனில் தன் சொந்தத் தலைப்புப் பட்டையை வரையும் இடங்களில் கணினியே சாளரத்தின் தலைப்புப் பட்டையை வரையும்; Linux மற்றும் BSD அமைப்புகளில் VECTORCRAFT_TITLEBAR மாறி முன்னுரிமை பெறும்.
-	From the next start, VectorCraft draws the window's title bar even where the desktop would draw it, unless System Title Bar is on or the VECTORCRAFT_TITLEBAR variable chooses it.	அடுத்த தொடக்கத்திலிருந்து, கணினி தலைப்புப் பட்டை இயக்கத்தில் இருந்தாலோ VECTORCRAFT_TITLEBAR மாறி அதைத் தீர்மானித்தாலோ தவிர, டெஸ்க்டாப் வரையக்கூடிய இடங்களிலும் VectorCraft சாளரத்தின் தலைப்புப் பட்டையை வரையும்.
+	From the next start, the system draws the window's title bar where Rasmly would otherwise draw its own; on Linux and the BSDs, the VECTORCRAFT_TITLEBAR variable takes precedence.	அடுத்த தொடக்கத்திலிருந்து, Rasmly இல்லையெனில் தன் சொந்தத் தலைப்புப் பட்டையை வரையும் இடங்களில் கணினியே சாளரத்தின் தலைப்புப் பட்டையை வரையும்; Linux மற்றும் BSD அமைப்புகளில் VECTORCRAFT_TITLEBAR மாறி முன்னுரிமை பெறும்.
+	From the next start, Rasmly draws the window's title bar even where the desktop would draw it, unless System Title Bar is on or the VECTORCRAFT_TITLEBAR variable chooses it.	அடுத்த தொடக்கத்திலிருந்து, கணினி தலைப்புப் பட்டை இயக்கத்தில் இருந்தாலோ VECTORCRAFT_TITLEBAR மாறி அதைத் தீர்மானித்தாலோ தவிர, டெஸ்க்டாப் வரையக்கூடிய இடங்களிலும் Rasmly சாளரத்தின் தலைப்புப் பட்டையை வரையும்.
 	Makes the interface larger or smaller; art on the canvas keeps its size at the same zoom.	இடைமுகத்தைப் பெரிதாக்கும் அல்லது சிறிதாக்கும்; அதே பெரிதாக்க நிலையில் வரைபரப்பில் உள்ள ஓவியம் தன் அளவை வைத்திருக்கும்.
-	The tool pointers VectorCraft draws grow and shrink with UI Scaling; off, they keep their size.	VectorCraft வரையும் கருவிச் சுட்டிகள் இடைமுக அளவாக்கத்துடன் பெரிதாகும், சிறிதாகும்; முடக்கினால், அவை தங்கள் அளவை வைத்திருக்கும்.
+	The tool pointers Rasmly draws grow and shrink with UI Scaling; off, they keep their size.	Rasmly வரையும் கருவிச் சுட்டிகள் இடைமுக அளவாக்கத்துடன் பெரிதாகும், சிறிதாகும்; முடக்கினால், அவை தங்கள் அளவை வைத்திருக்கும்.
 	The language of the interface; Auto uses the system's language. The dialog switches language as soon as you choose one.	இடைமுகத்தின் மொழி; தானியங்கி என்பது கணினியின் மொழியைப் பயன்படுத்தும். நீங்கள் ஒரு மொழியைத் தேர்ந்தெடுத்தவுடன் உரையாடல் பெட்டி அந்த மொழிக்கு மாறும்.
 	Animated Zoom works only while this is on; off, Animated Zoom is dimmed and zooming does not animate.	இது இயக்கத்தில் இருக்கும்போது மட்டுமே அனிமேஷன் பெரிதாக்கல் வேலை செய்யும்; முடக்கினால், அனிமேஷன் பெரிதாக்கல் மங்கலாக்கப்படும், பெரிதாக்கும்போது அசைவூட்டம் இருக்காது.
 	The wheel's zoom glides in, and the Zoom tool zooms as you drag sideways or hold it down; off, the Zoom tool zooms to the area you drag across.	மவுஸ் சக்கரத்தால் பெரிதாக்குவது மென்மையாக நிகழும், நீங்கள் பக்கவாட்டில் இழுக்கும்போது அல்லது அழுத்திப் பிடிக்கும்போது பெரிதாக்கும் கருவி பெரிதாக்கும்; முடக்கினால், நீங்கள் இழுத்துக் குறிக்கும் பகுதிக்குப் பெரிதாக்கும் கருவி பெரிதாக்கும்.
@@ -4558,7 +4558,7 @@ arrowhead	Feather	இறகு
 	From the next start, the window shows frames without waiting for the display to refresh, at most 240 a second; off, the display paces them. A present mode set at launch overrides it.	அடுத்த தொடக்கத்திலிருந்து, திரை புதுப்பிக்கப்படும் வரை காத்திருக்காமல் சாளரம் சட்டகங்களைக் காட்டும், வினாடிக்கு அதிகபட்சம் 240; முடக்கினால், திரையே அவற்றின் வேகத்தை நிர்ணயிக்கும். தொடங்கும்போது அமைக்கப்படும் சட்டகக் காட்சி முறை இதை மீறும்.
 	The most undo steps each document keeps; lowering it drops the oldest steps when you click OK. Steps can also go sooner when they use too much memory.	ஒவ்வொரு ஆவணமும் வைத்திருக்கும் அதிகபட்ச செயல்தவிர் படிகள்; இதைக் குறைத்தால், சரி என்பதைச் சொடுக்கும்போது மிகப் பழைய படிகள் நீக்கப்படும். படிகள் அதிக நினைவகத்தைப் பயன்படுத்தினால் அதற்கு முன்பே நீக்கப்படலாம்.
 	Shows the artwork changing while you drag; off, outlines follow the drag and the artwork changes when you release. A ruler guide always moves as you drag.	நீங்கள் இழுக்கும்போது ஓவியம் மாறுவதைக் காட்டும்; முடக்கினால், புறவரிகள் இழுப்பைப் பின்தொடரும், நீங்கள் விடுவிக்கும்போது ஓவியம் மாறும். அளவுகோல் வழிகாட்டி எப்போதும் நீங்கள் இழுக்கும்போதே நகரும்.
-	How many worker threads draw the artwork; -1 uses one fewer than the cores VectorCraft may use, at most 8, and 0 uses none. The web version always uses none.	ஓவியத்தை எத்தனை பணி இழைகள் வரைகின்றன; -1 என்பது VectorCraft பயன்படுத்தக்கூடிய செயலாக்கி மையங்களை விட ஒன்று குறைவாக, அதிகபட்சம் 8 ஐப் பயன்படுத்தும், 0 எதையும் பயன்படுத்தாது. இணையப் பதிப்பு எப்போதும் எதையும் பயன்படுத்தாது.
+	How many worker threads draw the artwork; -1 uses one fewer than the cores Rasmly may use, at most 8, and 0 uses none. The web version always uses none.	ஓவியத்தை எத்தனை பணி இழைகள் வரைகின்றன; -1 என்பது Rasmly பயன்படுத்தக்கூடிய செயலாக்கி மையங்களை விட ஒன்று குறைவாக, அதிகபட்சம் 8 ஐப் பயன்படுத்தும், 0 எதையும் பயன்படுத்தாது. இணையப் பதிப்பு எப்போதும் எதையும் பயன்படுத்தாது.
 	From the next start on a Wayland desktop, X11 (XWayland) opens the window through XWayland; the other choices do so only when a pen is attached.	Wayland டெஸ்க்டாப்பில் அடுத்த தொடக்கத்திலிருந்து, X11 (XWayland) சாளரத்தை XWayland வழியாகத் திறக்கும்; மற்ற தேர்வுகள் பேனா இணைக்கப்பட்டிருக்கும்போது மட்டுமே அவ்வாறு செய்யும்.
 	From the next start, the desktop version shows frames without waiting for the display's refresh, at most 240 a second; off, the display paces them.	அடுத்த தொடக்கத்திலிருந்து, கணினிப் பதிப்பு திரையின் புதுப்பிப்புக்குக் காத்திருக்காமல் சட்டகங்களைக் காட்டும், வினாடிக்கு அதிகபட்சம் 240; முடக்கினால், திரையே அவற்றின் வேகத்தை நிர்ணயிக்கும்.
 	The larger budget raises each object filter run's base instructions fivefold and keeps the same allowance per input byte; heavy filters, live effects, exporters and importers keep their own limits.	பெரிய ஒதுக்கீடு, பொருள் வடிகட்டியின் ஒவ்வொரு இயக்கத்தின் அடிப்படை அறிவுறுத்தல்களையும் ஐந்து மடங்காக உயர்த்தும், உள்ளீட்டு பைட் ஒன்றுக்கான அனுமதியை மாற்றாது; அதிக ஒதுக்கீடு கொண்ட வடிகட்டிகள், நேரடி விளைவுகள், ஏற்றுமதிச் செருகுநிரல்கள், இறக்குமதிச் செருகுநிரல்கள் தங்கள் சொந்த வரம்புகளை வைத்திருக்கும்.
@@ -4567,24 +4567,24 @@ arrowhead	Feather	இறகு
 	On the desktop, exports to files and packages are written in the background while you keep editing, except 3D exports; off, you wait for them.	கணினிப் பதிப்பில், 3D ஏற்றுமதிகளைத் தவிர, கோப்புகளுக்கும் தொகுப்புகளுக்குமான ஏற்றுமதிகள் நீங்கள் தொடர்ந்து திருத்தும்போதே பின்னணியில் எழுதப்படும்; முடக்கினால், அவற்றுக்காக நீங்கள் காத்திருக்க வேண்டும்.
 	Every few minutes, keeps a recovery copy of each document with unsaved changes made since its last copy; off, no timed copies are made.	சில நிமிடங்களுக்கு ஒருமுறை, கடைசி நகலுக்குப் பிறகு சேமிக்கப்படாத மாற்றங்கள் உள்ள ஒவ்வொரு ஆவணத்துக்கும் ஒரு மீட்பு நகலை வைத்திருக்கும்; முடக்கினால், குறித்த இடைவெளியில் நகல்கள் எதுவும் உருவாக்கப்படாது.
 	How many minutes pass between recovery copies while Automatically Save Recovery Data is on.	மீட்பு தரவை தானாகச் சேமி இயக்கத்தில் இருக்கும்போது, மீட்பு நகல்களுக்கு இடையே எத்தனை நிமிடங்கள் கழியும்.
-	On the desktop, the folder recovery copies are kept in; leave it blank for VectorCraft's own folder. The web version keeps them in the browser.	கணினிப் பதிப்பில், மீட்பு நகல்கள் வைக்கப்படும் கோப்புறை; VectorCraft இன் சொந்தக் கோப்புறைக்கு இதை வெறுமையாக விடவும். இணையப் பதிப்பு அவற்றை உலாவியில் வைத்திருக்கும்.
+	On the desktop, the folder recovery copies are kept in; leave it blank for Rasmly's own folder. The web version keeps them in the browser.	கணினிப் பதிப்பில், மீட்பு நகல்கள் வைக்கப்படும் கோப்புறை; Rasmly இன் சொந்தக் கோப்புறைக்கு இதை வெறுமையாக விடவும். இணையப் பதிப்பு அவற்றை உலாவியில் வைத்திருக்கும்.
 	No timed recovery copies are made of documents with more than 20,000 objects.	20,000 க்கும் மேற்பட்ட பொருட்கள் உள்ள ஆவணங்களுக்கு, குறித்த இடைவெளியில் மீட்பு நகல்கள் உருவாக்கப்படாது.
-	Open Recent Files and the Home screen list at most this many recent files; 0 lists none, and VectorCraft still remembers up to 30.	சமீபத்திய கோப்புகளைத் திற, முகப்புத் திரை ஆகியவை அதிகபட்சம் இத்தனை சமீபத்திய கோப்புகளைப் பட்டியலிடும்; 0 எதையும் பட்டியலிடாது, VectorCraft அப்போதும் 30 வரை நினைவில் வைத்திருக்கும்.
+	Open Recent Files and the Home screen list at most this many recent files; 0 lists none, and Rasmly still remembers up to 30.	சமீபத்திய கோப்புகளைத் திற, முகப்புத் திரை ஆகியவை அதிகபட்சம் இத்தனை சமீபத்திய கோப்புகளைப் பட்டியலிடும்; 0 எதையும் பட்டியலிடாது, Rasmly அப்போதும் 30 வரை நினைவில் வைத்திருக்கும்.
 	When a document opens, a linked EPS image that shows its saved preview keeps it instead of reading the EPS file again; changed files still follow Update Links.	ஆவணம் திறக்கும்போது, சேமிக்கப்பட்ட முன்காட்சியைக் காட்டும் இணைக்கப்பட்ட EPS படம், EPS கோப்பை மீண்டும் படிப்பதற்குப் பதிலாக அந்த முன்காட்சியையே வைத்திருக்கும்; மாற்றப்பட்ட கோப்புகள் அப்போதும் இணைப்புகளைப் புதுப்பி அமைப்பைப் பின்பற்றும்.
 	In Pixel Preview, images are drawn smoothed; off, their pixels show with hard edges. Outside Pixel Preview, images are always smoothed.	பிக்சல் முன்காட்சியில், படங்கள் மென்மையாக்கப்பட்டு வரையப்படும்; முடக்கினால், அவற்றின் பிக்சல்கள் கூர்மையான விளிம்புகளுடன் தெரியும். பிக்சல் முன்காட்சிக்கு வெளியே, படங்கள் எப்போதும் மென்மையாக்கப்படும்.
 	PDF Text	PDF உரை
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	நீங்கள் திறக்கும் அல்லது உட்பொதிக்கும் PDF இன் உரை, திருத்தக்கூடிய உரையாகவோ, அல்லது அதன் எழுத்துருக்கள் இல்லாத கணினியிலும் ஒரே மாதிரித் தோன்றும் வெளிரேகைகளாகவோ வரும்.
 	Linked pages show the file's own text.	இணைக்கப்பட்ட பக்கங்கள் கோப்பின் சொந்த உரையையே காட்டும்.
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	இணைக்கப்பட்ட கோப்பு மாறும்போது, தானாகவே என்பது அதை மீண்டும் படிக்கும், மாற்றப்படும்போது கேள் என்பது முதலில் உங்களிடம் கேட்கும், கைமுறையாக என்பது அதை அப்படியே விட்டு நிலைப்பட்டியில் ஒரு குறிப்பைக் காட்டும்.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.	கணினிப் பதிப்பில், வார்ப்புருவிலிருந்து புதியது… மற்றும் வார்ப்புருவாகச் சேமி… தொடங்கும் கோப்புறை; உங்கள் ஆவணங்கள் கோப்புறையில் உள்ள VectorCraft Templates க்கு இதை வெறுமையாக விடவும்.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for Rasmly Templates in your documents folder.	கணினிப் பதிப்பில், வார்ப்புருவிலிருந்து புதியது… மற்றும் வார்ப்புருவாகச் சேமி… தொடங்கும் கோப்புறை; உங்கள் ஆவணங்கள் கோப்புறையில் உள்ள Rasmly Templates க்கு இதை வெறுமையாக விடவும்.
 	Edit Original opens a linked file in the system's default app for its type; off, a linked raster image opens in PhotoCraft where it is installed.	மூலத்தைத் திருத்து, இணைக்கப்பட்ட கோப்பை அதன் வகைக்கான கணினியின் இயல்புநிலைச் செயலியில் திறக்கும்; முடக்கினால், PhotoCraft நிறுவப்பட்டிருக்கும் இடத்தில் இணைக்கப்பட்ட ராஸ்டர் படம் அதில் திறக்கும்.
-	A file saved by an older VectorCraft version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	பழைய VectorCraft பதிப்பால் சேமிக்கப்பட்ட கோப்பு அதன் பெயருக்குப் பின் [மாற்றப்பட்டது] உடன் திறக்கும், சேமி என்பது அதை எங்கே சேமிப்பது எனக் கேட்கும்; முடக்கினால், சேமி என்பது கோப்பை மாற்றியெழுதும்.
-	VectorCraft files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	ஒரு சேமிப்பு வேறுவிதமாகக் குறிப்பிடாவிட்டால், VectorCraft கோப்புகளும் வார்ப்புருக்களும் அழுத்தப்பட்டுச் சேமிக்கப்படும், அதனால் அவை சிறியதாக இருக்கும்; அழுத்தப்பட்ட கோப்புகளைத் திறக்க முடியாத பதிப்புகளுக்கான சேமிப்புகள் அழுத்தப்படாமலேயே இருக்கும்.
+	A file saved by an older Rasmly version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	பழைய Rasmly பதிப்பால் சேமிக்கப்பட்ட கோப்பு அதன் பெயருக்குப் பின் [மாற்றப்பட்டது] உடன் திறக்கும், சேமி என்பது அதை எங்கே சேமிப்பது எனக் கேட்கும்; முடக்கினால், சேமி என்பது கோப்பை மாற்றியெழுதும்.
+	Rasmly files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	ஒரு சேமிப்பு வேறுவிதமாகக் குறிப்பிடாவிட்டால், Rasmly கோப்புகளும் வார்ப்புருக்களும் அழுத்தப்பட்டுச் சேமிக்கப்படும், அதனால் அவை சிறியதாக இருக்கும்; அழுத்தப்பட்ட கோப்புகளைத் திறக்க முடியாத பதிப்புகளுக்கான சேமிப்புகள் அழுத்தப்படாமலேயே இருக்கும்.
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	நகலெடு, வெட்டு ஆகியவை ஓவியத்தின் SVG குறியீட்டையும் பிற செயலிகளுக்கு வழங்கும்; கணினிப் பதிப்பில், ஓவியம் 1 MiB க்கு மேற்பட்ட படங்களை உட்பொதித்திருந்தால் குறியீடு உரையாக நகலெடுக்கப்படாது.
 	On Windows, Copy and Cut also give other apps a PDF of the art; the other platforms do not copy a PDF yet.	Windows இல், நகலெடு, வெட்டு ஆகியவை ஓவியத்தின் PDF ஐயும் பிற செயலிகளுக்கு வழங்கும்; மற்ற தளங்கள் இன்னும் PDF ஐ நகலெடுப்பதில்லை.
-	VectorCraft stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.	VectorCraft இந்தத் தேர்வைச் சேமித்து வைக்கும், ஆனால் நகலெடு, வெட்டு ஆகியவை இன்னும் பழைய திசையன் கிளிப்போர்டு வடிவத்தைப் பயன்படுத்துவதில்லை.
-	Preserve Paths or Preserve Appearance and Overprints for the legacy vector clipboard; VectorCraft stores the choice but does not use it yet.	பழைய திசையன் கிளிப்போர்டுக்கான தேர்வு: பாதைகளைப் பாதுகாக்கவும் அல்லது தோற்றம் மற்றும் மேல்அச்சுகளைப் பாதுகாக்கவும்; VectorCraft தேர்வைச் சேமித்து வைக்கும், ஆனால் இன்னும் அதைப் பயன்படுத்துவதில்லை.
-	Keep Formatting keeps the styles of text copied from VectorCraft type when it is pasted into type; Keep Plain Text gives it the style where it lands.	VectorCraft உரையிலிருந்து நகலெடுத்த உரை வேறொரு உரைக்குள் ஒட்டப்படும்போது, வடிவமைப்பை வைத்திரு என்பது அதன் பாணிகளைத் தக்கவைக்கும்; எளிய உரையை வைத்திரு என்பது, அது சேரும் இடத்தின் பாணியை அதற்கு வழங்கும்.
+	Rasmly stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.	Rasmly இந்தத் தேர்வைச் சேமித்து வைக்கும், ஆனால் நகலெடு, வெட்டு ஆகியவை இன்னும் பழைய திசையன் கிளிப்போர்டு வடிவத்தைப் பயன்படுத்துவதில்லை.
+	Preserve Paths or Preserve Appearance and Overprints for the legacy vector clipboard; Rasmly stores the choice but does not use it yet.	பழைய திசையன் கிளிப்போர்டுக்கான தேர்வு: பாதைகளைப் பாதுகாக்கவும் அல்லது தோற்றம் மற்றும் மேல்அச்சுகளைப் பாதுகாக்கவும்; Rasmly தேர்வைச் சேமித்து வைக்கும், ஆனால் இன்னும் அதைப் பயன்படுத்துவதில்லை.
+	Keep Formatting keeps the styles of text copied from Rasmly type when it is pasted into type; Keep Plain Text gives it the style where it lands.	Rasmly உரையிலிருந்து நகலெடுத்த உரை வேறொரு உரைக்குள் ஒட்டப்படும்போது, வடிவமைப்பை வைத்திரு என்பது அதன் பாணிகளைத் தக்கவைக்கும்; எளிய உரையை வைத்திரு என்பது, அது சேரும் இடத்தின் பாணியை அதற்கு வழங்கும்.
 	Display All Blacks as Rich Black shows pure CMYK black (black ink alone at 100%) as RGB black on the canvas; Display All Blacks Accurately converts it through the CMYK working space.	அனைத்துக் கருப்பையும் ரிச் பிளாக்காகக் காட்டு என்பது தூய CMYK கருப்பை (100% இல் கருப்பு மை மட்டும்) வரைபரப்பில் RGB கருப்பாகக் காட்டும்; அனைத்துக் கருப்பையும் துல்லியமாகக் காட்டு என்பது அதை CMYK பணி நிறவெளி வழியாக மாற்றும்.
 	Output All Blacks as Rich Black draws pure CMYK black as RGB black in RGB and grayscale raster exports and Print as Bitmap; it does not change vector exports, CMYK JPEG, TIFF and PSD, or other printing.	அனைத்துக் கறுப்பையும் ரிச் பிளாக்காக வெளியீடு செய் என்பது RGB மற்றும் சாம்பல் அளவு ராஸ்டர் ஏற்றுமதிகளிலும் பிட்மேப்பாக அச்சிடுவதிலும் தூய CMYK கருப்பை RGB கருப்பாக வரையும்; திசையன் ஏற்றுமதிகள், CMYK JPEG, TIFF, PSD அல்லது பிற அச்சிடுதல்களை அது மாற்றாது.
 	On a touch screen, switches to the Touch workspace; turning this off, or losing the touch screen, goes back to the workspace it switched from.	தொடுதிரையில், Touch பணியிடத்துக்கு மாறும்; இதை முடக்கினாலோ தொடுதிரை இல்லாமல் போனாலோ, மாறுவதற்கு முன் இருந்த பணியிடத்துக்குத் திரும்பும்.
@@ -5408,7 +5408,7 @@ arrowhead	Feather	இறகு
 	Star Tool	நட்சத்திரக் கருவி
 	Start arrowhead	தொடக்க அம்புத் தலை
 	Start at:	தொடங்கும் இடம்:
-	Start from VectorCraft Defaults	VectorCraft இயல்புநிலைகளிலிருந்து தொடங்கு
+	Start from Rasmly Defaults	Rasmly இயல்புநிலைகளிலிருந்து தொடங்கு
 	Start Global Edit	பொதுத் திருத்தத்தைத் தொடங்கு
 	Start Length	தொடக்க நீளம்
 	Start Percent	தொடக்கச் சதவீதம்
@@ -5563,10 +5563,10 @@ arrowhead	Feather	இறகு
 	System	கணினி
 	System Layout	கணினி அமைப்பு
 	System Title Bar	கணினி தலைப்புப் பட்டை
-	VectorCraft Title Bar on Every Desktop	ஒவ்வொரு டெஸ்க்டாப்பிலும் VectorCraft தலைப்புப் பட்டை
+	Rasmly Title Bar on Every Desktop	ஒவ்வொரு டெஸ்க்டாப்பிலும் Rasmly தலைப்புப் பட்டை
 	The VECTORCRAFT_TITLEBAR environment variable chooses the title bar while it is set.	VECTORCRAFT_TITLEBAR சூழல் மாறி அமைக்கப்பட்டிருக்கும்போது, அதுவே தலைப்புப் பட்டையைத் தேர்ந்தெடுக்கும்.
 	System Title Bar takes precedence over this option while it is on.	கணினி தலைப்புப் பட்டை இயக்கத்தில் இருக்கும்போது, அது இந்த விருப்பத்தை விட முன்னுரிமை பெறும்.
-	This desktop draws the window's title bar with this option on or off while VectorCraft Title Bar on Every Desktop is off.	ஒவ்வொரு டெஸ்க்டாப்பிலும் VectorCraft தலைப்புப் பட்டை அணைக்கப்பட்டிருக்கும்போது, இந்த விருப்பம் இயக்கத்தில் இருந்தாலும் அணைக்கப்பட்டிருந்தாலும் இந்த டெஸ்க்டாப் சாளரத்தின் தலைப்புப் பட்டையை வரைகிறது.
+	This desktop draws the window's title bar with this option on or off while Rasmly Title Bar on Every Desktop is off.	ஒவ்வொரு டெஸ்க்டாப்பிலும் Rasmly தலைப்புப் பட்டை அணைக்கப்பட்டிருக்கும்போது, இந்த விருப்பம் இயக்கத்தில் இருந்தாலும் அணைக்கப்பட்டிருந்தாலும் இந்த டெஸ்க்டாப் சாளரத்தின் தலைப்புப் பட்டையை வரைகிறது.
 	Tab	தத்தல்
 	Tab Stops	தாவல் நிறுத்தங்கள்
 	Table	அட்டவணை
@@ -5699,7 +5699,7 @@ arrowhead	Feather	இறகு
 	The file is too large to read in full, so only its first part is listed.	கோப்பு முழுவதுமாகப் படிக்க மிகப் பெரியது, எனவே அதன் முதல் பகுதி மட்டுமே பட்டியலிடப்படுகிறது.
 	The file writes keys and modifiers as codes. Check the proposed meanings and answer the codes that are not known yet.	கோப்பு விசைகளையும் மாற்றிகளையும் குறியீடுகளாக எழுதுகிறது. முன்மொழியப்பட்ட பொருட்களைச் சரிபார்த்து, இன்னும் அறியப்படாத குறியீடுகளுக்குப் பதிலளிக்கவும்.
 	The key color becomes the stroke color. The other colors shift their hue by the same amount and keep their saturation and brightness.	முக்கிய நிறம் தீற்று நிறமாக மாறும். பிற நிறங்கள் தங்கள் சாயலை அதே அளவு மாற்றிக்கொண்டு, தங்கள் செறிவையும் பிரகாசத்தையும் தக்கவைக்கும்.
-	The name in the save panel was “{typed}”; VectorCraft added the file type's extension. Replacing the file overwrites its contents.	சேமி பலகத்தில் பெயர் “{typed}” ஆக இருந்தது; VectorCraft கோப்பு வகையின் நீட்சியைச் சேர்த்தது. கோப்பை மாற்றினால் அதன் உள்ளடக்கம் மேலெழுதப்படும்.
+	The name in the save panel was “{typed}”; Rasmly added the file type's extension. Replacing the file overwrites its contents.	சேமி பலகத்தில் பெயர் “{typed}” ஆக இருந்தது; Rasmly கோப்பு வகையின் நீட்சியைச் சேர்த்தது. கோப்பை மாற்றினால் அதன் உள்ளடக்கம் மேலெழுதப்படும்.
 	The page as it prints	அச்சிடப்படும்போது பக்கம் இருக்கும் விதம்
 	The plug-in is computing…	செருகுநிரல் கணக்கிடுகிறது…
 	The plug-in writes the whole document.	செருகுநிரல் முழு ஆவணத்தையும் எழுதுகிறது.
@@ -6057,18 +6057,18 @@ arrowhead	Feather	இறகு
 	Vector Halftone	திசையன் அரைத்தொனி
 	Vector Halftone…	திசையன் அரைத்தொனி…
 	Vector illustration — fast, open, scriptable.	திசையன் ஓவியம் — விரைவான, திறந்த, ஸ்கிரிப்ட் செய்யக்கூடியது.
-	VectorCraft {release} and later (version {n})	VectorCraft {release} மற்றும் அதற்குப் பிந்தையவை (பதிப்பு {n})
-	VectorCraft copies the fonts to {folder}.	VectorCraft எழுத்துருக்களை {folder} க்கு நகலெடுக்கும்.
-	VectorCraft Default	VectorCraft இயல்புநிலை
-	VectorCraft Defaults	VectorCraft இயல்புநிலைகள்
-	VectorCraft didn't quit normally last time. These documents had unsaved changes:	கடைசி முறை VectorCraft சரியாக மூடப்படவில்லை. இந்த ஆவணங்களில் சேமிக்கப்படாத மாற்றங்கள் இருந்தன:
-	VectorCraft documents: one locked object, updated when the file changes.	VectorCraft ஆவணங்கள்: ஒரு பூட்டப்பட்ட பொருள், கோப்பு மாறும்போது புதுப்பிக்கப்படும்.
-	VectorCraft Generic CMYK (SWOP-like)	VectorCraft பொது CMYK (SWOP போன்றது)
-	VectorCraft Help…	VectorCraft உதவி…
-	VectorCraft on GitHub	GitHub இல் VectorCraft
-	VectorCraft read this script without running it.	VectorCraft இந்த ஸ்கிரிப்டை இயக்காமல் படித்தது.
-	VectorCraft Swatches (.vcswatches)	VectorCraft வண்ண மாதிரிகள் (.vcswatches)
-	VectorCraft Updates	VectorCraft புதுப்பிப்புகள்
+	Rasmly {release} and later (version {n})	Rasmly {release} மற்றும் அதற்குப் பிந்தையவை (பதிப்பு {n})
+	Rasmly copies the fonts to {folder}.	Rasmly எழுத்துருக்களை {folder} க்கு நகலெடுக்கும்.
+	Rasmly Default	Rasmly இயல்புநிலை
+	Rasmly Defaults	Rasmly இயல்புநிலைகள்
+	Rasmly didn't quit normally last time. These documents had unsaved changes:	கடைசி முறை Rasmly சரியாக மூடப்படவில்லை. இந்த ஆவணங்களில் சேமிக்கப்படாத மாற்றங்கள் இருந்தன:
+	Rasmly documents: one locked object, updated when the file changes.	Rasmly ஆவணங்கள்: ஒரு பூட்டப்பட்ட பொருள், கோப்பு மாறும்போது புதுப்பிக்கப்படும்.
+	VectorCraft Generic CMYK (SWOP-like)	Rasmly பொது CMYK (SWOP போன்றது)
+	Rasmly Help…	Rasmly உதவி…
+	Rasmly on GitHub	GitHub இல் Rasmly
+	Rasmly read this script without running it.	Rasmly இந்த ஸ்கிரிப்டை இயக்காமல் படித்தது.
+	Rasmly Swatches (.vcswatches)	Rasmly வண்ண மாதிரிகள் (.vcswatches)
+	Rasmly Updates	Rasmly புதுப்பிப்புகள்
 	Vectors	திசையன்கள்
 	Version	பதிப்பு
 	Version {version} — open-source vector illustration in pure Rust.	பதிப்பு {version}: தூய Rust இல் திறந்த மூல திசையன் ஓவியம்.
@@ -6145,7 +6145,7 @@ arrowhead	Feather	இறகு
 	WebP	WebP
 	Weight	எடை
 	Weight:	எடை:
-	Welcome to VectorCraft	VectorCraft இற்கு வரவேற்கிறோம்
+	Welcome to Rasmly	Rasmly இற்கு வரவேற்கிறோம்
 	When pasting text	உரையை ஒட்டும்போது
 	White	வெள்ளை
 	White Intensity	வெள்ளைத் தீவிரம்
@@ -6603,7 +6603,7 @@ arrowhead	Feather	இறகு
 @msg	The 3D shadow is too complex; turn Shadows off or simplify the art	3D நிழல் மிகச் சிக்கலானது; நிழல்களை அணைக்கவும் அல்லது ஓவியத்தை எளிமையாக்கவும்
 @msg	The shape contains invalid coordinates	வடிவத்தில் தவறான ஆயத்தொலைவுகள் உள்ளன
 @msg	Too many Revolve faces for visibility evaluation	தெரிவுநிலைக் கணிப்புக்கு சுழற்றி உருவாக்கு முகங்கள் மிக அதிகம்
-@msg	VectorCraft reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file, and this library has {entries}	ஒரு வண்ண மாதிரி பரிமாற்றக் கோப்பிலிருந்து VectorCraft அதிகபட்சம் {ASE_MAX_ENTRIES} நிறங்களையும் குழுக்களையும் மட்டுமே படிக்கும்; இந்த நூலகத்தில் {entries} உள்ளன
+@msg	Rasmly reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file, and this library has {entries}	ஒரு வண்ண மாதிரி பரிமாற்றக் கோப்பிலிருந்து Rasmly அதிகபட்சம் {ASE_MAX_ENTRIES} நிறங்களையும் குழுக்களையும் மட்டுமே படிக்கும்; இந்த நூலகத்தில் {entries} உள்ளன
 @msg	WebP encoding failed: {e}	WebP குறியாக்கம் தோல்வியடைந்தது: {e}
 @msg	WebP encoding failed: the image is too large for lossy WebP: lower the resolution or choose Lossless	WebP குறியாக்கம் தோல்வியடைந்தது: இழப்புடைய WebP-க்கு படம் மிகப் பெரியது: தெளிவுத்திறனைக் குறைக்கவும் அல்லது இழப்பற்றது என்பதைத் தேர்ந்தெடுக்கவும்
 @msg	[{j}] `{_1}`: {why}	[{j}] `{_1}`: {why}
@@ -6868,11 +6868,11 @@ file-filter	Composite fonts	கூட்டு எழுத்துருக்
 @msg	`{_1}`: {msg}	`{_1}`: {msg}
 @msg	`{area}` is no recovery area name	`{area}` ஒரு மீட்புப் பகுதியின் பெயர் அல்ல
 @msg	`{color}` is not a colour (#rrggbb or a preset name)	`{color}` ஒரு நிறம் அல்ல (#rrggbb அல்லது முன்னமைவுப் பெயர்)
-@msg	`{f}` belongs to a VectorCraft that is running	`{f}` இயங்கிக்கொண்டிருக்கும் ஒரு VectorCraft க்குச் சொந்தமானது
+@msg	`{f}` belongs to a Rasmly that is running	`{f}` இயங்கிக்கொண்டிருக்கும் ஒரு Rasmly க்குச் சொந்தமானது
 @msg	`{f}` is the copy of a document open now	`{f}` இப்போது திறந்திருக்கும் ஓர் ஆவணத்தின் நகல்
 @msg	`{file}` has no art to place	`{file}` இல் வைப்பதற்கு ஓவியம் இல்லை
 @msg	`{file}` is over {_1} MB	`{file}` {_1} MB ஐ விடப் பெரியது
-@msg	`{file}` isn't a VectorCraft document, a PDF or a PDF-compatible .ai file	`{file}` என்பது VectorCraft ஆவணம், PDF அல்லது PDF-இணக்கமான .ai கோப்பு எதுவும் அல்ல
+@msg	`{file}` isn't a Rasmly document, a PDF or a PDF-compatible .ai file	`{file}` என்பது Rasmly ஆவணம், PDF அல்லது PDF-இணக்கமான .ai கோப்பு எதுவும் அல்ல
 @msg	`{given}` isn't a library panel (see window.swatchLibrary)	`{given}` ஒரு நூலகப் பலகம் அல்ல (window.swatchLibrary ஐப் பார்க்கவும்)
 @msg	`{id}` has no envelope dialog	`{id}`-க்கு உறை உரையாடல் பெட்டி இல்லை
 @msg	`{id}` is no writable format (see document.formats)	`{id}` எழுதக்கூடிய வடிவம் அல்ல (document.formats ஐப் பார்க்கவும்)
@@ -7388,7 +7388,7 @@ file-filter	Composite fonts	கூட்டு எழுத்துருக்
 @msg	an image of {w} × {h} pixels is shown at reduced size	{w} × {h} பிக்சல்கள் கொண்ட படம் குறைக்கப்பட்ட அளவில் காட்டப்படுகிறது
 @msg	an image of {w} × {h} pixels is too large to draw	{w} × {h} பிக்சல் படம் வரைய முடியாத அளவுக்குப் பெரியது
 @msg	an image of {width} × {height} pixels is too large to draw	{width} × {height} பிக்சல்கள் கொண்ட படம் வரைய முடியாத அளவுக்குப் பெரியது
-@msg	an image VectorCraft can't read was left out	VectorCraft படிக்க முடியாத ஒரு படம் விடுபட்டது
+@msg	an image Rasmly can't read was left out	Rasmly படிக்க முடியாத ஒரு படம் விடுபட்டது
 @msg	an image whose data is cut short was left out	தரவு முழுமையற்ற ஒரு படம் விடுபட்டது
 @msg	an embedded image of {_1} × {_2} pixels was reduced to {_3} × {_4} pixels to keep the layers	அடுக்குகளைத் தக்கவைக்க, {_1} × {_2} பிக்சல் உட்பொதிக்கப்பட்ட படம் {_3} × {_4} பிக்சல்களாகக் குறைக்கப்பட்டது
 @msg	an index must be a whole number	சுட்டெண் ஒரு முழு எண்ணாக இருக்க வேண்டும்
@@ -7509,7 +7509,7 @@ file-filter	Composite fonts	கூட்டு எழுத்துருக்
 @msg	brightness must be dark|mediumDark|mediumLight|light	ஒளிர்வு dark|mediumDark|mediumLight|light ஆக இருக்க வேண்டும்
 @msg	brush must be a name or null	brush ஒரு பெயராகவோ null ஆகவோ இருக்க வேண்டும்
 @msg	brushes move only within their type	தூரிகைகள் அவற்றின் வகைக்குள் மட்டுமே நகரும்
-@msg	brushes VectorCraft can't read yet were left out of the Brushes panel ({_1})	VectorCraft ஆல் இன்னும் படிக்க முடியாத தூரிகைகள், தூரிகைகள் பலகத்தில் சேர்க்கப்படவில்லை ({_1})
+@msg	brushes Rasmly can't read yet were left out of the Brushes panel ({_1})	Rasmly ஆல் இன்னும் படிக்க முடியாத தூரிகைகள், தூரிகைகள் பலகத்தில் சேர்க்கப்படவில்லை ({_1})
 @msg	by must be a number	by ஓர் எண்ணாக இருக்க வேண்டும்
 @msg	can't add page thumbnails: {why}	பக்கச் சிறுபடங்களைச் சேர்க்க முடியவில்லை: {why}
 @msg	can't add the editing data for other apps: {why}	பிற செயலிகளுக்கான திருத்தும் தரவைச் சேர்க்க முடியவில்லை: {why}
@@ -7520,13 +7520,13 @@ file-filter	Composite fonts	கூட்டு எழுத்துருக்
 @msg	can't linearise the PDF: {why}	PDF-ஐ வேக இணையப் பார்வைக்காக மறுஒழுங்கமைக்க முடியவில்லை: {why}
 @msg	can't open `{_1}`: {_2}	`{_1}` ஐத் திறக்க முடியவில்லை: {_2}
 @msg	can't open `{_1}`: {e}	`{_1}` ஐத் திறக்க முடியவில்லை: {e}
-@msg	can't open `{name}`: not a format VectorCraft reads (see document.formats)	`{name}` ஐத் திறக்க முடியவில்லை: இது VectorCraft படிக்கும் வடிவம் அல்ல (document.formats ஐப் பார்க்கவும்)
+@msg	can't open `{name}`: not a format Rasmly reads (see document.formats)	`{name}` ஐத் திறக்க முடியவில்லை: இது Rasmly படிக்கும் வடிவம் அல்ல (document.formats ஐப் பார்க்கவும்)
 @msg	can't parse shortcut `{c}`	குறுக்குவழி `{c}` ஐ பகுக்க முடியவில்லை
 @msg	can't parse shortcut `{s}` for `{k}`	`{k}`-க்கான குறுக்குவழி `{s}` ஐ பகுக்க முடியவில்லை
-@msg	can't place `{name}`: not a format VectorCraft reads (see document.formats)	`{name}` ஐ வைக்க முடியாது: VectorCraft படிக்கும் கோப்பு வடிவம் அல்ல (document.formats ஐப் பார்க்கவும்)
+@msg	can't place `{name}`: not a format Rasmly reads (see document.formats)	`{name}` ஐ வைக்க முடியாது: Rasmly படிக்கும் கோப்பு வடிவம் அல்ல (document.formats ஐப் பார்க்கவும்)
 @msg	can't read back the written PDF: {e}	எழுதப்பட்ட PDF ஐ மீண்டும் படிக்க முடியவில்லை: {e}
 @msg	can't read this Word document: {why}	இந்த Word ஆவணத்தைப் படிக்க முடியவில்லை: {why}
-@msg	can't save version {0}: VectorCraft writes versions {MIN_VERSION} to {VERSION}	பதிப்பு {0} ஐச் சேமிக்க முடியவில்லை: VectorCraft பதிப்புகள் {MIN_VERSION} முதல் {VERSION} வரை எழுதும்
+@msg	can't save version {0}: Rasmly writes versions {MIN_VERSION} to {VERSION}	பதிப்பு {0} ஐச் சேமிக்க முடியவில்லை: Rasmly பதிப்புகள் {MIN_VERSION} முதல் {VERSION} வரை எழுதும்
 @msg	can't write .{e} images: use .png, .jpg, .gif, .webp, .tif or .bmp	.{e} படங்களை எழுத முடியாது: .png, .jpg, .gif, .webp, .tif அல்லது .bmp ஐப் பயன்படுத்தவும்
 @msg	can't write .{ext} images	.{ext} படங்களை எழுத முடியவில்லை
 @msg	can't write PDF layers, overprint or invisible text: {why}	PDF அடுக்குகள், மேல்அச்சு அல்லது கண்ணுக்குத் தெரியாத உரையை எழுத முடியவில்லை: {why}
@@ -7949,7 +7949,7 @@ liquify-list-end	{0}, {1}	{0}, {1}
 @msg	features lists at most {max} tags	features அதிகபட்சம் {max} குறிச்சொற்களைப் பட்டியலிடலாம்
 @msg	features must be a list of tags	features என்பது குறிச்சொற்களின் பட்டியலாக இருக்க வேண்டும்
 @msg	fidelity must be 0..100	fidelity 0..100 வரம்பில் இருக்க வேண்டும்
-@msg	file version {0} is newer than this VectorCraft supports ({VERSION})	கோப்புப் பதிப்பு {0} இந்த VectorCraft ஆதரிப்பதை விடப் புதியது ({VERSION})
+@msg	file version {0} is newer than this Rasmly supports ({VERSION})	கோப்புப் பதிப்பு {0} இந்த Rasmly ஆதரிப்பதை விடப் புதியது ({VERSION})
 @msg	files must be {name, dataBase64}	files என்பது {name, dataBase64} ஆக இருக்க வேண்டும்
 @msg	finish editing the pattern first	முதலில் வடிவமாதிரித் திருத்தத்தை முடிக்கவும்
 @msg	First measured segment no longer exists	முதல் அளவிடப்பட்ட பகுதி இனி இல்லை
@@ -8155,12 +8155,12 @@ liquify-list-end	{0}, {1}	{0}, {1}
 @msg	invalid stroke widths	தீற்று அகலங்கள் தவறு
 @msg	invalid t	தவறான t
 @msg	invalid tolerance	தவறான தாங்குதிறன்
-@msg	is not an image VectorCraft reads	VectorCraft படிக்கக்கூடிய படம் அல்ல
+@msg	is not an image Rasmly reads	Rasmly படிக்கக்கூடிய படம் அல்ல
 @msg	it decompresses to more than {_1} MB	விரிவடைந்தால் {_1} MB க்கு மேல் ஆகும்
 @msg	it ends inside a group or compound path	கோப்பு ஒரு குழு அல்லது கூட்டுப் பாதைக்குள்ளேயே முடிகிறது
 @msg	it ends inside a layer	அது ஓர் அடுக்கிற்குள் முடிகிறது
 @msg	it ends inside a multi-layer mask	கோப்பு பல அடுக்கு மறைப்புக்குள்ளேயே முடிகிறது
-@msg	it has {_1}, which VectorCraft doesn't read from it yet	அதில் {_1} உள்ளது, அதிலிருந்து VectorCraft இன்னும் படிக்கவில்லை
+@msg	it has {_1}, which Rasmly doesn't read from it yet	அதில் {_1} உள்ளது, அதிலிருந்து Rasmly இன்னும் படிக்கவில்லை
 @msg	it has art outside its layers	அதன் அடுக்குகளுக்கு வெளியே ஓவியங்கள் உள்ளன
 @msg	it has more than {MAX_NODES} objects	அதில் {MAX_NODES} க்கு மேற்பட்ட பொருட்கள் உள்ளன
 @msg	it has more than one artboard	அதில் ஒன்றுக்கு மேற்பட்ட கலைப்பலகைகள் உள்ளன
@@ -8169,8 +8169,8 @@ liquify-list-end	{0}, {1}	{0}, {1}
 @msg	it has too many text objects	அதில் அதிக உரைப் பொருட்கள் உள்ளன
 @msg	it has too many values in a row	ஒரு வரிசையில் அதிக மதிப்புகள் உள்ளன
 @msg	it has too much text	அதில் அதிக உரை உள்ளது
-@msg	it uses `{at}`, which VectorCraft's PostScript reader doesn't know	அது `{at}` ஐப் பயன்படுத்துகிறது, அதை VectorCraft இன் PostScript படிப்பான் அறியாது
-@msg	it uses `{at}`, which VectorCraft's PostScript reader doesn't know, in {procs}	அது `{at}` ஐப் பயன்படுத்துகிறது, அதை VectorCraft இன் PostScript படிப்பான் அறியாது, {procs} இல்
+@msg	it uses `{at}`, which Rasmly's PostScript reader doesn't know	அது `{at}` ஐப் பயன்படுத்துகிறது, அதை Rasmly இன் PostScript படிப்பான் அறியாது
+@msg	it uses `{at}`, which Rasmly's PostScript reader doesn't know, in {procs}	அது `{at}` ஐப் பயன்படுத்துகிறது, அதை Rasmly இன் PostScript படிப்பான் அறியாது, {procs} இல்
 @msg	its artboards all lie beyond the canvas (more than {_1} pt from the origin)	அதன் கலைப்பலகைகள் அனைத்தும் வரைபரப்புக்கு அப்பால் உள்ளன (தொடக்கப் புள்ளியிலிருந்து {_1} pt க்கும் மேல்)
 @msg	its clipping masks are nested too deeply	கோப்பின் வெட்டு மறைப்புகள் மிக ஆழமாக உள்ளமைக்கப்பட்டுள்ளன
 @msg	its editing data doesn't say where its art is	அதன் திருத்தத் தரவு அதன் ஓவியம் எங்குள்ளது என்று சொல்லவில்லை
@@ -8224,7 +8224,7 @@ liquify-list-end	{0}, {1}	{0}, {1}
 @msg	lineEndings `{other}`: lf or crlf	lineEndings `{other}`: lf அல்லது crlf ஆக இருக்க வேண்டும்
 @msg	linked pictures show the low-resolution preview saved in the file until their files are found: relink them in the Links panel	கோப்புகள் கண்டுபிடிக்கப்படும் வரை இணைக்கப்பட்ட படங்கள் கோப்பில் சேமிக்கப்பட்ட குறைந்த தெளிவுத்திறன் முன்காட்சியைக் காட்டும்: இணைப்புகள் பலகத்தில் அவற்றை மீண்டும் இணைக்கவும்
 @msg	linked pictures with no preview in the file show a placeholder until their files are found: relink them in the Links panel	கோப்பில் முன்காட்சி இல்லாத இணைக்கப்பட்ட படங்கள், அவற்றின் கோப்புகள் கண்டுபிடிக்கப்படும் வரை இடநிரப்பியைக் காட்டும்: இணைப்புகள் பலகத்தில் அவற்றை மீண்டும் இணைக்கவும்
-@msg	linked type areas past VectorCraft's limits were left out	VectorCraft இன் வரம்புகளைத் தாண்டிய இணைக்கப்பட்ட உரைப் பரப்புகள் சேர்க்கப்படவில்லை
+@msg	linked type areas past Rasmly's limits were left out	Rasmly இன் வரம்புகளைத் தாண்டிய இணைக்கப்பட்ட உரைப் பரப்புகள் சேர்க்கப்படவில்லை
 @msg	the Line Breaking setting of legacy type was left out	பழைய உரையின் வரி முறிவு அமைப்பு விடப்பட்டது
 @msg	the Japanese layout rules of legacy type were left out	பழைய உரையின் ஜப்பானிய தளவமைப்பு விதிகள் விடப்பட்டன
 @msg	Live Paint Merge: select a Live Paint group and the paths to add	நேரடி வண்ண இணைப்பு: ஒரு நேரடி வண்ணக் குழுவையும் சேர்க்க வேண்டிய பாதைகளையும் தேர்ந்தெடுக்கவும்
@@ -8233,8 +8233,8 @@ liquify-list-end	{0}, {1}	{0}, {1}
 @msg	Live Paint: select paths or compound paths	நேரடி வண்ணம்: பாதைகள் அல்லது கூட்டுப் பாதைகளைத் தேர்ந்தெடுக்கவும்
 @msg	Live Paint: these paths are too degenerate to paint	நேரடி வண்ணம்: இந்தப் பாதைகள் வண்ணம் தீட்ட முடியாத அளவுக்குச் சிதைந்துள்ளன
 @msg	loading profiles from disk isn't available in the browser	உலாவியில் வட்டிலிருந்து சுயவிவரங்களை ஏற்ற முடியாது
-@msg	Loading VectorCraft…	VectorCraft ஏற்றப்படுகிறது…
-@msg	Lock Workspace is not available in VectorCraft	பணியிடத்தைப் பூட்டுதல் VectorCraft இல் கிடைக்காது
+@msg	Loading Rasmly…	Rasmly ஏற்றப்படுகிறது…
+@msg	Lock Workspace is not available in Rasmly	பணியிடத்தைப் பூட்டுதல் Rasmly இல் கிடைக்காது
 @msg	Make Guides: select paths	வழிகாட்டிகளை உருவாக்கு: பாதைகளைத் தேர்ந்தெடுக்கவும்
 @msg	manifest is {_1} bytes (limit {MAX_MANIFEST_BYTES})	விவரப் பட்டியலின் அளவு {_1} பைட்டுகள் (வரம்பு {MAX_MANIFEST_BYTES})
 @msg	manifest is not UTF-8	விவரப் பட்டியல் UTF-8 இல் இல்லை
@@ -8667,8 +8667,8 @@ liquify-list-end	{0}, {1}	{0}, {1}
 @msg	not a stored or deflated central record	இது stored அல்லது deflated முறையிலான மைய அடைவுப் பதிவு அல்ல
 @msg	not a valid plug-in module: {0}	சரியான செருகுநிரல் தொகுதி அல்ல: {0}
 @msg	not a valid SVGZ file: {e}	சரியான SVGZ கோப்பு அல்ல: {e}
-@msg	not a VectorCraft file: {0}	VectorCraft கோப்பு அல்ல: {0}
-@msg	not a VectorCraft shortcut set (missing `overrides`)	VectorCraft குறுக்குவழித் தொகுப்பு அல்ல (`overrides` இல்லை)
+@msg	not a Rasmly file: {0}	Rasmly கோப்பு அல்ல: {0}
+@msg	not a Rasmly shortcut set (missing `overrides`)	Rasmly குறுக்குவழித் தொகுப்பு அல்ல (`overrides` இல்லை)
 @msg	not a WebAssembly binary (missing \\0asm header)	இது WebAssembly பைனரி அல்ல (\\0asm தலைப்பு இல்லை)
 @msg	not a Word document: its compound file has no WordDocument stream	Word ஆவணம் அல்ல: அதன் கூட்டுக் கோப்பில் WordDocument ஓட்டம் இல்லை
 @msg	not a Word document: its main part is not a WordprocessingML document	Word ஆவணம் அல்ல: அதன் முதன்மைப் பகுதி WordprocessingML ஆவணம் அல்ல
@@ -8684,7 +8684,7 @@ liquify-list-end	{0}, {1}	{0}, {1}
 @msg	`pens` must be an array of 1 to 255 #rrggbb colors	`pens` ஆனது 1 முதல் 255 வரையிலான #rrggbb நிறங்களின் அணியாக இருக்க வேண்டும்
 @msg	not an export presets file (format `{_1}`)	இது ஏற்றுமதி முன்னமைவுக் கோப்பு அல்ல (வடிவம் `{_1}`)
 @msg	not an export presets file: {e}	இது ஏற்றுமதி முன்னமைவுக் கோப்பு அல்ல: {e}
-@msg	not an image VectorCraft reads (see document.formats)	இது VectorCraft படிக்கும் படம் அல்ல (document.formats ஐப் பார்க்கவும்)
+@msg	not an image Rasmly reads (see document.formats)	இது Rasmly படிக்கும் படம் அல்ல (document.formats ஐப் பார்க்கவும்)
 @msg	not an RTF file: it doesn't start with {\\rtf	RTF கோப்பு அல்ல: அது {\\rtf உடன் தொடங்கவில்லை
 @msg	not area type (text in a frame) outside perspective	முன்னோக்குக்கு வெளியே உள்ள பரப்பு உரை (சட்டகத்தில் உள்ள உரை) அல்ல
 @msg	not editing an opacity mask	ஒளிபுகாநிலை முகமூடி எதுவும் திருத்தப்படவில்லை
@@ -9313,7 +9313,7 @@ liquify-list-end	{0}, {1}	{0}, {1}
 @msg	the action set file holds more than 1,000 actions	செயல் தொகுப்புக் கோப்பில் 1,000 க்கும் மேற்பட்ட செயல்கள் உள்ளன
 @msg	the action set file is larger than 8 MiB	செயல் தொகுப்புக் கோப்பு 8 MiB ஐ விடப் பெரியது
 @msg	`{ID}`: the reference would be larger than {MAX_BYTES} bytes	`{ID}`: குறிப்புதவி {MAX_BYTES} பைட்டுகளை விடப் பெரியதாக இருக்கும்
-@msg	the action set file needs a later version of VectorCraft	செயல் தொகுப்புக் கோப்புக்கு VectorCraft இன் புதிய பதிப்பு தேவை
+@msg	the action set file needs a later version of Rasmly	செயல் தொகுப்புக் கோப்புக்கு Rasmly இன் புதிய பதிப்பு தேவை
 @msg	the action set ids are not a list	செயல் தொகுப்பு அடையாளங்கள் ஒரு பட்டியலாக இல்லை
 @msg	the action sets changed; nothing was deleted	செயல் தொகுப்புகள் மாறிவிட்டன; எதுவும் நீக்கப்படவில்லை
 @msg	the action stopped playing: its document is no longer active	செயல் இயங்குவது நின்றது: அதன் ஆவணம் இப்போது செயலில் இல்லை
@@ -9338,7 +9338,7 @@ liquify-list-end	{0}, {1}	{0}, {1}
 @msg	the compound shape is too complex to expand	கூட்டு வடிவம் விரிவாக்க முடியாத அளவுக்குச் சிக்கலானது
 @msg	a line or other open path that encloses no area contributes no area to the compound shape; to include it, apply Object › Path › Outline Stroke to it first	பரப்பை அடைக்காத கோடு அல்லது பிற திறந்த பாதை கூட்டு வடிவத்துக்கு எந்தப் பரப்பையும் சேர்க்காது; அதைச் சேர்க்க, முதலில் அதற்குப் பொருள் › பாதை › தீற்றை வெளிரேகையாக்கு என்பதைப் பயன்படுத்தவும்
 @msg	the compressed file unpacks to more than {_1} MB	அழுத்தப்பட்ட கோப்பு விரிவடைந்தால் {_1} MB க்கு மேல் ஆகும்
-@msg	the compressed file unpacks to more than VectorCraft reads ({_1} MB of document, {_2} MB per image)	அழுத்தப்பட்ட கோப்பு விரிவடைந்தால் VectorCraft படிப்பதை விட அதிகம் ஆகும் ({_1} MB ஆவணம், ஒரு படத்திற்கு {_2} MB)
+@msg	the compressed file unpacks to more than Rasmly reads ({_1} MB of document, {_2} MB per image)	அழுத்தப்பட்ட கோப்பு விரிவடைந்தால் Rasmly படிப்பதை விட அதிகம் ஆகும் ({_1} MB ஆவணம், ஒரு படத்திற்கு {_2} MB)
 @msg	the container of the listed objects is gone	பட்டியலிட்ட பொருட்களின் கொள்கலன் இப்போது இல்லை
 @msg	the copy `{user_id}` can't be read as a library	`{user_id}` என்ற நகலை நூலகமாகப் படிக்க முடியவில்லை
 @msg	the copy would leave the canvas	நகல் வரைபரப்புக்கு வெளியே செல்லும்
@@ -9394,7 +9394,7 @@ liquify-list-end	{0}, {1}	{0}, {1}
 @msg	the graphic is empty	வரைகலை காலியாக உள்ளது
 @msg	the graphic's data is damaged	வரைகலையின் தரவு சேதமடைந்துள்ளது
 @msg	the graphic's document has no artboard	வரைகலையின் ஆவணத்தில் கலைப்பலகை இல்லை
-@msg	The graphics processor tried first couldn't show the window, so VectorCraft started again on {summary}	முதலில் முயன்ற வரைகலைச் செயலாக்கியால் சாளரத்தைக் காட்ட முடியவில்லை, எனவே VectorCraft {summary} இல் மீண்டும் தொடங்கியது
+@msg	The graphics processor tried first couldn't show the window, so Rasmly started again on {summary}	முதலில் முயன்ற வரைகலைச் செயலாக்கியால் சாளரத்தைக் காட்ட முடியவில்லை, எனவே Rasmly {summary} இல் மீண்டும் தொடங்கியது
 @msg	The graphics were lost and couldn't be restarted.	வரைகலைகள் இழக்கப்பட்டன, அவற்றை மறுதொடக்கம் செய்ய முடியவில்லை.
 @msg	The graphics were lost and have been restarted	வரைகலைகள் இழக்கப்பட்டு மறுதொடக்கம் செய்யப்பட்டன
 @msg	the guide is on a hidden or locked layer	வழிகாட்டி மறைக்கப்பட்ட அல்லது பூட்டப்பட்ட அடுக்கில் உள்ளது
@@ -9426,8 +9426,8 @@ liquify-list-end	{0}, {1}	{0}, {1}
 @msg	the job would print more than {MAX_PAGES} pages	இந்த அச்சு வேலை {MAX_PAGES}-க்கும் அதிகமான பக்கங்களை அச்சிடும்
 @msg	the JPEG 2000 file can't be read	JPEG 2000 கோப்பைப் படிக்க முடியவில்லை
 @msg	the JPEG 2000 file has an unsupported color space or JPX content	JPEG 2000 கோப்பில் ஆதரிக்கப்படாத நிற வெளி அல்லது JPX உள்ளடக்கம் உள்ளது
-@msg	The last start of VectorCraft ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	சாளரம் தோன்றுவதற்கு முன் VectorCraft இன் கடைசித் தொடக்கம் {name} இல் முடிந்தது, எனவே அது {summary} இல் தொடங்கியது. அந்த வரைகலைச் செயலாக்கியை மீண்டும் முயல, விருப்பத்தேர்வுகள் › செயல்திறன் › வரைகலைச் செயலாக்கியை மாற்றவும் அல்லது WGPU_BACKEND அமைக்கப்பட்ட நிலையில் தொடங்கவும்
-@msg	The last start of VectorCraft ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	வரைகலைச் செயலாக்கிகளைப் பட்டியலிடும்போது VectorCraft இன் கடைசித் தொடக்கம் முடிந்தது, எனவே அது OpenGL மட்டும் கொண்டு {summary} இல் தொடங்கியது. பிற வரைகலைப் பின்தளங்களை மீண்டும் முயல, விருப்பத்தேர்வுகள் › செயல்திறன் › வரைகலைச் செயலாக்கியை மாற்றவும் அல்லது WGPU_BACKEND அமைக்கப்பட்ட நிலையில் தொடங்கவும்
+@msg	The last start of Rasmly ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	சாளரம் தோன்றுவதற்கு முன் Rasmly இன் கடைசித் தொடக்கம் {name} இல் முடிந்தது, எனவே அது {summary} இல் தொடங்கியது. அந்த வரைகலைச் செயலாக்கியை மீண்டும் முயல, விருப்பத்தேர்வுகள் › செயல்திறன் › வரைகலைச் செயலாக்கியை மாற்றவும் அல்லது WGPU_BACKEND அமைக்கப்பட்ட நிலையில் தொடங்கவும்
+@msg	The last start of Rasmly ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	வரைகலைச் செயலாக்கிகளைப் பட்டியலிடும்போது Rasmly இன் கடைசித் தொடக்கம் முடிந்தது, எனவே அது OpenGL மட்டும் கொண்டு {summary} இல் தொடங்கியது. பிற வரைகலைப் பின்தளங்களை மீண்டும் முயல, விருப்பத்தேர்வுகள் › செயல்திறன் › வரைகலைச் செயலாக்கியை மாற்றவும் அல்லது WGPU_BACKEND அமைக்கப்பட்ட நிலையில் தொடங்கவும்
 @msg	the layer has no objects to clip by	அடுக்கில் வெட்ட பொருட்கள் இல்லை
 @msg	the layer or group is locked	அடுக்கு அல்லது குழு பூட்டப்பட்டுள்ளது
 @msg	the layer to flatten into is hidden	தட்டையாக்க வேண்டிய அடுக்கு மறைக்கப்பட்டுள்ளது
@@ -9589,8 +9589,8 @@ liquify-list-end	{0}, {1}	{0}, {1}
 @msg	the Word document has too much text to place as type (at most {_1} MB)	Word ஆவணத்தில் உரையாக இடுவதற்கு மிக அதிகமான உரை உள்ளது (அதிகபட்சம் {_1} MB)
 @msg	the Word document is encrypted or protected with a password; save it without one to place it	Word ஆவணம் மறையாக்கம் செய்யப்பட்டுள்ளது அல்லது கடவுச்சொல்லால் பாதுகாக்கப்பட்டுள்ளது; அதை வைக்க, கடவுச்சொல் இல்லாமல் சேமிக்கவும்
 @msg	the Word document is too large to place (its {name} stream holds more than {_1} MB)	Word ஆவணம் இடுவதற்கு மிகப் பெரியது (அதன் {name} தரவோட்டத்தில் {_1} MB க்கும் அதிகமாக உள்ளது)
-@msg	the Word document was last saved with fast save, which VectorCraft doesn't read; save it again with fast save turned off	Word ஆவணம் கடைசியாக விரைவுச் சேமிப்புடன் சேமிக்கப்பட்டது, அதை VectorCraft படிக்காது; விரைவுச் சேமிப்பை முடக்கி மீண்டும் சேமிக்கவும்
-@msg	the Word document was saved by Word 6.0 or Word 95, which VectorCraft doesn't read; save it as a Word 97-2003 document	Word ஆவணம் Word 6.0 அல்லது Word 95 ஆல் சேமிக்கப்பட்டது, அதை VectorCraft படிக்காது; அதை Word 97-2003 ஆவணமாகச் சேமிக்கவும்
+@msg	the Word document was last saved with fast save, which Rasmly doesn't read; save it again with fast save turned off	Word ஆவணம் கடைசியாக விரைவுச் சேமிப்புடன் சேமிக்கப்பட்டது, அதை Rasmly படிக்காது; விரைவுச் சேமிப்பை முடக்கி மீண்டும் சேமிக்கவும்
+@msg	the Word document was saved by Word 6.0 or Word 95, which Rasmly doesn't read; save it as a Word 97-2003 document	Word ஆவணம் Word 6.0 அல்லது Word 95 ஆல் சேமிக்கப்பட்டது, அதை Rasmly படிக்காது; அதை Word 97-2003 ஆவணமாகச் சேமிக்கவும்
 @msg	the Word document's text is made of more than {MAX_PIECES} pieces, too many to place	Word ஆவணத்தின் உரை {MAX_PIECES} க்கும் மேற்பட்ட துணுக்குகளால் ஆனது, வைக்க முடியாத அளவுக்கு அதிகம்
 @msg	the written PDF has no catalog	எழுதப்பட்ட PDF-இல் மூலப் பட்டியல் (catalog) இல்லை
 @msg	the written PDF has no cross-reference table	எழுதப்பட்ட PDF-இல் குறுக்குக் குறிப்பு அட்டவணை இல்லை
@@ -9617,7 +9617,7 @@ liquify-list-end	{0}, {1}	{0}, {1}
 @msg	this isn't a flat-colour logo ({_1}% of its solid areas match a few flat colours), so Flat Logo mode would turn its gradients into patches: use Color mode instead	இது தட்டை நிறச் சின்னம் அல்ல ({_1}% திடப் பகுதிகள் சில தட்டை நிறங்களுடன் பொருந்துகின்றன), எனவே தட்டை சின்னப் பயன்முறை அதன் சாய்வுகளைத் திட்டுகளாக மாற்றிவிடும்: அதற்குப் பதிலாக நிறப் பயன்முறையைப் பயன்படுத்தவும்
 @msg	this kind of brush has no options dialog yet	இந்த வகைத் தூரிகைக்கு இன்னும் விருப்பங்கள் உரையாடல் பெட்டி இல்லை
 @msg	this PostScript file can't be read ({why}): save it as PDF or SVG in the app that made it	இந்த PostScript கோப்பைப் படிக்க முடியவில்லை ({why}): அதை உருவாக்கிய செயலியில் PDF அல்லது SVG ஆகச் சேமிக்கவும்
-@msg	This shortcut file is in a form VectorCraft can't read.	இந்தக் குறுக்குவழிக் கோப்பு VectorCraft படிக்க முடியாத வடிவில் உள்ளது.
+@msg	This shortcut file is in a form Rasmly can't read.	இந்தக் குறுக்குவழிக் கோப்பு Rasmly படிக்க முடியாத வடிவில் உள்ளது.
 @msg	this system has no screen color sampler	இந்த அமைப்பில் திரை நிற மாதிரி எடுப்பான் இல்லை
 @msg	the screen color sampler did not answer	திரை நிற மாதிரி எடுப்பான் பதிலளிக்கவில்லை
 @msg	the screen color sampler failed	திரை நிற மாதிரி எடுப்பான் தோல்வியடைந்தது
@@ -9750,7 +9750,7 @@ liquify-list-end	{0}, {1}	{0}, {1}
 @msg	EPS doesn't take it (see document.formats)	EPS இதை ஏற்காது (document.formats ஐப் பார்க்கவும்)
 @msg	DXF doesn't take it (see document.formats)	DXF இதை ஏற்காது (document.formats ஐப் பார்க்கவும்)
 @msg	{name} must be {range} (got {v})	{name} {range} ஆக இருக்க வேண்டும் (கிடைத்தது {v})
-@msg	The graphics processor tried first couldn't show the window, so VectorCraft started again on {summary} (Settings › Performance › Graphics Processor › Automatic uses the one that drives your display)	முதலில் முயன்ற வரைகலைச் செயலாக்கியால் சாளரத்தைக் காட்ட முடியவில்லை, எனவே VectorCraft {summary} இல் மீண்டும் தொடங்கியது (அமைப்புகள் › செயல்திறன் › வரைகலைச் செயலாக்கி › தானியங்கி, உங்கள் திரையை இயக்கும் செயலாக்கியைப் பயன்படுத்தும்)
+@msg	The graphics processor tried first couldn't show the window, so Rasmly started again on {summary} (Settings › Performance › Graphics Processor › Automatic uses the one that drives your display)	முதலில் முயன்ற வரைகலைச் செயலாக்கியால் சாளரத்தைக் காட்ட முடியவில்லை, எனவே Rasmly {summary} இல் மீண்டும் தொடங்கியது (அமைப்புகள் › செயல்திறன் › வரைகலைச் செயலாக்கி › தானியங்கி, உங்கள் திரையை இயக்கும் செயலாக்கியைப் பயன்படுத்தும்)
 @msg	Sent “{title}” to {to}	“{title}” {to} க்கு அனுப்பப்பட்டது
 @msg	Sent “{title}” to {to}. The spooler replied: {note}	“{title}” {to} க்கு அனுப்பப்பட்டது. அச்சு வரிசைச் சேவை பதிலளித்தது: {note}
 @msg	the default printer	இயல்புநிலை அச்சுப்பொறி
@@ -9776,7 +9776,7 @@ liquify-list-end	{0}, {1}	{0}, {1}
 @msg	not a preferences file: no `format`	விருப்பத்தேர்வுகள் கோப்பு அல்ல: `format` இல்லை
 @msg	not a preferences file: no `version`	விருப்பத்தேர்வுகள் கோப்பு அல்ல: `version` இல்லை
 @msg	not a preferences file: no `prefs`	விருப்பத்தேர்வுகள் கோப்பு அல்ல: `prefs` இல்லை
-@msg	the file was saved by a newer version of VectorCraft (version {v})	கோப்பு VectorCraft இன் புதிய பதிப்பால் சேமிக்கப்பட்டது (பதிப்பு {v})
+@msg	the file was saved by a newer version of Rasmly (version {v})	கோப்பு Rasmly இன் புதிய பதிப்பால் சேமிக்கப்பட்டது (பதிப்பு {v})
 @msg	the file holds no preferences	கோப்பில் விருப்பத்தேர்வுகள் எதுவும் இல்லை
 @msg	`{key}` names a folder, which preferences files leave out	`{key}` ஒரு கோப்புறையைக் குறிக்கிறது, விருப்பத்தேர்வுகள் கோப்புகள் அதைச் சேர்ப்பதில்லை
 @msg	the file is larger than 1 MB	கோப்பு 1 MB ஐ விடப் பெரியது
@@ -9838,10 +9838,10 @@ variable-list-end	{0}, {1}	{0}, {1}
 @msg	vc_alloc returned 0 (out of memory)	vc_alloc 0-ஐத் திருப்பித் தந்தது (நினைவகம் போதவில்லை)
 @msg	vc_alloc returned a block outside memory	vc_alloc நினைவகத்திற்கு வெளியே உள்ள தொகுதியைத் திருப்பித் தந்தது
 @msg	vc_run returned error code {packed}	vc_run பிழைக் குறியீடு {packed}-ஐத் திருப்பித் தந்தது
-@msg	VectorCraft doesn't search other apps' or the system's folders: {path}	VectorCraft பிற செயலிகளின் அல்லது கணினியின் கோப்புறைகளைத் தேடாது: {path}
-@msg	VectorCraft doesn't search the Shared or Public folder in Users: {path}	VectorCraft Users இல் உள்ள Shared அல்லது Public கோப்புறையைத் தேடாது: {path}
-@msg	VectorCraft failed to start: {e}	VectorCraft தொடங்கத் தவறிவிட்டது: {e}
-@msg	VectorCraft's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	VectorCraft இன் Fonts கோப்புறை இங்கே அமைக்கப்படவில்லை: கணினிச் செயலியும் vectorcraft-cli உம் அதை அமைக்கின்றன
+@msg	Rasmly doesn't search other apps' or the system's folders: {path}	Rasmly பிற செயலிகளின் அல்லது கணினியின் கோப்புறைகளைத் தேடாது: {path}
+@msg	Rasmly doesn't search the Shared or Public folder in Users: {path}	Rasmly Users இல் உள்ள Shared அல்லது Public கோப்புறையைத் தேடாது: {path}
+@msg	Rasmly failed to start: {e}	Rasmly தொடங்கத் தவறிவிட்டது: {e}
+@msg	Rasmly's Fonts folder isn't set here: the desktop app and rasmly-cli set it	Rasmly இன் Fonts கோப்புறை இங்கே அமைக்கப்படவில்லை: கணினிச் செயலியும் rasmly-cli உம் அதை அமைக்கின்றன
 @msg	version {0} files can't be compressed: only version {COMPRESSED_SINCE} and later open compressed files	பதிப்பு {0} கோப்புகளை அழுத்த முடியாது: பதிப்பு {COMPRESSED_SINCE} மற்றும் அதற்குப் பிந்தையவை மட்டுமே அழுத்தப்பட்ட கோப்புகளைத் திறக்கும்
 @msg	videoRulerPixelAspectRatio must be a number from 0.1 to 10	videoRulerPixelAspectRatio 0.1 முதல் 10 வரையிலான எண்ணாக இருக்க வேண்டும்
 @msg	view is required	view தேவை
@@ -9886,9 +9886,9 @@ variable-list-end	{0}, {1}	{0}, {1}
 @msg	{n} layers were left out (hidden layers and the layers clipped to them)	{n} அடுக்குகள் விடப்பட்டன (மறைக்கப்பட்ட அடுக்குகளும் அவற்றுக்குள் வெட்டப்பட்ட அடுக்குகளும்)
 @msg	1 layer clipped to a fill layer that wasn't drawn was left out	வரையப்படாத ஒரு நிரப்பு அடுக்குக்குள் வெட்டப்பட்ட 1 அடுக்கு விடப்பட்டது
 @msg	{n} layers clipped to fill layers that weren't drawn were left out	வரையப்படாத நிரப்பு அடுக்குகளுக்குள் வெட்டப்பட்ட {n} அடுக்குகள் விடப்பட்டன
-@msg	layers in blend modes VectorCraft doesn't have ({modes}) were merged with the layers below them	VectorCraft இல் இல்லாத கலப்பு முறைகளில் ({modes}) உள்ள அடுக்குகள் அவற்றுக்குக் கீழுள்ள அடுக்குகளுடன் ஒன்றிணைக்கப்பட்டன
-@msg	1 layer in blend modes VectorCraft doesn't have came in as Normal: the merge needs more memory than allowed	VectorCraft இல் இல்லாத கலப்பு முறையிலுள்ள 1 அடுக்கு இயல்பான கலப்பு முறையில் இறக்குமதியானது: ஒன்றிணைப்புக்கு அனுமதிக்கப்பட்டதை விட அதிக நினைவகம் தேவை
-@msg	{n} layers in blend modes VectorCraft doesn't have came in as Normal: the merge needs more memory than allowed	VectorCraft இல் இல்லாத கலப்பு முறைகளிலுள்ள {n} அடுக்குகள் இயல்பான கலப்பு முறையில் இறக்குமதியாயின: ஒன்றிணைப்புக்கு அனுமதிக்கப்பட்டதை விட அதிக நினைவகம் தேவை
+@msg	layers in blend modes Rasmly doesn't have ({modes}) were merged with the layers below them	Rasmly இல் இல்லாத கலப்பு முறைகளில் ({modes}) உள்ள அடுக்குகள் அவற்றுக்குக் கீழுள்ள அடுக்குகளுடன் ஒன்றிணைக்கப்பட்டன
+@msg	1 layer in blend modes Rasmly doesn't have came in as Normal: the merge needs more memory than allowed	Rasmly இல் இல்லாத கலப்பு முறையிலுள்ள 1 அடுக்கு இயல்பான கலப்பு முறையில் இறக்குமதியானது: ஒன்றிணைப்புக்கு அனுமதிக்கப்பட்டதை விட அதிக நினைவகம் தேவை
+@msg	{n} layers in blend modes Rasmly doesn't have came in as Normal: the merge needs more memory than allowed	Rasmly இல் இல்லாத கலப்பு முறைகளிலுள்ள {n} அடுக்குகள் இயல்பான கலப்பு முறையில் இறக்குமதியாயின: ஒன்றிணைப்புக்கு அனுமதிக்கப்பட்டதை விட அதிக நினைவகம் தேவை
 @msg	1 layer clipped to the layer below came in unclipped: the merge needs more memory than allowed	கீழுள்ள அடுக்குக்குள் வெட்டப்பட்ட 1 அடுக்கு வெட்டப்படாமல் இறக்குமதியானது: ஒன்றிணைப்புக்கு அனுமதிக்கப்பட்டதை விட அதிக நினைவகம் தேவை
 @msg	{n} layers clipped to the layer below came in unclipped: the merge needs more memory than allowed	கீழுள்ள அடுக்குக்குள் வெட்டப்பட்ட {n} அடுக்குகள் வெட்டப்படாமல் இறக்குமதியாயின: ஒன்றிணைப்புக்கு அனுமதிக்கப்பட்டதை விட அதிக நினைவகம் தேவை
 @msg	hiddenLayers applies to a PSD file placed with layers: true	hiddenLayers, layers: true உடன் வைக்கப்படும் PSD கோப்புக்கு மட்டுமே பொருந்தும்
@@ -10050,7 +10050,7 @@ file-filter	SVG Compressed	அழுத்தப்பட்ட SVG
 file-filter	Swatch libraries	வண்ண மாதிரி நூலகங்கள்
 file-filter	Templates	வார்ப்புருக்கள்
 file-filter	Tracing presets	தடமறிதல் முன்னமைவுகள்
-file-filter	VectorCraft Template	VectorCraft வார்ப்புரு
+file-filter	Rasmly Template	Rasmly வார்ப்புரு
 font-script	Japanese	ஜப்பானியம்
 font-technology	Variable	மாறி எழுத்துரு
 gradient-kind	Radial	ஆரச்சார்ந்த
@@ -10106,19 +10106,19 @@ swatch	Yellow Green	மஞ்சள் பச்சை
 theme	Appearance	தோற்றப்பாணி
 	Copy Troubleshooting Info	சிக்கல் தீர்வுத் தகவலை நகலெடு
 @msg	Copied the troubleshooting info	சிக்கல் தீர்வுத் தகவல் நகலெடுக்கப்பட்டது
-@msg	The last session of VectorCraft stopped responding before it closed. Help › Copy Troubleshooting Info copies the details for a bug report	VectorCraft இன் கடந்த அமர்வு மூடப்படுவதற்கு முன் பதிலளிப்பதை நிறுத்திவிட்டது. பிழை அறிக்கைக்கான விவரங்களை நகலெடுக்க, உதவி › சிக்கல் தீர்வுத் தகவலை நகலெடு என்பதைப் பயன்படுத்தவும்
+@msg	The last session of Rasmly stopped responding before it closed. Help › Copy Troubleshooting Info copies the details for a bug report	Rasmly இன் கடந்த அமர்வு மூடப்படுவதற்கு முன் பதிலளிப்பதை நிறுத்திவிட்டது. பிழை அறிக்கைக்கான விவரங்களை நகலெடுக்க, உதவி › சிக்கல் தீர்வுத் தகவலை நகலெடு என்பதைப் பயன்படுத்தவும்
 	Safe Mode…	பாதுகாப்புப் பயன்முறை…
 	Safe Mode	பாதுகாப்புப் பயன்முறை
 	Help › Safe Mode…	உதவி › பாதுகாப்புப் பயன்முறை…
 	Enable on Re-launch	மறுதொடக்கத்தில் இயக்கு
-	The last launch of VectorCraft stopped while the plug-in {name} was loading. It may not be what stopped it.	{name} செருகுநிரல் ஏற்றப்பட்டுக்கொண்டிருந்தபோது VectorCraft இன் கடந்த தொடக்கம் நின்றுவிட்டது. அது நின்றதற்கு இந்தச் செருகுநிரல் காரணமாக இல்லாமலும் இருக்கலாம்.
+	The last launch of Rasmly stopped while the plug-in {name} was loading. It may not be what stopped it.	{name} செருகுநிரல் ஏற்றப்பட்டுக்கொண்டிருந்தபோது Rasmly இன் கடந்த தொடக்கம் நின்றுவிட்டது. அது நின்றதற்கு இந்தச் செருகுநிரல் காரணமாக இல்லாமலும் இருக்கலாம்.
 	Disable and Continue	முடக்கித் தொடர்
 	Start Normally	இயல்பாகத் தொடங்கு
 	Start in Safe Mode	பாதுகாப்புப் பயன்முறையில் தொடங்கு
-	VectorCraft is in Safe Mode: no plug-ins load or run until it starts normally.	VectorCraft பாதுகாப்புப் பயன்முறையில் உள்ளது: இது இயல்பாகத் தொடங்கும் வரை எந்தச் செருகுநிரலும் ஏற்றப்படாது, இயங்காது.
+	Rasmly is in Safe Mode: no plug-ins load or run until it starts normally.	Rasmly பாதுகாப்புப் பயன்முறையில் உள்ளது: இது இயல்பாகத் தொடங்கும் வரை எந்தச் செருகுநிரலும் ஏற்றப்படாது, இயங்காது.
 	Disabled plug-ins	முடக்கப்பட்ட செருகுநிரல்கள்
 	No plug-ins are disabled.	எந்தச் செருகுநிரலும் முடக்கப்படவில்லை.
-@msg	Safe Mode is on: plug-ins don't load or run until VectorCraft starts normally	பாதுகாப்புப் பயன்முறை இயக்கத்தில் உள்ளது: VectorCraft வழக்கம்போல் தொடங்கும் வரை செருகுநிரல்கள் ஏற்றப்படாது, இயங்காது
+@msg	Safe Mode is on: plug-ins don't load or run until Rasmly starts normally	பாதுகாப்புப் பயன்முறை இயக்கத்தில் உள்ளது: Rasmly வழக்கம்போல் தொடங்கும் வரை செருகுநிரல்கள் ஏற்றப்படாது, இயங்காது
 @msg	give `id` or `file` (see plugin.safeMode)	`id` அல்லது `file` ஐக் கொடுக்கவும் (plugin.safeMode ஐப் பார்க்கவும்)
 @msg	that plug-in isn't disabled (see plugin.safeMode)	அந்தச் செருகுநிரல் முடக்கப்படவில்லை (plugin.safeMode ஐப் பார்க்கவும்)
 @msg	Couldn't save the disabled plug-ins for the next launch	அடுத்த முறை தொடங்குவதற்காக முடக்கப்பட்ட செருகுநிரல்களைச் சேமிக்க முடியவில்லை
@@ -10291,11 +10291,11 @@ theme	Appearance	தோற்றப்பாணி
 @msg	CMYK JPEG XL images can't be read	CMYK JPEG XL படங்களைப் படிக்க முடியாது
 @msg	the JPEG XL file can't be read: {e}	JPEG XL கோப்பைப் படிக்க முடியவில்லை: {e}
 @msg	HEIC and HEIF images can't be opened in this build	இந்தப் பதிப்பில் HEIC, HEIF படங்களைத் திறக்க முடியாது
-@msg	CDR {version} drawings can't be opened: VectorCraft reads versions 1 to 27	CDR {version} வரைபடங்களைத் திறக்க முடியாது: VectorCraft பதிப்புகள் 1 முதல் 27 வரை மட்டுமே படிக்கும்
+@msg	CDR {version} drawings can't be opened: Rasmly reads versions 1 to 27	CDR {version} வரைபடங்களைத் திறக்க முடியாது: Rasmly பதிப்புகள் 1 முதல் 27 வரை மட்டுமே படிக்கும்
 @msg	this CDR drawing can't be read ({why})	இந்த CDR வரைபடத்தைப் படிக்க முடியவில்லை ({why})
-@msg	CDR text, bitmaps, blends, contours, brush strokes and other objects VectorCraft doesn't read yet were left out	VectorCraft இன்னும் படிக்காத CDR உரை, பிட்மேப்கள், கலப்புகள், சுற்றுக்கோடுகள், தூரிகைக் தீற்றுகள் மற்றும் பிற பொருட்கள் விடப்பட்டன
+@msg	CDR text, bitmaps, blends, contours, brush strokes and other objects Rasmly doesn't read yet were left out	Rasmly இன்னும் படிக்காத CDR உரை, பிட்மேப்கள், கலப்புகள், சுற்றுக்கோடுகள், தூரிகைக் தீற்றுகள் மற்றும் பிற பொருட்கள் விடப்பட்டன
 @msg	CDR fountain, pattern, texture and PostScript fills were left out	CDR இன் சாய்வு (fountain), வடிவமாதிரி, இழையமைப்பு, PostScript நிரப்புகள் விடப்பட்டன
-@msg	colors in CDR color models VectorCraft doesn't read were opened as black	VectorCraft படிக்காத CDR நிற மாதிரிகளில் உள்ள நிறங்கள் கருப்பாகத் திறக்கப்பட்டன
+@msg	colors in CDR color models Rasmly doesn't read were opened as black	Rasmly படிக்காத CDR நிற மாதிரிகளில் உள்ள நிறங்கள் கருப்பாகத் திறக்கப்பட்டன
 @msg	CDR library colors that the drawing stores only by number were opened as black spot colors	வரைபடம் எண்ணால் மட்டுமே சேமிக்கும் CDR நூலக நிறங்கள் கருப்புப் புள்ளி நிறங்களாகத் திறக்கப்பட்டன
 @msg	CDR outline arrowheads were left out	CDR புறவரி அம்புத் தலைகள் விடப்பட்டன
 @msg	CDR envelopes were not applied, and the shapes under them keep their outlines	CDR உறைகள் பயன்படுத்தப்படவில்லை, அவற்றின் கீழுள்ள வடிவங்கள் தங்கள் சொந்த வெளிவடிவத்தையே வைத்திருக்கின்றன
@@ -10304,9 +10304,9 @@ theme	Appearance	தோற்றப்பாணி
 @msg	damaged parts of the drawing were left out	வரைபடத்தின் சேதமடைந்த பகுதிகள் விடப்பட்டன
 @msg	CDR pages longer than 163,830 pt were opened at that length, and art near their edges lies outside the artboard	163,830 pt ஐ விட நீளமான CDR பக்கங்கள் அந்த நீளத்தில் திறக்கப்பட்டன; அவற்றின் ஓரங்களுக்கு அருகிலுள்ள ஓவியம் கலைப்பலகைக்கு வெளியே உள்ளது
 @msg	this CMX file can't be read ({why})	இந்த CMX கோப்பைப் படிக்க முடியவில்லை ({why})
-@msg	CMX text, images, rectangles, ellipses, clipping paths and other objects VectorCraft doesn't read yet were left out	VectorCraft இன்னும் படிக்காத CMX உரை, படங்கள், செவ்வகங்கள், நீள்வட்டங்கள், வெட்டுப் பாதைகள் மற்றும் பிற பொருட்கள் விடப்பட்டன
+@msg	CMX text, images, rectangles, ellipses, clipping paths and other objects Rasmly doesn't read yet were left out	Rasmly இன்னும் படிக்காத CMX உரை, படங்கள், செவ்வகங்கள், நீள்வட்டங்கள், வெட்டுப் பாதைகள் மற்றும் பிற பொருட்கள் விடப்பட்டன
 @msg	CMX fills other than uniform colors were left out	சீரான நிறங்கள் அல்லாத CMX நிரப்புகள் விடப்பட்டன
-@msg	colors in CMX color models VectorCraft doesn't read were opened as black	VectorCraft படிக்காத CMX நிற மாதிரிகளில் உள்ள நிறங்கள் கருப்பாகத் திறக்கப்பட்டன
+@msg	colors in CMX color models Rasmly doesn't read were opened as black	Rasmly படிக்காத CMX நிற மாதிரிகளில் உள்ள நிறங்கள் கருப்பாகத் திறக்கப்பட்டன
 @msg	CMX library colors that the file stores only by number were opened as black spot colors	கோப்பு எண்ணால் மட்டுமே சேமிக்கும் CMX நூலக நிறங்கள் கருப்புப் புள்ளி நிறங்களாகத் திறக்கப்பட்டன
 @msg	CMX outline arrowheads were left out	CMX புறவரி அம்புத் தலைகள் விடப்பட்டன
 @msg	CMX lenses were not applied	CMX லென்ஸ்கள் பயன்படுத்தப்படவில்லை

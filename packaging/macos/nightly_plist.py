@@ -17,7 +17,7 @@ from nightly_paths import OwnedBuildRoot
 
 MAX_TEMPLATE_BYTES = 256 * 1024
 
-IDENTIFIER = "ai.storyteller.vectorcraft.nightly"
+IDENTIFIER = "io.github.medomohamed22.rasmly.nightly"
 ASSOCIATIONS = ("CFBundleDocumentTypes", "CFBundleURLTypes", "UTExportedTypeDeclarations", "UTImportedTypeDeclarations")
 VERSION = re.compile(r"([0-9]+\.[0-9]+\.[0-9]+)-nightly\.([0-9]{8})\.[0-9]+\.[0-9]+\.g([0-9a-f]{12})\Z")
 
@@ -33,15 +33,15 @@ def render(template: bytes, version: str, commit: str) -> bytes:
     for key in ASSOCIATIONS:
         data.pop(key, None)
     data.update(
-        CFBundleDisplayName="VectorCraft Nightly",
-        CFBundleName="VectorCraft Nightly",
+        CFBundleDisplayName="Rasmly Nightly",
+        CFBundleName="Rasmly Nightly",
         CFBundleIdentifier=IDENTIFIER,
-        CFBundleExecutable="VectorCraft",
-        CFBundleIconFile="vectorcraft-nightly",
+        CFBundleExecutable="Rasmly",
+        CFBundleIconFile="rasmly-nightly",
         CFBundleShortVersionString=match[1],
         CFBundleVersion=match[1],
-        VectorCraftVersion=version,
-        VectorCraftBuildCommit=commit,
+        RasmlyVersion=version,
+        RasmlyBuildCommit=commit,
     )
     return plistlib.dumps(data, fmt=plistlib.FMT_XML, sort_keys=False)
 

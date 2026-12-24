@@ -207,12 +207,12 @@ fn home_monitor(window: &winit::window::Window, monitors: &[craft::behavior::Mon
 
 /// The window, Dock, taskbar and app-switcher icon (`assets/app-icon/`, see its README). macOS gets
 /// the version with Apple's transparent margin; elsewhere the full-bleed tile. The app ID matches
-/// `packaging/linux/ai.storyteller.vectorcraft.desktop` so Wayland docks find the launcher icon.
+/// `packaging/linux/io.github.medomohamed22.rasmly.desktop` so Wayland docks find the launcher icon.
 fn app_icon() -> egui::IconData {
     #[cfg(target_os = "macos")]
     let png: &[u8] = include_bytes!("../../../assets/app-icon/vectorcraft-macos-512.png");
     #[cfg(not(target_os = "macos"))]
-    let png: &[u8] = include_bytes!("../../../assets/app-icon/hicolor/256x256/apps/ai.storyteller.vectorcraft.png");
+    let png: &[u8] = include_bytes!("../../../assets/app-icon/hicolor/256x256/apps/io.github.medomohamed22.rasmly.png");
     eframe::icon_data::from_png_bytes(png).unwrap_or_default()
 }
 
@@ -337,9 +337,9 @@ struct App {
 
 /// `vectorcraft --help`. Headless work (convert, run, MCP) is `vectorcraft-cli`'s.
 const USAGE: &str = "\
-Usage: vectorcraft [options] [files…]
+Usage: rasmly [options] [files…]
 
-Opens the VectorCraft desktop app with the given files.
+Opens the Rasmly desktop app with the given files.
 
 Options:
   --control <port>               Start the localhost JSON-lines control server on <port>
@@ -354,10 +354,10 @@ Options:
                                  (may be given more than once)
   --in-window-menus              Keep the menus inside the window on macOS
                                  (or VECTORCRAFT_IN_WINDOW_MENUS=1)
-  --new-instance                 Open the files in a new window even when VectorCraft
+  --new-instance                 Open the files in a new window even when Rasmly
                                  already runs (Windows and Linux)
   --safe-mode                    Start without plug-ins: none loads or runs until
-                                 VectorCraft starts normally (Help › Safe Mode); the
+                                 Rasmly starts normally (Help › Safe Mode); the
                                  files open in a new window, as with --new-instance
   --present-mode <mode>          How frames reach the display: fifo (vsync),
                                  autovsync (the default; relaxed vsync where the
@@ -373,8 +373,8 @@ Options:
 
 Any other argument starting with '-' is an error.
 
-Without a window (converting, scripting, the MCP server), use vectorcraft-cli:
-  vectorcraft-cli --help
+Without a window (converting, scripting, the MCP server), use rasmly-cli:
+  rasmly-cli --help
 ";
 
 /// The command line's options other than the automation roots and the control port.
@@ -439,9 +439,9 @@ fn read_command_line(
                 if let Some((option, _)) = a.split_once('=') {
                     // Either part may contain invalid Unicode. Show only the option name because
                     // the value may be a token.
-                    let _ = writeln!(std::io::stderr(), "vectorcraft: {option} or its value is not valid Unicode");
+                    let _ = writeln!(std::io::stderr(), "rasmly: {option} or its value is not valid Unicode");
                 } else {
-                    let _ = writeln!(std::io::stderr(), "vectorcraft: {a} is not valid Unicode; put -- before a file whose name starts with '-'");
+                    let _ = writeln!(std::io::stderr(), "rasmly: {a} is not valid Unicode; put -- before a file whose name starts with '-'");
                 }
                 return Err(std::process::ExitCode::FAILURE);
             }
@@ -461,14 +461,14 @@ fn read_command_line(
             .and_then(|taken| if taken { Ok(true) } else { presentation.consume(&a, &mut args) });
         if args.not_unicode.take().is_some() {
             // Report only the option name because the value may be a token.
-            let _ = writeln!(std::io::stderr(), "vectorcraft: the value of {a} is not valid Unicode");
+            let _ = writeln!(std::io::stderr(), "rasmly: the value of {a} is not valid Unicode");
             return Err(std::process::ExitCode::FAILURE);
         }
         match consumed {
             Ok(true) => continue,
             Ok(false) => {}
             Err(e) => {
-                eprintln!("vectorcraft: {e}");
+                eprintln!("rasmly: {e}");
                 return Err(std::process::ExitCode::FAILURE);
             }
         }
@@ -479,9 +479,9 @@ fn read_command_line(
             "--version" => {
                 // A nightly says what it is, like the early answer; a stable build's line is unchanged.
                 let line = match build_flavor::COMPILED {
-                    build_flavor::BuildFlavor::Stable => format!("vectorcraft {}\n", vectorcraft_ui_egui::os_window::version()),
+                    build_flavor::BuildFlavor::Stable => format!("rasmly {}\n", vectorcraft_ui_egui::os_window::version()),
                     build_flavor::BuildFlavor::NightlyV1 => {
-                        format!("VectorCraft {}\n", build_flavor::version(build_flavor::COMPILED, vectorcraft_ui_egui::os_window::version()))
+                        format!("Rasmly {}\n", build_flavor::version(build_flavor::COMPILED, vectorcraft_ui_egui::os_window::version()))
                     }
                 };
                 let _ = std::io::Write::write_all(&mut std::io::stdout(), line.as_bytes());
@@ -507,19 +507,19 @@ fn read_command_line(
         }
     }
     if let Some(a) = unknown {
-        eprintln!("vectorcraft: unknown option {a}; see vectorcraft --help, or put -- before a file whose name starts with '-'");
+        eprintln!("rasmly: unknown option {a}; see rasmly --help, or put -- before a file whose name starts with '-'");
         return Err(std::process::ExitCode::FAILURE);
     }
     // After the arguments: the flags, `--version` and `--help` win over a bad environment value.
     match presentation.with_env(std::env::var_os("VECTORCRAFT_PRESENT_MODE"), std::env::var_os("VECTORCRAFT_FRAME_LATENCY")) {
         Ok(overrides) => *presentation = overrides,
         Err(e) => {
-            eprintln!("vectorcraft: {e}");
+            eprintln!("rasmly: {e}");
             return Err(std::process::ExitCode::FAILURE);
         }
     }
     for name in &not_unicode {
-        let _ = writeln!(std::io::stderr(), "vectorcraft: {name}: {NOT_UNICODE}");
+        let _ = writeln!(std::io::stderr(), "rasmly: {name}: {NOT_UNICODE}");
     }
     Ok(CommandLine { files, in_window_menus, new_instance, safe_mode, not_unicode })
 }
@@ -603,12 +603,12 @@ fn channel_name() -> &'static str {
 /// app has no message box of its own before eframe starts (its dialogs are egui windows), so the
 /// text goes to standard error, which a Launcher launch records.
 fn report_launch_profile_error(error: &str) {
-    eprintln!("VectorCraft launch profile: {error}");
+    eprintln!("Rasmly launch profile: {error}");
 }
 
 fn write_nightly_version() {
     use std::io::Write as _;
-    let line = format!("VectorCraft {}\n", build_flavor::version(build_flavor::COMPILED, env!("VECTORCRAFT_BUILT_VERSION")));
+    let line = format!("Rasmly {}\n", build_flavor::version(build_flavor::COMPILED, env!("VECTORCRAFT_BUILT_VERSION")));
     let _ = std::io::stdout().write_all(line.as_bytes());
 }
 
@@ -681,7 +681,7 @@ fn agents_link(ctx: &egui::Context, control_port: Option<u16>, launched: Option<
         agent_settings::write_settings(&save_dir, settings, connect_agents)
             .map_err(|e| format!("couldn't save the agent settings in {}: {e}", save_dir.display()))
     });
-    let version = format!("VectorCraft {}", env!("VECTORCRAFT_BUILT_VERSION"));
+    let version = format!("Rasmly {}", env!("VECTORCRAFT_BUILT_VERSION"));
     // Settings and consent from one read of the file, read again whenever another window saves, so
     // a revoke there stops this window's link too.
     let ((settings, connect_agents), reload) = agent_settings::read_and_follow(&dir);
@@ -700,7 +700,7 @@ type ControlChannel = (Option<u16>, Option<(String, String)>);
 fn control_channel(control: &automation_args::ControlArg, nightly: bool) -> Result<ControlChannel, String> {
     if nightly {
         if control.options().port.is_some() || std::env::var_os("VECTORCRAFT_CONTROL_PORT").is_some() {
-            eprintln!("vectorcraft: the control channel is off in a nightly build");
+            eprintln!("rasmly: the control channel is off in a nightly build");
         }
         return Ok((None, None));
     }
@@ -730,7 +730,7 @@ fn previous_nightly_session_was_unclean(nightly: bool) -> bool {
 
 /// The first log lines: the version and channel, then a nightly's profile root.
 fn log_startup(nightly: bool) {
-    log::info!("VectorCraft {} ({})", vectorcraft_ui_egui::os_window::version(), channel_name());
+    log::info!("Rasmly {} ({})", vectorcraft_ui_egui::os_window::version(), channel_name());
     if nightly {
         log::info!("nightly profile: {}", nightly_root().map(|root| root.display().to_string()).unwrap_or_default());
     }
@@ -799,7 +799,7 @@ fn main() -> std::process::ExitCode {
     let automation_args::AutomationArgs { read_roots, write_roots, .. } = roots_args;
     // After the arguments: the flags and `--version` win over a bad environment value.
     let (control_port, control_token) = control_channel(&control, nightly).unwrap_or_else(|message| {
-        eprintln!("vectorcraft: {message}");
+        eprintln!("rasmly: {message}");
         std::process::exit(1)
     });
     // Before desktop services, so every start-up warning is recorded (`logging`).
@@ -840,7 +840,7 @@ fn main() -> std::process::ExitCode {
     if let Some(logger) = logger {
         match log_dir().filter(|_| prefs_enabled()) {
             Some(dir) => match logging::attach(logger, &dir) {
-                Ok(path) => log::info!("VectorCraft {}, log file {}", vectorcraft_ui_egui::os_window::version(), path.display()),
+                Ok(path) => log::info!("Rasmly {}, log file {}", vectorcraft_ui_egui::os_window::version(), path.display()),
                 // Standard error only by now (`attach_dir` gave up on the file); unlike `eprintln!`, never panics.
                 Err(e) => log::warn!("no log file: {e}"),
             },
@@ -869,7 +869,7 @@ fn main() -> std::process::ExitCode {
             Ok(roots) => roots,
             Err(e) => {
                 log::error!("{e}");
-                eprintln!("vectorcraft: {e}");
+                eprintln!("rasmly: {e}");
                 return std::process::ExitCode::FAILURE;
             }
         }
@@ -1203,27 +1203,25 @@ fn main() -> std::process::ExitCode {
                     if gpu::software_start() && !cfg!(target_os = "macos") {
                         // No graphics processor could show the window, so Mesa draws it on the CPU (#2654).
                         app.status(format!(
-                            "No graphics processor could show the window, so VectorCraft started again on {summary}, which draws on the CPU and is slower. Showing it on the graphics processor needs a driver with {}",
+                            "No graphics processor could show the window, so Rasmly started again on {summary}, which draws on the CPU and is slower. Showing it on the graphics processor needs a driver with {}",
                             gpu::NEEDS
                         ));
                     } else if !gpu::skipped().is_empty() {
                         // A processor chosen in Settings can be the one that can't show the window.
                         if chosen_gpu {
                             app.status(format!(
-                                "The graphics processor tried first couldn't show the window, so VectorCraft started again on {summary} (Settings › Performance › Graphics Processor › Automatic uses the one that drives your display)"
+                                "The graphics processor tried first couldn't show the window, so Rasmly started again on {summary} (Settings › Performance › Graphics Processor › Automatic uses the one that drives your display)"
                             ));
                         } else {
-                            app.status(format!(
-                                "The graphics processor tried first couldn't show the window, so VectorCraft started again on {summary}"
-                            ));
+                            app.status(format!("The graphics processor tried first couldn't show the window, so Rasmly started again on {summary}"));
                         }
                     } else if let Some(crash) = &crash {
                         app.status(match crash {
                             gpu::Crash::Adapter { name, .. } => format!(
-                                "The last start of VectorCraft ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set"
+                                "The last start of Rasmly ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set"
                             ),
                             gpu::Crash::Listing => format!(
-                                "The last start of VectorCraft ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set"
+                                "The last start of Rasmly ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set"
                             ),
                         });
                     }
@@ -1241,7 +1239,7 @@ fn main() -> std::process::ExitCode {
                     log::info!("rendering with {summary}");
                     created.created(&cc.egui_ctx);
                     app.status(format!(
-                        "Metal found no graphics processor that could show the window, so VectorCraft started again with {summary}. Showing it through Metal needs a graphics processor that supports Metal"
+                        "Metal found no graphics processor that could show the window, so Rasmly started again with {summary}. Showing it through Metal needs a graphics processor that supports Metal"
                     ));
                     app.graphics_adapter = Some(summary);
                 }
@@ -1307,7 +1305,7 @@ fn main() -> std::process::ExitCode {
                     // A graphics, plug-in or hang message may be up already: keep it, as above.
                     if app.ui.status.is_empty() {
                         app.status(
-                            "The previous VectorCraft Nightly session did not finish normally. Nothing has been sent anywhere; Help › About has this build's version for a bug report",
+                            "The previous Rasmly Nightly session did not finish normally. Nothing has been sent anywhere; Help › About has this build's version for a bug report",
                         );
                     }
                     nightly_session::mark_notice_shown();
@@ -1329,7 +1327,7 @@ fn main() -> std::process::ExitCode {
                         }
                         Err(e) => {
                             log::error!("no control channel on port {port}: {e}");
-                            eprintln!("vectorcraft: can't listen on port {port}: {e}");
+                            eprintln!("rasmly: can't listen on port {port}: {e}");
                         }
                     }
                 }
@@ -1359,7 +1357,7 @@ fn main() -> std::process::ExitCode {
                 // status messages do not replace it.
                 #[cfg(all(target_os = "macos", feature = "wgpu"))]
                 if let Some(e) = &handoff_error {
-                    app.status(format!("VectorCraft started again, and the files it was asked to open could not be read ({e}). Open them again"));
+                    app.status(format!("Rasmly started again, and the files it was asked to open could not be read ({e}). Open them again"));
                 }
                 // With General › Run Startup Scripts on and Safe Mode off, the startup scripts run
                 // now, as the person's own; in Safe Mode they wait for the choice that ends it.
@@ -1418,7 +1416,7 @@ fn main() -> std::process::ExitCode {
     match outcome {
         Ok(()) => std::process::ExitCode::SUCCESS,
         Err(e) => {
-            log::error!("VectorCraft stopped: {e}");
+            log::error!("Rasmly stopped: {e}");
             std::process::ExitCode::FAILURE
         }
     }

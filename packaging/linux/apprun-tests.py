@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Synthetic AppRun tests: the AppImage starts the bundled CLI for `--cli` or a `vectorcraft-cli`
+"""Synthetic AppRun tests: the AppImage starts the bundled CLI for `--cli` or a `rasmly-cli`
 symlink, and the GUI otherwise.
 
-No build and no AppImage: recorder scripts stand in for `usr/bin/vectorcraft` and
-`usr/bin/vectorcraft-cli`, so the argv, environment, streams and exit status AppRun passes are
+No build and no AppImage: recorder scripts stand in for `usr/bin/rasmly` and
+`usr/bin/rasmly-cli`, so the argv, environment, streams and exit status AppRun passes are
 read directly. ARGV0 is set the way the AppImage runtime sets it.
 """
 import subprocess
@@ -48,21 +48,21 @@ class AppRun(unittest.TestCase):
         self.home = self.root / "home with space"
         self.home.mkdir()
         self.env = {"HOME": str(self.home), "PATH": "/usr/bin:/bin"}
-        self.nightly_profile = f"{self.home}/.local/share/vectorcraft-nightly"
+        self.nightly_profile = f"{self.home}/.local/share/rasmly-nightly"
 
     def appdir(self, nightly=False, cli=True):
         """A synthetic AppDir laid out as package.sh lays it out."""
-        appdir = self.root / ("Nightly.AppDir" if nightly else "VectorCraft test.AppDir")
+        appdir = self.root / ("Nightly.AppDir" if nightly else "Rasmly test.AppDir")
         bin_dir = appdir / "usr/bin"
         bin_dir.mkdir(parents=True)
         (appdir / "AppRun").write_bytes(APPRUN.read_bytes())
         if nightly:
-            (bin_dir / "vectorcraft").write_bytes(NIGHTLY_LAUNCHER.read_bytes())
-            (bin_dir / "vectorcraft-bin").write_text(RECORDER.format(role="gui"), encoding="utf-8")
+            (bin_dir / "rasmly").write_bytes(NIGHTLY_LAUNCHER.read_bytes())
+            (bin_dir / "rasmly-bin").write_text(RECORDER.format(role="gui"), encoding="utf-8")
         else:
-            (bin_dir / "vectorcraft").write_text(RECORDER.format(role="gui"), encoding="utf-8")
+            (bin_dir / "rasmly").write_text(RECORDER.format(role="gui"), encoding="utf-8")
         if cli:
-            (bin_dir / "vectorcraft-cli").write_text(CLI_RECORDER, encoding="utf-8")
+            (bin_dir / "rasmly-cli").write_text(CLI_RECORDER, encoding="utf-8")
         for program in [appdir / "AppRun", *bin_dir.iterdir()]:
             program.chmod(0o755)
         return appdir / "AppRun"
@@ -105,7 +105,7 @@ class AppRun(unittest.TestCase):
 
     def test_a_vectorcraft_cli_symlink_starts_the_cli(self):
         apprun = self.appdir()
-        for argv0 in ("vectorcraft-cli", "./vectorcraft-cli", f"{self.root}/bin with space/vectorcraft-cli"):
+        for argv0 in ("rasmly-cli", "./rasmly-cli", f"{self.root}/bin with space/rasmly-cli"):
             with self.subTest(argv0=argv0):
                 self.assertEqual(
                     self.lines(apprun, "mcp", env=dict(self.env, ARGV0=argv0)),
@@ -113,13 +113,13 @@ class AppRun(unittest.TestCase):
                 )
         # The selector is still removed when the symlink already chose the CLI.
         self.assertEqual(
-            self.lines(apprun, "--cli", "--version", env=dict(self.env, ARGV0="vectorcraft-cli")),
+            self.lines(apprun, "--cli", "--version", env=dict(self.env, ARGV0="rasmly-cli")),
             ["cli config=<unset>", "<--version>"],
         )
 
     def test_other_names_start_the_gui(self):
         apprun = self.appdir()
-        for argv0 in ("vectorcraft-1.0-linux-x86_64.AppImage", "my-vectorcraft-cli", "vectorcraft-cli.AppImage"):
+        for argv0 in ("rasmly-1.0-linux-x86_64.AppImage", "my-rasmly-cli", "rasmly-cli.AppImage"):
             with self.subTest(argv0=argv0):
                 self.assertEqual(
                     self.lines(apprun, "mcp", env=dict(self.env, ARGV0=argv0)),
@@ -135,19 +135,19 @@ class AppRun(unittest.TestCase):
         self.assertEqual(result.stderr, "cli stderr\n")
         self.assertEqual(self.run_apprun(apprun, "--cli", "--exit-37").returncode, 37)
         self.assertEqual(
-            self.run_apprun(apprun, "--exit-37", env=dict(self.env, ARGV0="vectorcraft-cli")).returncode, 37
+            self.run_apprun(apprun, "--exit-37", env=dict(self.env, ARGV0="rasmly-cli")).returncode, 37
         )
 
     def test_a_missing_or_non_executable_cli_fails_rather_than_starting_the_gui(self):
         apprun = self.appdir(cli=False)
-        cli = apprun.parent / "usr/bin/vectorcraft-cli"
+        cli = apprun.parent / "usr/bin/rasmly-cli"
         for mode in (None, 0o644):
             if mode is not None:
                 cli.write_text(CLI_RECORDER, encoding="utf-8")
                 cli.chmod(mode)
             for args, env in (
                 (("--cli", "--version"), self.env),
-                (("--version",), dict(self.env, ARGV0="vectorcraft-cli")),
+                (("--version",), dict(self.env, ARGV0="rasmly-cli")),
             ):
                 with self.subTest(mode=mode, args=args):
                     result = self.run_apprun(apprun, *args, env=env)
@@ -159,7 +159,7 @@ class AppRun(unittest.TestCase):
         apprun = self.appdir(nightly=True)
         self.assertEqual(self.lines(apprun, "--cli", "mcp"), [f"cli config=<{self.nightly_profile}>", "<mcp>"])
         self.assertEqual(
-            self.lines(apprun, "mcp", env=dict(self.env, ARGV0="vectorcraft-cli")),
+            self.lines(apprun, "mcp", env=dict(self.env, ARGV0="rasmly-cli")),
             [f"cli config=<{self.nightly_profile}>", "<mcp>"],
         )
         self.assertEqual(
@@ -174,7 +174,7 @@ class AppRun(unittest.TestCase):
             with self.subTest(home_present="HOME" in env):
                 self.assertEqual(
                     self.lines(apprun, "--cli", "info", env=dict(env, XDG_DATA_HOME=xdg)),
-                    [f"cli config=<{xdg}/vectorcraft-nightly>", "<info>"],
+                    [f"cli config=<{xdg}/rasmly-nightly>", "<info>"],
                 )
                 # A folder the caller chose wins, even an empty one.
                 self.assertEqual(
@@ -186,7 +186,7 @@ class AppRun(unittest.TestCase):
 
     def test_a_nightly_cli_uses_the_nightly_profile_even_if_the_gui_is_non_executable(self):
         apprun = self.appdir(nightly=True)
-        (apprun.parent / "usr/bin/vectorcraft-bin").chmod(0o644)
+        (apprun.parent / "usr/bin/rasmly-bin").chmod(0o644)
         self.assertEqual(self.lines(apprun, "--cli"), [f"cli config=<{self.nightly_profile}>"])
 
     def test_a_nightly_cli_without_a_home_is_refused_rather_than_using_the_stable_folder(self):

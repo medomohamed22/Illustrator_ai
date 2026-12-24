@@ -1471,7 +1471,7 @@ type Indexed = (usize, Node);
 /// The kind of art left out with its dictionary, whose type `ty` the reader doesn't know.
 fn art_left_out(ty: &str) -> String {
     let ty: String = ty.chars().take(24).collect();
-    format!("art in a part of the file that VectorCraft doesn't know (`{ty}`)")
+    format!("art in a part of the file that Rasmly doesn't know (`{ty}`)")
 }
 
 /// The note for clipping paths too many to nest that were read as one ([`Reader::clip_intersection`]).
