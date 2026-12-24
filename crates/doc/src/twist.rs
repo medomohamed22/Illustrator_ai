@@ -31,7 +31,7 @@ pub fn written_clockwise(generator: Option<&str>) -> bool {
     if generator.is_some_and(|g| g.starts_with("Rasmly ")) {
         return true;
     }
-    let Some(version) = generator.and_then(|g| g.strip_prefix("Rasmly ")) else { return false };
+    let Some(version) = generator.and_then(|g| g.strip_prefix("VectorCraft ")) else { return false };
     let mut parts = version.split('.').map(|p| p.parse::<u64>().ok());
     match (parts.next().flatten(), parts.next().flatten()) {
         (Some(major), Some(minor)) => (major, minor) >= CLOCKWISE_RELEASE,

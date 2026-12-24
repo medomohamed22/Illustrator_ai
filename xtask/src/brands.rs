@@ -39,6 +39,9 @@ const DENY: &[&str] = &[
 /// Marks a line that keeps a legacy name on purpose.
 const ALLOW: &str = "brand-ok";
 
+/// This repository's name (lowercase), which links name.
+const REPO: &str = "medomohamed22/illustrator_ai";
+
 /// This file lists the names it rejects.
 const SELF: &str = "xtask/src/brands.rs";
 
@@ -149,7 +152,7 @@ fn scan_rust(src: &str) -> Vec<(usize, &'static str, String)> {
 
 /// The `terms` (lowercase) that occur in `text` as whole words, ignoring case.
 fn terms_in(text: &str, terms: &[&'static str]) -> Vec<&'static str> {
-    let lower = text.to_ascii_lowercase();
+    let lower = text.to_ascii_lowercase().replace(REPO, "");
     let b = lower.as_bytes();
     let word = |c: Option<&u8>| c.is_some_and(u8::is_ascii_alphanumeric);
     terms

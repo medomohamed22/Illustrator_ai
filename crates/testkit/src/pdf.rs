@@ -59,13 +59,13 @@ pub fn pdf(pages: &[PdfPage], password: Option<&str>) -> Vec<u8> {
 
 /// A CMYK ICC profile that no built-in profile or working space is: the built-in uncoated one
 /// with a made-up description, `label` (padded or cut to 11 characters) in place of the
-/// product name, in its ASCII and UTF-16 spellings alike.
+/// profile's "VectorCraft", in its ASCII and UTF-16 spellings alike.
 pub fn made_up_cmyk_profile(label: &str) -> Vec<u8> {
     use vectorcraft_color::cms;
     let mut icc = cms::icc_bytes(cms::FOGRA52_CMYK).expect("the built-in uncoated profile").to_vec();
     let label = format!("{label:<11.11}");
     let utf16 = |s: &str| s.encode_utf16().flat_map(u16::to_be_bytes).collect::<Vec<u8>>();
-    for (from, to) in [("Rasmly".as_bytes().to_vec(), label.as_bytes().to_vec()), (utf16("Rasmly"), utf16(&label))] {
+    for (from, to) in [("VectorCraft".as_bytes().to_vec(), label.as_bytes().to_vec()), (utf16("VectorCraft"), utf16(&label))] {
         while let Some(at) = icc.windows(from.len()).position(|w| w == from) {
             icc[at..at + from.len()].copy_from_slice(&to);
         }
