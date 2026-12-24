@@ -59,10 +59,29 @@ impl Runtime {
     /// The updater, built on the first call in a build that allows one; `None` in a nightly.
     fn updater(&mut self) -> Option<&mut Updater> {
         if self.updater.is_none() && self.allowed {
-            self.updater = Some(Updater::new(&crate::UPDATE_APP, env!("CARGO_PKG_VERSION")));
+            self.updater = Some(Updater::new(&crate::UPDATE_APP, env!("CARGO_PKG_VERSION")).with_check(std::sync::Arc::new(newest_release)));
         }
         self.updater.as_mut()
     }
+}
+
+/// The newest stable release of this app's own repository, when the running copy should update to it. The built-in
+/// check would ask ArtCraft's release catalog first, which does not list this app.
+#[cfg(not(target_arch = "wasm32"))]
+fn newest_release(check: &craft::update::updater::CheckContext) -> Result<Option<craft::update::Release>, craft::update::CheckError> {
+    use craft::update::source::{GitHubSource, ReleaseSource as _};
+    use craft::update::{LatestRelease, parse_version, version::offers_update};
+
+    // Nothing is saved to the cache file, so any path does; a check asks GitHub each time.
+    let latest = GitHubSource::new(check.http()?, std::path::PathBuf::new()).latest(check.app.repo, false).latest;
+    let release = match latest {
+        LatestRelease::Found(release) => release,
+        LatestRelease::None => return Ok(None),
+        LatestRelease::RateLimited => return Err(craft::update::CheckError::RateLimited),
+        LatestRelease::Failed(why) => return Err(why.into()),
+    };
+    let newer = release.version.as_ref().zip(parse_version(&check.version)).is_some_and(|(latest, running)| offers_update(latest, &running));
+    Ok(newer.then_some(release))
 }
 
 /// The passes the window draws before the check at start begins, so its file reads, its thread
