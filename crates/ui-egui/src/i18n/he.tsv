@@ -2017,8 +2017,6 @@ swatch	Aqua	אקווה (טורקיז בהיר)
 	Artboards:	משטחי יצירה:
 	Artboards: {n}	משטחי יצירה: {n}
 @msg	artboardSpacing must be from 0 to 100000 points	artboardSpacing חייב להיות בין 0 ל-100000 נקודות
-	ArtCraft Website	אתר ArtCraft
-	ArtCraft website	אתר ArtCraft
 	Artistic	אמנותי
 	Artistic Brushes	מברשות אמנותיות
 	Artwork	גרפיקה
@@ -5829,10 +5827,7 @@ mark-style	Japanese	יפנית
 @msg	job {job} no longer applies: its document, image or image placement changed, so generate again	המשימה {job} כבר אינה רלוונטית: המסמך, התמונה או מיקום התמונה שלה השתנו, לכן יש ליצור שוב
 	Join	חיבור
 @msg	join needs open paths	חיבור דורש נתיבים פתוחים
-	Join Our Discord	הצטרפו ל-Discord שלנו
-	Join our Discord	הצטרפות ל־Discord שלנו
 	Join Point Text	חיבור טקסט נקודתי
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	הצטרפו לקהילת ArtCraft ב-Discord (discord.gg/artcraft)
 	Join the lines of each paragraph	חיבור השורות של כל פסקה
 	Join to Open Path Ends	חיבור לקצוות נתיב פתוחים
 	Join Tool	כלי חיבור
@@ -8029,8 +8024,6 @@ imageTrace	Outline	קו מתאר
 @msg	params must be an object or null	params חייב להיות אובייקט או null
 @msg	parent must be a layer or group id	parent חייב להיות מזהה של שכבה או קבוצה
 	Parse Color	פענוח צבע
-	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC) + VectorCraft.	חלק מ-ArtCraft. רישיון MIT OR Apache-2.0. גופנים: Source Sans 3, Inter, JetBrains Mono (OFL). סמלים: Lucide (ISC) + VectorCraft.
-	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	חלק מ-ArtCraft. רישיון MIT OR Apache-2.0. גופנים: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). סמלים: Lucide (ISC) + VectorCraft.
 @msg	part of the program isn't valid PostScript text	חלק מהתוכנית אינו טקסט PostScript תקין
 	Partial Cut Line	קו חיתוך חלקי
 @msg	parts of the drawing nested too deeply, or past the import limits, were left out	חלקים בציור המקוננים עמוק מדי, או החורגים ממגבלות הייבוא, הושמטו
@@ -12715,7 +12708,6 @@ font-technology	Variable	משתנה
 	VectorCraft Help…	עזרה של VectorCraft…
 	VectorCraft is in Safe Mode: no plug-ins load or run until it starts normally.	VectorCraft פועלת במצב בטוח: תוספים אינם נטענים או רצים עד להפעלה רגילה.
 	VectorCraft Nightly's updates come from ArtCraft Launcher.	עדכוני הגרסה הלילית של VectorCraft מתקבלים דרך ArtCraft Launcher.
-	VectorCraft on getartcraft.com	VectorCraft באתר getartcraft.com
 	VectorCraft on GitHub	VectorCraft ב-GitHub
 	VectorCraft read this script without running it.	VectorCraft קראה סקריפט זה מבלי להריץ אותו.
 @msg	VectorCraft reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file, and this library has {entries}	VectorCraft קוראת לכל היותר {ASE_MAX_ENTRIES} צבעים וקבוצות מקובץ חילופי דוגמיות, ובספרייה זו יש {entries}

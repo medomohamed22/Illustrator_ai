@@ -64,16 +64,14 @@ fn settings_lists_every_preferences_page() {
 }
 
 #[test]
-fn native_help_and_app_menus_keep_community_routes_on_home() {
+fn native_help_and_app_menus_keep_the_source_link_on_home() {
     let mut m = Mac::new(true);
     m.app.run("app.home", json!({})).unwrap();
     m.frame(vec![]);
     assert!(menus::home_showing(&m.app));
     let layout = mac_layout(&m.app.menus.bar, &menus::native::options());
     let help = layout.bar.menus.iter().find(|menu| menu.role == MenuRole::Help).expect("the Help menu");
-    for id in ["help.discord", "help.website", "help.appPage", "help.github"] {
-        assert!(help.children.iter().any(|row| matches!(row, Node::Item(item) if item.command.id == id)), "{id} is in Help");
-    }
+    assert!(help.children.iter().any(|row| matches!(row, Node::Item(item) if item.command.id == "help.github")), "the source link is in Help");
     let app = layout.bar.menus.iter().find(|menu| menu.role == MenuRole::App).expect("the app menu");
     assert!(app.children.iter().any(|row| matches!(row, Node::Item(item) if item.command.id == "help.about")));
 }

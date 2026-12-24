@@ -160,8 +160,6 @@ brotli = { version = "9", default-features = false, features = ["std"] }
 reads = [
     "crates/engine/src/cmd/addons/cutting/banner.rs",
     "crates/plugins/tests/fixtures/desaturate.wasm",
-    "docs/brand/artcraft-mark-black.png",
-    "docs/brand/artcraft-mark.png",
     "docs/control-protocol.md",
     "docs/mcp.md",
     "packaging/macos/nightly-lib.sh",

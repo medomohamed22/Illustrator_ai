@@ -486,7 +486,7 @@ fn hint_strings_leave_out_keys_that_stay_as_they_are() {
 }
 
 /// As the window narrows, the app bar gives up its right-hand controls one at a time, each before the one after it:
-/// Discord, the search and last the workspace switcher; each keeps its whole width until it goes. Whatever shows lies inside the window. Safe Mode's rows are in `tests/safe_mode.rs`, whose
+/// the search and last the workspace switcher; each keeps its whole width until it goes. Whatever shows lies inside the window. Safe Mode's rows are in `tests/safe_mode.rs`, whose
 /// process owns the Safe Mode switch.
 #[test]
 fn the_app_bar_gives_up_its_right_hand_controls_in_order() {
@@ -495,7 +495,7 @@ fn the_app_bar_gives_up_its_right_hand_controls_in_order() {
     // The bar is the shell's title bar, which only the whole window's frame draws.
     let mut bar = Shown::new(app, egui::vec2(1600.0, 600.0), |app, ui| app.ui(ui));
     // In the order the bar gives them up; the search's name goes on with its chord.
-    let controls = ["Discord", "Search commands", "Choose a workspace"];
+    let controls = ["Search commands", "Choose a workspace"];
     let mut before: Option<Vec<bool>> = None;
     let mut search_widths = vec![];
     for width in (30..=160).rev().map(|w| w as f32 * 10.0) {
@@ -513,7 +513,7 @@ fn the_app_bar_gives_up_its_right_hand_controls_in_order() {
         if let Some(before) = &before {
             assert!(on.iter().zip(before).all(|(now, was)| !now || *was), "{width}: a control came back as the window narrowed: {on:?}");
         }
-        if let Some(search) = shown[1] {
+        if let Some(search) = shown[0] {
             search_widths.push(search.rect.width());
         }
         before = Some(on);
@@ -523,7 +523,7 @@ fn the_app_bar_gives_up_its_right_hand_controls_in_order() {
 }
 
 #[test]
-fn home_keeps_discord_and_leaves_secondary_community_links_to_help_and_about() {
+fn home_leaves_the_source_link_to_help_and_about() {
     crate::i18n::set_current(crate::i18n::Lang::EN);
     let mut app = crate::VectorcraftApp::new(Session::new(), Default::default());
     app.ui.recent_files.push("/art/Recent sample.vectorcraft".to_owned());
@@ -531,11 +531,11 @@ fn home_keeps_discord_and_leaves_secondary_community_links_to_help_and_about() {
     let mut window = Shown::new(app, egui::vec2(1000.0, 2400.0), crate::canvas::show);
     window.fixture.os(craft::window::policy::Os::Windows);
     window.settle();
-    for name in ["Welcome to VectorCraft", "New file", "Open", "Recent sample.vectorcraft", "Quick skill guide", "Join our Discord"] {
+    for name in ["Welcome to VectorCraft", "New file", "Open", "Recent sample.vectorcraft", "Quick skill guide"] {
         assert!(window.shows(name), "Home keeps {name:?}");
     }
-    for name in ["ArtCraft website", "VectorCraft on getartcraft.com", "Source code on GitHub"] {
-        assert!(!window.shows(name), "Home no longer lists {name:?}");
+    for name in ["Join our Discord", "Source code on GitHub"] {
+        assert!(!window.shows(name), "Home does not list {name:?}");
     }
 
     // Mount the production title slot so its fitted bar can make the menu narrower than
@@ -548,7 +548,7 @@ fn home_keeps_discord_and_leaves_secondary_community_links_to_help_and_about() {
         .room(egui::vec2(1600.0, 1000.0))
         .settle();
     assert!(crate::menus::home_showing(&window.app()));
-    let links = ["Join Our Discord", "ArtCraft Website", "VectorCraft on getartcraft.com", "VectorCraft on GitHub"];
+    let links = ["VectorCraft on GitHub"];
     let help = window.app_bar_control("Help").expect("Help is visible in the wide Home bar");
     window.click_on(&help).settle();
     for name in links {
@@ -584,16 +584,11 @@ fn home_keeps_discord_and_leaves_secondary_community_links_to_help_and_about() {
     window.app().session.prefs.ui_scaling = 1.0;
     window.fixture.ctx().set_zoom_factor(1.0);
     window.room(egui::vec2(1600.0, 1000.0)).settle();
-    for name in ["ArtCraft website", "VectorCraft on getartcraft.com", "Source code on GitHub"] {
-        assert!(window.find(name).is_some(), "About exposes {name:?}");
-    }
+    assert!(window.find("Source code on GitHub").is_some(), "About exposes the source link");
 
     let about = crate::credits::about_info(&mut window.app());
-    assert_eq!(about.community.as_ref().map(|link| link.url.as_str()), Some("https://discord.gg/artcraft"));
-    assert_eq!(
-        about.links.iter().map(|link| link.url.as_str()).collect::<Vec<_>>(),
-        ["https://getartcraft.com", "https://getartcraft.com/apps/vectorcraft", "https://github.com/storytold/vectorcraft"]
-    );
+    assert!(about.community.is_none(), "About names no community");
+    assert_eq!(about.links.iter().map(|link| link.url.as_str()).collect::<Vec<_>>(), ["https://github.com/storytold/vectorcraft"]);
 }
 
 /// A click on the title bar's Close caption button asks the window to close, and the close reaches the app's close guard
@@ -663,7 +658,7 @@ fn the_app_bar_keeps_its_right_hand_controls_an_item_gap_apart() {
     });
     bar.frame(Vec::new()).frame(Vec::new());
     assert!(gap.get() > 0.0, "the item gap is read from the theme");
-    let controls = ["Discord", "Search commands", "Choose a workspace"];
+    let controls = ["Search commands", "Choose a workspace"];
     let rects: Vec<egui::Rect> = controls.iter().map(|c| bar.app_bar_control(c).unwrap_or_else(|| panic!("{c} shows")).rect).collect();
     for pair in rects.windows(2) {
         let between = pair[1].left() - pair[0].right();
@@ -684,10 +679,10 @@ fn app_bar_in(chrome: craft::host::target::WindowChrome) -> Shown {
     bar
 }
 
-/// The ArtCraft mark shows in every window frame, directly left of Home and right of the app icon where the bar draws
+/// The About button shows in every window frame, directly left of Home and right of the app icon where the bar draws
 /// one, and stays inside the bar at UI scales 1 and 2.
 #[test]
-fn the_artcraft_mark_sits_left_of_home_in_every_window_frame() {
+fn the_about_button_sits_left_of_home_in_every_window_frame() {
     use craft::host::target::WindowChrome;
     for (chrome, has_icon) in [(WindowChrome::Integrated, true), (WindowChrome::Native, false)] {
         let mut bar = app_bar_in(chrome);
@@ -710,11 +705,11 @@ fn the_artcraft_mark_sits_left_of_home_in_every_window_frame() {
     }
 }
 
-/// A click on the ArtCraft mark opens the About dialog, and so do Enter and Space once Tab has reached the mark.
+/// A click on the About button opens the About dialog, and so do Enter and Space once Tab has reached it.
 #[test]
-fn the_artcraft_mark_opens_about_from_the_pointer_and_the_keyboard() {
+fn the_about_button_opens_about_from_the_pointer_and_the_keyboard() {
     use craft::host::target::WindowChrome;
-    let link = "ArtCraft website";
+    let link = "Source code on GitHub";
     let mut clicked = app_bar_in(WindowChrome::Integrated);
     assert!(clicked.find(link).is_none(), "About is closed");
     let mark = clicked.app_bar_control("About VectorCraft").expect("the mark shows");

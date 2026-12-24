@@ -22,9 +22,9 @@
          ProductCode, which every update changes, so no shortcut names it (see StartMenuShortcut). -->
     <Icon Id="VectorcraftIcon.ico" SourceFile="$(var.IconPath)" />
     <Property Id="ARPPRODUCTICON" Value="VectorcraftIcon.ico" />
-    <Property Id="ARPURLINFOABOUT" Value="https://getartcraft.com/apps/vectorcraft" />
-    <Property Id="ARPURLUPDATEINFO" Value="https://getartcraft.com/apps/vectorcraft" />
-    <Property Id="ARPHELPLINK" Value="https://discord.gg/artcraft" />
+    <Property Id="ARPURLINFOABOUT" Value="https://github.com/medomohamed22/Illustrator_ai" />
+    <Property Id="ARPURLUPDATEINFO" Value="https://github.com/medomohamed22/Illustrator_ai" />
+    <Property Id="ARPHELPLINK" Value="https://github.com/medomohamed22/Illustrator_ai" />
 
     <StandardDirectory Id="ProgramFiles6432Folder">
       <Directory Id="CraftSuiteFolder" Name="ArtCraft">

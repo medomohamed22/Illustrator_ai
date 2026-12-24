@@ -1944,8 +1944,6 @@ swatch	Aqua	أزرق مائي
 	Artboards:	ألواح التصميم:
 	Artboards: {n}	ألواح التصميم: {n}
 @msg	artboardSpacing must be from 0 to 100000 points	يجب أن تكون artboardSpacing من 0 إلى 100000 نقطة
-	ArtCraft Website	موقع ArtCraft
-	ArtCraft website	موقع ArtCraft
 	Artistic	فني
 	Artistic Brushes	فرش فنية
 	Artwork	العمل الفني
@@ -5519,12 +5517,7 @@ mark-style	Japanese	ياباني
 @msg	job {job} no longer applies: its document, image or image placement changed, so generate again	لم تعد المهمة {job} سارية: تغيّر مستندها أو صورتها أو موضع الصورة، لذا أعد الإنشاء
 	Join	ربط
 @msg	join needs open paths	يحتاج الربط إلى مسارات مفتوحة
-	Join Our Discord	انضم إلى ديسكورد
-	Join our Discord	انضم إلى ديسكورد
 	Join Point Text	ربط النص النقطي
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	انضم إلى مجتمع ArtCraft على ديسكورد (discord.gg/artcraft)
-	Join the ArtCraft Discord	انضم إلى خادم ArtCraft على Discord
-	Join the ArtCraft Discord…	الانضمام إلى Discord الخاص بـ ArtCraft…
 	Join the lines of each paragraph	ربط أسطر كل فقرة
 	Join to Open Path Ends	الربط بأطراف المسارات المفتوحة
 	Join Tool	أداة الربط
@@ -7618,7 +7611,7 @@ imageTrace	Outline	مخطط تفصيلي
 @msg	params must be an object or null	يجب أن تكون params كائنًا أو null
 @msg	parent must be a layer or group id	يجب أن يكون parent معرّف طبقة أو مجموعة
 	Parse Color	تحليل اللون
-	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC) + VectorCraft.	جزء من ArtCraft. MIT OR Apache-2.0. الخطوط: Source Sans 3، Inter، JetBrains Mono (OFL). الأيقونات: Lucide (ISC) + VectorCraft.
+	Based on VectorCraft by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC) + VectorCraft.	مبني على VectorCraft من فريق ArtCraft. MIT OR Apache-2.0. الخطوط: Source Sans 3، Inter، JetBrains Mono (OFL). الأيقونات: Lucide (ISC) + VectorCraft.
 @msg	part of the program isn't valid PostScript text	جزء من البرنامج ليس نص PostScript صالحًا
 	Partial Cut Line	خط قص جزئي
 @msg	parts of the drawing nested too deeply, or past the import limits, were left out	تم استبعاد أجزاء من الرسم متداخلة بعمق شديد أو تتجاوز حدود الاستيراد
@@ -12066,7 +12059,6 @@ font-technology	Variable	متغير
 	VectorCraft Help…	تعليمات VectorCraft…
 	VectorCraft is in Safe Mode: no plug-ins load or run until it starts normally.	يعمل VectorCraft في الوضع الآمن: لا يتم تحميل أي مكونات إضافية أو تشغيلها حتى يبدأ بشكل طبيعي.
 	VectorCraft Nightly's updates come from ArtCraft Launcher.	تأتي تحديثات VectorCraft Nightly من ArtCraft Launcher.
-	VectorCraft on getartcraft.com	VectorCraft على getartcraft.com
 	VectorCraft on GitHub	VectorCraft على GitHub
 	VectorCraft read this script without running it.	قرأ VectorCraft هذا البرنامج النصي دون تشغيله.
 @msg	VectorCraft reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file, and this library has {entries}	يقرأ VectorCraft {ASE_MAX_ENTRIES} من الألوان والمجموعات على الأكثر من ملف تبادل عينات الألوان، وتحتوي هذه المكتبة على {entries}

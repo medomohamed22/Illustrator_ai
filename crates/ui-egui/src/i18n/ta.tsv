@@ -491,8 +491,6 @@ antiAlias	Sharp	கூர்மையான
 	Artboard:	கலைப்பலகை:
 	Artboards	கலைப்பலகைகள்
 	Artboards: {n}	கலைப்பலகைகள்: {n}
-	ArtCraft website	ArtCraft இணையதளம்
-	ArtCraft Website	ArtCraft இணையதளம்
 	Artistic	கலைநயம்
 	Artwork	ஓவியம்
 	Artwork Cleanup	ஓவியச் சுத்திகரிப்பு
@@ -2698,10 +2696,7 @@ arrowhead	Feather	இறகு
 	JavaScript Files	JavaScript கோப்புகள்
 	JavaScript:	JavaScript:
 	Join	இணை
-	Join our Discord	எங்கள் Discord-இல் இணையுங்கள்
-	Join Our Discord	எங்கள் Discord இல் இணையுங்கள்
 	Join Point Text	புள்ளி உரையை இணை
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Discord இல் ArtCraft சமூகத்தில் இணையுங்கள் (discord.gg/artcraft)
 	Join the lines of each paragraph	ஒவ்வொரு பத்தியின் வரிகளையும் இணை
 	Join Tool	இணைப்புக் கருவி
 	Joins	இணைப்புகள்
@@ -3660,8 +3655,6 @@ arrowhead	Feather	இறகு
 	Parametric Shape	அளவுரு சார்ந்த வடிவம்
 	Parametric Shape Tool	அளவுருசார் வடிவக் கருவி
 	Parse Color	நிறத்தைப் பாகுபடுத்து
-	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC) + VectorCraft.	ArtCraft இன் ஒரு பகுதி. MIT அல்லது Apache-2.0. எழுத்துருக்கள்: Source Sans 3, Inter, JetBrains Mono (OFL). சின்னங்கள்: Lucide (ISC) + VectorCraft.
-	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	ArtCraft இன் ஒரு பகுதி. MIT OR Apache-2.0. எழுத்துருக்கள்: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). படவுருக்கள்: Lucide (ISC) + VectorCraft.
 	Password	கடவுச்சொல்
 	Paste	ஒட்டு
 	Paste Design	வடிவமைப்பை ஒட்டு
@@ -6072,7 +6065,6 @@ arrowhead	Feather	இறகு
 	VectorCraft documents: one locked object, updated when the file changes.	VectorCraft ஆவணங்கள்: ஒரு பூட்டப்பட்ட பொருள், கோப்பு மாறும்போது புதுப்பிக்கப்படும்.
 	VectorCraft Generic CMYK (SWOP-like)	VectorCraft பொது CMYK (SWOP போன்றது)
 	VectorCraft Help…	VectorCraft உதவி…
-	VectorCraft on getartcraft.com	getartcraft.com இல் VectorCraft
 	VectorCraft on GitHub	GitHub இல் VectorCraft
 	VectorCraft read this script without running it.	VectorCraft இந்த ஸ்கிரிப்டை இயக்காமல் படித்தது.
 	VectorCraft Swatches (.vcswatches)	VectorCraft வண்ண மாதிரிகள் (.vcswatches)

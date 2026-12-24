@@ -527,8 +527,6 @@ swatch	Aqua	آکوا
 	Art Optimized	بهینه برای طرح
 	Art Ribbons	نوارهای طرح
 	Art using a deleted global swatch keeps its colour.	طرحی که از نمونه‌رنگ سراسری حذف‌شده استفاده می‌کند رنگ خود را حفظ می‌کند.
-	ArtCraft Website	وبگاه ArtCraft
-	ArtCraft website	وبگاه ArtCraft
 	Artboard	بوم هنری
 	Artboard Guides with Cmd/Ctrl + Ruler Drag	راهنماهای بوم هنری با Cmd/Ctrl + کشیدن خط‌کش
 	Artboard Name	نام بوم هنری
@@ -3224,11 +3222,8 @@ mark-style	Japanese	ژاپنی
 @msg	JavaScript Files has no field `{field}`	فایل‌های JavaScript فیلد `{field}` را ندارد
 	JavaScript:	JavaScript:
 	Join	پیوستن
-	Join Our Discord	به Discord ما بپیوندید
 	Join Point Text	پیوستن متن نقطه‌ای
 	Join Tool	ابزار پیوستن
-	Join our Discord	به Discord ما بپیوندید
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	به انجمن ArtCraft در Discord بپیوندید (discord.gg/artcraft)
 	Join the lines of each paragraph	پیوستن خطوط هر پاراگراف
 @msg	Join: a subpath went missing	پیوستن: یک زیرمسیر گم شد
 	Joins	اتصال‌ها
@@ -4490,7 +4485,6 @@ file-filter	PDF-compatible .ai	فایل .ai سازگار با PDF
 	Parametric Shape	شکل پارامتری
 	Parametric Shape Tool	ابزار شکل پارامتری
 	Parse Color	تجزیهٔ رنگ
-	Part of ArtCraft. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC) + VectorCraft.	بخشی از ArtCraft. MIT OR Apache-2.0. قلم‌ها: Source Sans 3، Inter، JetBrains Mono (OFL). آیکون‌ها: Lucide (ISC) + VectorCraft.
 	Partial Cut Line	خط برش ناقص
 	Pass	گذر
 	Password	گذرواژه
@@ -7206,7 +7200,6 @@ file-filter	VectorCraft Template	قالب VectorCraft
 	VectorCraft files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	فایل‌ها و قالب‌های VectorCraft به‌صورت فشرده ذخیره می‌شوند تا کوچک‌تر باشند، مگر اینکه ذخیره‌سازی چیز دیگری تعیین کند؛ ذخیره‌ها برای نسخه‌هایی که نمی‌توانند فایل‌های فشرده را باز کنند فشرده‌نشده می‌مانند.
 	VectorCraft is in Safe Mode: no plug-ins load or run until it starts normally.	VectorCraft در حالت امن است: تا وقتی به‌طور عادی راه‌اندازی نشود، هیچ افزونه‌ای بارگذاری یا اجرا نمی‌شود.
 	VectorCraft on GitHub	VectorCraft در GitHub
-	VectorCraft on getartcraft.com	VectorCraft در getartcraft.com
 	VectorCraft read this script without running it.	VectorCraft این اسکریپت را بدون اجرا کردن آن خواند.
 @msg	VectorCraft reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file, and this library has {entries}	VectorCraft حداکثر {ASE_MAX_ENTRIES} رنگ و گروه را از یک فایل تبادل نمونه‌رنگ می‌خواند و این کتابخانه {entries} مورد دارد
 	VectorCraft stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.	VectorCraft این انتخاب را نگه می‌دارد، اما «رونوشت» و «برش» هنوز از قالب کلیپ‌بورد برداری قدیمی استفاده نمی‌کنند.

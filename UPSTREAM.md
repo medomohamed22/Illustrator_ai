@@ -11,5 +11,10 @@ Changes made at import:
 - `.github/workflows` moved to `.github/workflows-upstream-disabled`, and Dependabot's
   configuration renamed, because they rely on upstream runners, secrets and schedules.
 
-The ArtCraft name and logos (`docs/brand/`) are trademarks and are not covered by the license.
-Modified versions must remove or replace them: see `docs/brand/LICENSE-brand.txt`.
+Changes made since:
+
+- Removed the ArtCraft logos (`docs/brand/`), the ArtCraft mark in the title bar, and the links to
+  ArtCraft's website and Discord (Help menu, Home, About and the title bar).
+
+The ArtCraft name and logos are trademarks and are not covered by the license. Do not bring them back
+when merging from upstream.

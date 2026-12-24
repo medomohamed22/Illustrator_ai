@@ -5,7 +5,7 @@ use craft::ui::runtime::windows::WindowHost;
 use super::{VectorcraftApp, browsable_url};
 
 impl VectorcraftApp {
-    /// Open a link in the browser (Help → Discord, website, GitHub…).
+    /// Open a link in the browser (Help → GitHub…).
     pub fn open_url(&mut self, url: &str) {
         self.pending_url = Some(url.to_string());
         self.ui.status = format!("Opened {url}");
@@ -228,8 +228,8 @@ mod tests {
         assert!(opened_in_frame(&mut app, &ctx).is_empty());
         assert_eq!(files.borrow().len(), 1, "a frame without a request opens nothing again");
 
-        app.open_link("help.discord");
-        assert_eq!(opened_in_frame(&mut app, &ctx), ["https://discord.gg/artcraft"]);
+        app.open_link("help.github");
+        assert_eq!(opened_in_frame(&mut app, &ctx), ["https://github.com/storytold/vectorcraft"]);
         assert_eq!(files.borrow().len(), 1, "a web link does not reach the file opener");
     }
 
