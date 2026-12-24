@@ -1342,7 +1342,7 @@ mod tests {
 
     #[test]
     fn the_font_tests_run_in_a_job_beside_the_gate() {
-        let lf = include_str!("../../.github/workflows/ci.yml").replace("\r\n", "\n");
+        let lf = include_str!("../../.github/workflows-upstream-disabled/ci.yml").replace("\r\n", "\n");
         // A checkout with core.autocrlf has CRLF line endings.
         let crlf = lf.replace('\n', "\r\n");
         for workflow in [lf, crlf] {

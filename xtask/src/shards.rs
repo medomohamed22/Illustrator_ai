@@ -517,7 +517,7 @@ pub fn assigned() -> Result<Vec<Shard>, String> {
 pub fn check() -> Result<Vec<Shard>, String> {
     // The shared gate runs only the shards that test a crate a pull request reaches, by these
     // lines, so a mismatch fails every shard instead of one test that selection may skip.
-    workflow_members(include_str!("../../.github/workflows/ci.yml"))?;
+    workflow_members(include_str!("../../.github/workflows-upstream-disabled/ci.yml"))?;
     let members = members(&crate::metadata()?)?;
     let shards = assign(GROUPS, &members)?;
     let workspace = tree_features(&tree(&["--workspace".to_owned()], "normal,dev,build")?, &members);
@@ -883,7 +883,7 @@ lib v0.1.0 (/w/lib)|count,default
 
     #[test]
     fn ci_names_the_crates_of_every_shard_for_test_selection() {
-        assert_eq!(workflow_members(include_str!("../../.github/workflows/ci.yml")), Ok(()));
+        assert_eq!(workflow_members(include_str!("../../.github/workflows-upstream-disabled/ci.yml")), Ok(()));
         assert!(workflow_members("    shard-members: |\n      a b\n      (rest)\n    next: 1\n").is_err());
         let meta = crate::metadata().unwrap();
         let deps: BTreeMap<&str, Vec<&str>> = meta["packages"]
